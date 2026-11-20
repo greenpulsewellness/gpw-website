@@ -464,7 +464,7 @@ export const solutionsData: Record<string, SolutionDetail> = {
           "cold-therapy-unit-806pro",
         ],
         includedHighlights: [
-          "2x Serene Lounge Lite SL Track Massage Chairs",
+          "2x Serene Lounge Lite Compact Massage Armchairs",
           "1x Serene Classic Full Body Massage Chair",
           "2x PulseWave Go Wireless Air Compression Boots",
           "1x Ember Wrap Far Infrared Sauna Blanket",
@@ -846,7 +846,7 @@ export const solutionsData: Record<string, SolutionDetail> = {
           "compression-boots-dj-sets",
         ],
         includedHighlights: [
-          "1x Serene Lounge Lite SL Track Massage Chair",
+          "1x Serene Lounge Lite Compact Massage Armchair",
           "1x Serene 360 Swivel Lounge Massage Chair",
           "1x Halo 1 Infrared Sauna (Single Person, Full Spectrum)",
           "1x PulseWave Go Wireless Air Compression Boots",

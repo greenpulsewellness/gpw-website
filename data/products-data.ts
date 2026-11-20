@@ -63,6 +63,8 @@ export type ProductDetail = {
   }[];
   faqs: ProductFaq[];
   relatedProductIds: ProductId[];
+  /** Search phrases specific to this product, added first to the page's meta keywords. */
+  keywords?: string[];
 };
 
 export const productDetails: Record<ProductId, ProductDetail> = {

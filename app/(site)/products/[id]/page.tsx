@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: `${product.name} — Specifications & Enquiry`,
     description: `${product.description} ${detail.tagline}`,
     keywords: [
+      ...(detail.keywords ?? []),
       product.name,
       product.category,
       ...product.specs,

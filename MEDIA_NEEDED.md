@@ -96,7 +96,7 @@ All: **4:5 image**, real interiors fitted with equipment (no people required).
 
 ## 10. Catalogue refresh (Nov 2026): product photos needed
 
-These products are live on the site with the placeholder frame. Photos come from Arsheen.
+These products are live on the site. Nine still show the placeholder frame; four use interim supplier photos (marked below). Photos come from Arsheen. Supplier photos showing other brands' logos (ICEWOLF, V7-Asia-Pacific, Medior posters, Sawaking towel) must not be used.
 
 **Format:** WebP, **4:3**, long edge 2048px, product on a neutral backdrop. For each product, save three
 shots in `/public/GreenPulse/<folder>/` named `<folder>-1-front.webp`, `<folder>-2-side.webp` and
@@ -107,16 +107,16 @@ Run `npm run optimize:images` before committing.
 
 | Slot id | Folder | Product |
 |---|---|---|
-| `product-halo-1a-infrared-sauna-single-full-spectrum` | `/public/GreenPulse/halo-1a/` | Halo 1A Infrared Sauna (Single Person) |
+| `product-halo-1a-infrared-sauna-single-full-spectrum` | `/public/GreenPulse/halo-1a/` | Halo 1A Infrared Sauna (Single Person) — **interim supplier photo live (Nov 2026); studio shots still wanted** |
 | `product-arctic-oval-cold-plunge` | `/public/GreenPulse/arctic-oval/` | Arctic Oval Cold Plunge |
 | `product-arctic-octa-cold-plunge` | `/public/GreenPulse/arctic-octa/` | Arctic Octa Cold Plunge |
 | `product-arctic-steel-stainless-steel-cold-plunge-tub` | `/public/GreenPulse/arctic-steel/` | Arctic Steel Stainless Steel Cold Plunge Tub |
 | `product-arctic-barrel-cold-plunge-drum` | `/public/GreenPulse/arctic-barrel/` | Arctic Barrel Cold Plunge Drum |
-| `product-arctic-cube-cryotherapy-chamber` | `/public/GreenPulse/arctic-cube/` | Arctic Cube Cryotherapy Chamber |
+| `product-arctic-cube-cryotherapy-chamber` | `/public/GreenPulse/arctic-cube/` | Arctic Cube Cryotherapy Chamber — **interim supplier photo live (Nov 2026); studio shots still wanted** |
 | `product-arctic-pod-mini-cryotherapy-chamber` | `/public/GreenPulse/arctic-pod/` | Arctic Pod Mini Cryotherapy Chamber |
 | `product-serene-classic-massage-chair` | `/public/GreenPulse/serene-classic/` | Serene Classic Massage Chair |
-| `product-serene-lounge-lite-massage-chair` | `/public/GreenPulse/serene-lounge-lite/` | Serene Lounge Lite Massage Chair |
-| `product-serene-360-swivel-massage-chair` | `/public/GreenPulse/serene-360-swivel/` | Serene 360 Swivel Massage Chair |
+| `product-serene-lounge-lite-massage-chair` | `/public/GreenPulse/serene-lounge-lite/` | Serene Lounge Lite Massage Chair — **interim supplier photo live (Nov 2026); studio shots still wanted** |
+| `product-serene-360-swivel-massage-chair` | `/public/GreenPulse/serene-360-swivel/` | Serene 360 Swivel Massage Chair — **interim supplier photo live (Nov 2026); studio shots still wanted** |
 | `product-pulsewave-restore-air-compression-recovery-system` | `/public/GreenPulse/pulsewave-restore/` | PulseWave Restore Compression System |
 | `product-thrum-mini-massage-gun` | `/public/GreenPulse/thrum-mini/` | Thrum Mini Massage Gun |
 | `product-thrum-mini-sonic-massage-gun` | `/public/GreenPulse/thrum-mini-sonic/` | Thrum Mini Sonic Massage Gun |

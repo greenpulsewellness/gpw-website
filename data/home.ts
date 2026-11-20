@@ -583,7 +583,8 @@ export const products: Product[] = [
     tiers: ["Pro", "Signature"],
     specs: ["90 × 90 × 190 cm", "1590 W", "1 Person"],
     // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
-    image: productImage("halo-1a-infrared-sauna-single-full-spectrum", "Halo 1A Infrared Sauna (Single Person, Full Spectrum)"),
+    // Supplier photo (Nov 2026); replace with studio shots when available (MEDIA_NEEDED.md).
+    image: { ...productImage("halo-1a-infrared-sauna-single-full-spectrum", "Halo 1A Infrared Sauna (Single Person, Full Spectrum)", "/GreenPulse/halo-1a/halo-1a-3-real-use.webp"), alt: "Halo 1A infrared sauna interior with heating panels lit" },
   },
   {
     id: "infrared-sauna-double-full-spectrum-mstar",
@@ -808,7 +809,8 @@ export const products: Product[] = [
     tiers: ["Pro", "Signature"],
     specs: ["−110 to −150 °C", "Liquid Nitrogen", "1450 × 780 mm"],
     // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
-    image: productImage("arctic-cube-cryotherapy-chamber", "Arctic Cube Cryotherapy Chamber"),
+    // Supplier photo (Nov 2026); replace with studio shots when available (MEDIA_NEEDED.md).
+    image: { ...productImage("arctic-cube-cryotherapy-chamber", "Arctic Cube Cryotherapy Chamber", "/GreenPulse/arctic-cube/arctic-cube-3-real-use.webp"), alt: "Arctic Cube cryotherapy chamber running with cold vapour" },
   },
   {
     id: "arctic-pod-mini-cryotherapy-chamber",
@@ -1049,7 +1051,11 @@ export const products: Product[] = [
     tiers: ["Essential", "Pro"],
     specs: ["Kneading + Heat", "12 Airbags", "9.1 kg"],
     // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
-    image: productImage("serene-lounge-lite-massage-chair", "Serene Lounge Lite Compact Massage Armchair"),
+    // Supplier photos (Nov 2026); replace with studio shots when available (MEDIA_NEEDED.md).
+    image: { ...productImage("serene-lounge-lite-massage-chair", "Serene Lounge Lite Compact Massage Armchair", "/GreenPulse/serene-lounge-lite/serene-lounge-lite-1-front.webp"), alt: "Serene Lounge Lite compact massage armchair in white and grey" },
+    gallery: [
+      { ...productImage("serene-lounge-lite-massage-chair-g1", "Serene Lounge Lite Compact Massage Armchair", "/GreenPulse/serene-lounge-lite/serene-lounge-lite-2-side.webp"), alt: "Serene Lounge Lite compact massage armchair in orange and cream" },
+    ],
   },
   {
     id: "serene-360-swivel-massage-chair",
@@ -1063,7 +1069,8 @@ export const products: Product[] = [
     tiers: ["Essential", "Pro"],
     specs: ["360° Swivel Base", "160° Recline", "96 W"],
     // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
-    image: productImage("serene-360-swivel-massage-chair", "Serene 360 Swivel Lounge Massage Chair"),
+    // Supplier photo (Nov 2026); replace with studio shots when available (MEDIA_NEEDED.md).
+    image: { ...productImage("serene-360-swivel-massage-chair", "Serene 360 Swivel Lounge Massage Chair", "/GreenPulse/serene-360-swivel/serene-360-swivel-3-real-use.webp"), alt: "Serene 360 Swivel massage chair on its rotating base" },
   },
   {
     id: "compression-boots-dj-sets",

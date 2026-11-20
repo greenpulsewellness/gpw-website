@@ -45,14 +45,14 @@ const FAMILY: Record<
       { type: "Hotels & Serviced Apartments", description: "An in-suite wellness amenity that runs on a standard power point." },
     ],
     safetyFaq: {
-      question: "Is an infrared sauna safe for everyone?",
+      question: "Is the {name} infrared sauna safe for everyone?",
       answer:
-        "No. Infrared sauna use is not suitable for everyone. Speak to a medical professional first if you are pregnant, have a heart or blood-pressure condition, or take medication that affects how you handle heat.",
+        "No. Infrared sauna use, including in the {name}, is not suitable for everyone. Speak to a medical professional first if you are pregnant, have a heart or blood-pressure condition, or take medication that affects how you handle heat.",
     },
     deliveryFaq: {
-      question: "Does GreenPulse Wellness deliver and install the sauna?",
+      question: "Does GreenPulse Wellness deliver and install the {name}?",
       answer:
-        "Yes. GreenPulse Wellness delivers, assembles and tests the cabin, and confirms the space and power point with you before delivery.",
+        "Yes. GreenPulse Wellness delivers, assembles and tests the {name}, and confirms the space and power point with you before delivery.",
     },
   },
   plunge: {
@@ -75,14 +75,14 @@ const FAMILY: Record<
       { type: "Private Residences", description: "A home recovery plunge for indoor or covered outdoor spaces." },
     ],
     safetyFaq: {
-      question: "Is cold plunging safe for everyone?",
+      question: "Is the {name} cold plunge safe for everyone?",
       answer:
-        "No. Cold-water immersion is not suitable for everyone. Speak to a medical professional first, especially if you have a heart or circulation condition, and never plunge alone.",
+        "No. Cold-water immersion in the {name} or any plunge is not suitable for everyone. Speak to a medical professional first, especially if you have a heart or circulation condition, and never plunge alone.",
     },
     deliveryFaq: {
-      question: "Does GreenPulse Wellness install the cold plunge?",
+      question: "Does GreenPulse Wellness install the {name}?",
       answer:
-        "Yes. GreenPulse Wellness delivers the plunge and chiller, sets them up and confirms the power, water fill and drainage with you before delivery.",
+        "Yes. GreenPulse Wellness delivers the {name} and its chiller, sets them up and confirms the power, water fill and drainage with you before delivery.",
     },
   },
   cryo: {
@@ -105,12 +105,12 @@ const FAMILY: Record<
       { type: "Premium Gyms & Recovery Studios", description: "A standout membership add-on alongside saunas and plunges." },
     ],
     safetyFaq: {
-      question: "Is whole-body cryotherapy safe?",
+      question: "Is cryotherapy in the {name} safe for everyone?",
       answer:
-        "Cryotherapy is not suitable for everyone. Every guest should be screened by the trained operator and check with a medical professional first, especially with a heart, circulation or respiratory condition.",
+        "No. Cryotherapy is not suitable for everyone. Before using the {name}, every guest should be screened by the trained operator and check with a medical professional first, especially with a heart, circulation or respiratory condition.",
     },
     deliveryFaq: {
-      question: "What does the site need for a cryotherapy chamber?",
+      question: "What does a site need to install the {name}?",
       answer:
         "A trained operator, a ventilated room, the specified power supply and a liquid nitrogen supply. GreenPulse Wellness reviews the site with you before installation.",
     },
@@ -135,13 +135,13 @@ const FAMILY: Record<
       { type: "Senior Living", description: "Easy-to-use relaxation seating for shared lounges." },
     ],
     safetyFaq: {
-      question: "Who should not use a massage chair?",
+      question: "Who should not use the {name}?",
       answer:
-        "Speak to a medical professional before using a massage chair if you are pregnant, have a pacemaker or other medical implant, a recent injury or a spinal condition.",
+        "Speak to a medical professional before using the {name} if you are pregnant, have a pacemaker or other medical implant, a recent injury or a spinal condition.",
     },
     deliveryFaq: {
-      question: "Is delivery and setup included?",
-      answer: "GreenPulse Wellness delivers and positions the chair, and shows you how to use the controls.",
+      question: "Is delivery and setup included with the {name}?",
+      answer: "Yes. GreenPulse Wellness delivers and positions the {name}, and shows you how to use the controls.",
     },
   },
   compression: {
@@ -161,13 +161,13 @@ const FAMILY: Record<
       { type: "Private Residences", description: "Everyday leg recovery at home." },
     ],
     safetyFaq: {
-      question: "Who should not use air compression boots?",
+      question: "Who should not use the {name}?",
       answer:
-        "Speak to a medical professional first if you are pregnant, or have a circulation, vein or skin condition, or a recent leg injury.",
+        "Speak to a medical professional before using the {name} if you are pregnant, or have a circulation, vein or skin condition, or a recent leg injury.",
     },
     deliveryFaq: {
-      question: "Is training provided?",
-      answer: "Yes. GreenPulse Wellness shows you how to fit the sleeves, choose modes and look after the system.",
+      question: "Is training provided with the {name}?",
+      answer: "Yes. GreenPulse Wellness shows you how to fit the {name} sleeves, choose modes and look after the system.",
     },
   },
   gun: {
@@ -187,20 +187,20 @@ const FAMILY: Record<
       { type: "Private Use", description: "Fits a gym bag, desk drawer or travel kit." },
     ],
     safetyFaq: {
-      question: "Where should you not use a massage gun?",
+      question: "Where should you not use the {name}?",
       answer:
-        "Avoid bones, joints, the front of the neck and broken skin. Speak to a medical professional first if you are pregnant, have a medical implant, a blood-clotting condition or an injury.",
+        "Keep the {name} away from bones, joints, the front of the neck and broken skin. Speak to a medical professional first if you are pregnant, have a medical implant, a blood-clotting condition or an injury.",
     },
     deliveryFaq: {
-      question: "Can I order massage guns in bulk for a gym or for gifting?",
-      answer: "Yes. GreenPulse Wellness supplies Thrum guns individually or in bulk for gyms, teams, retail and corporate gifting.",
+      question: "Can I order the {name} in bulk for a gym or for gifting?",
+      answer: "Yes. GreenPulse Wellness supplies the {name} individually or in bulk for gyms, teams, retail and corporate gifting.",
     },
   },
 };
 
 const SPECS_PENDING_FAQ: ProductFaq = {
-  question: "Where can I get the full specifications?",
-  answer: "Send an enquiry and we will share the full specification sheet and photos with your quote.",
+  question: "Where can I get the full {name} specifications?",
+  answer: "Send an enquiry and we will share the full {name} specification sheet and photos with your quote.",
 };
 
 /**
@@ -220,17 +220,17 @@ type Extra = {
 
 const PLUNGE_CARE_FAQS: ProductFaq[] = [
   {
-    question: "How often should I change the water in a cold plunge?",
+    question: "How often should I change the water in the {name}?",
     answer:
       "It depends on how many people use it and how well the water is kept. Showering before each plunge, keeping the lid on and following the supplied water-care routine all help the water last longer. We walk you through the routine at handover.",
   },
   {
-    question: "What temperature should a cold plunge be?",
+    question: "What temperature should I set the {name} to?",
     answer:
-      "It is a personal choice, and it is best to start less cold and for less time, then build up gradually. Follow the guidance of your wellness professional; the chiller lets you set and hold the temperature you choose.",
+      "It is a personal choice, and it is best to start less cold and for less time, then build up gradually. Follow the guidance of your wellness professional; the {name} chiller lets you set and hold the temperature you choose.",
   },
   {
-    question: "How long should you stay in a cold plunge?",
+    question: "How long should you stay in the {name}?",
     answer:
       "Beginners usually start with very short plunges and build up slowly. Follow your wellness professional's advice, get out if you feel unwell, and never plunge alone.",
   },
@@ -249,22 +249,22 @@ const PLUNGE_ENVIRONMENTS = [
 
 const CHAIR_FAQS: ProductFaq[] = [
   {
-    question: "How long should a massage chair session be?",
+    question: "How long should a session in the {name} be?",
     answer: "Most people enjoy 15 to 30 minutes. Start with shorter, gentler sessions and let the auto timer end the programme.",
   },
   {
-    question: "How do I clean a massage chair?",
+    question: "How do I clean the {name}?",
     answer: "Wipe the upholstery with a soft, slightly damp cloth and a mild cleaner, and keep the chair out of direct sunlight. Avoid harsh chemicals. We share care guidance at handover.",
   },
 ];
 
 const GUN_FAQS: ProductFaq[] = [
   {
-    question: "Should I use a massage gun before or after a workout?",
+    question: "Should I use the {name} before or after a workout?",
     answer: "Both. Many people use a short, light session to warm up before training and a slower session to cool down afterwards.",
   },
   {
-    question: "How do I charge and look after a massage gun?",
+    question: "How do I charge and look after the {name}?",
     answer: "Charge it with the supplied cable, keep the attachments clean, and store it in a dry place. Don't use it while it is charging.",
   },
 ];
@@ -370,8 +370,8 @@ const EXTRA: Record<string, Extra> = {
     environments: [{ type: "Longevity & Medical-Wellness Clinics", description: "A premium addition to a structured wellness programme." }],
     included: ["Site review and installation by our team", "Operator training at handover"],
     faqs: [
-      { question: "How long is a cryotherapy session?", answer: "Sessions are short, typically a few minutes, and the trained operator sets the time for each guest." },
-      { question: "What should guests wear in a cryotherapy chamber?", answer: "Guests wear the protective items the operator specifies, such as gloves, socks and footwear, and must be completely dry. The operator checks this before every session." },
+      { question: "How long is a session in the {name}?", answer: "Sessions are short, typically a few minutes, and the trained operator sets the time for each guest." },
+      { question: "What should guests wear in the {name}?", answer: "Guests wear the protective items the operator specifies, such as gloves, socks and footwear, and must be completely dry. The operator checks this before every session." },
       { question: "Is the Arctic Cube suitable for a gym?", answer: "Yes, for gyms with a trained operator, a ventilated room and a liquid nitrogen supply. Many gyms offer it as a premium add-on to memberships." },
     ],
   },
@@ -394,8 +394,8 @@ const EXTRA: Record<string, Extra> = {
     environments: [{ type: "Boutique Studios & Clinics", description: "Cryotherapy without a large dedicated room." }],
     included: ["Site review and installation by our team", "Operator training at handover"],
     faqs: [
-      { question: "How long is a cryotherapy session?", answer: "Sessions are short, typically a few minutes, set by the trained operator." },
-      { question: "What should guests wear in a cryotherapy chamber?", answer: "Guests wear the protective items the operator specifies and must be completely dry. The operator checks this before every session." },
+      { question: "How long is a session in the {name}?", answer: "Sessions are short, typically a few minutes, set by the trained operator." },
+      { question: "What should guests wear in the {name}?", answer: "Guests wear the protective items the operator specifies and must be completely dry. The operator checks this before every session." },
       { question: "Can a mini cryotherapy chamber fit in a small clinic?", answer: "That is what it is designed for. Share your room size and we will confirm the fit, power and ventilation." },
     ],
   },
@@ -484,7 +484,7 @@ const EXTRA: Record<string, Extra> = {
     benefits: [{ title: "Gift-Ready", description: "Popular for corporate and retail gifting.", metric: "Gifting" }],
     environments: [{ type: "Corporate Offices", description: "A desk-side tool for a quick reset." }],
     faqs: [
-      { question: "Is a mini massage gun as good as a full-size one?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size gun such as the Thrum Pro or Thrum Deep may suit you better." },
+      { question: "Is the {name} as good as a full-size massage gun?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size gun such as the Thrum Pro or Thrum Deep may suit you better." },
       ...GUN_FAQS,
     ],
   },
@@ -503,7 +503,7 @@ const EXTRA: Record<string, Extra> = {
     benefits: [{ title: "Gift-Ready", description: "Popular for corporate and retail gifting.", metric: "Gifting" }],
     environments: [{ type: "Corporate Offices", description: "A desk-side tool for a quick reset." }],
     faqs: [
-      { question: "Is a mini massage gun as good as a full-size one?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size Thrum may suit you better." },
+      { question: "Is the {name} as good as a full-size massage gun?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size Thrum may suit you better." },
       ...GUN_FAQS,
     ],
   },
@@ -530,9 +530,32 @@ type Input = {
   related: string[];
 };
 
+/** Short product names used to make shared questions product-specific ("{name}"). */
+const NAME: Record<string, string> = {
+  "halo-1a-infrared-sauna-single-full-spectrum": "Halo 1A",
+  "arctic-oval-cold-plunge": "Arctic Oval",
+  "arctic-octa-cold-plunge": "Arctic Octa",
+  "arctic-steel-stainless-steel-cold-plunge-tub": "Arctic Steel",
+  "arctic-barrel-cold-plunge-drum": "Arctic Barrel",
+  "arctic-cube-cryotherapy-chamber": "Arctic Cube",
+  "arctic-pod-mini-cryotherapy-chamber": "Arctic Pod",
+  "serene-classic-massage-chair": "Serene Classic",
+  "serene-lounge-lite-massage-chair": "Serene Lounge Lite",
+  "serene-360-swivel-massage-chair": "Serene 360 Swivel",
+  "pulsewave-restore-air-compression-recovery-system": "PulseWave Restore",
+  "thrum-mini-massage-gun": "Thrum Mini",
+  "thrum-mini-sonic-massage-gun": "Thrum Mini Sonic",
+};
+
+const named = (faq: ProductFaq, name: string): ProductFaq => ({
+  question: faq.question.replaceAll("{name}", name),
+  answer: faq.answer.replaceAll("{name}", name),
+});
+
 function detail(o: Input): ProductDetail {
   const f = FAMILY[o.family];
   const x = EXTRA[o.id] ?? {};
+  const name = NAME[o.id];
   return {
     id: o.id,
     subtitle: o.subtitle,
@@ -553,7 +576,9 @@ function detail(o: Input): ProductDetail {
       contraindications: [f.safety],
     },
     suitableEnvironments: [...(o.environments ?? f.environments), ...(x.environments ?? [])],
-    faqs: [...o.faqs, ...(x.faqs ?? []), f.safetyFaq, f.deliveryFaq, ...(o.specsPending ? [SPECS_PENDING_FAQ] : [])],
+    faqs: [...o.faqs, ...(x.faqs ?? []), f.safetyFaq, f.deliveryFaq, ...(o.specsPending ? [SPECS_PENDING_FAQ] : [])].map((q) =>
+      named(q, name),
+    ),
     relatedProductIds: o.related,
     keywords: o.keywords,
   };
@@ -1058,7 +1083,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
       { question: "Does the Serene Lounge Lite have heat?", answer: "Yes. The back massage combines kneading with heating." },
       { question: "Is the Serene Lounge Lite suitable for elderly users?", answer: "It has a lift function designed with older users in mind, simple controls and a 15-minute auto timer. Check with a doctor that massage suits each person." },
       { question: "How many airbags does it have?", answer: "Twelve: four on each side and four on the hips, with different intensities." },
-      { question: "What power does it need?", answer: "It runs from the supplied 12 V, 4 A adapter on a standard power point." },
+      { question: "What power does the Serene Lounge Lite need?", answer: "It runs from the supplied 12 V, 4 A adapter on a standard power point." },
     ],
     keywords: [
       "mini massage chair",
@@ -1147,7 +1172,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
       { question: "What massage does it give?", answer: "Rotary kneading and tapping on a flexible rail for the full, upper or lower back, or a fixed point, plus vibration and heat in the seat." },
       { question: "How big is the Serene 360 Swivel?", answer: "It measures 114 cm long, 68 cm wide and 116 cm high." },
       { question: "How much power does it use?", answer: "It runs at 96 W (DC 24 V, 4 A) from a standard power point." },
-      { question: "Can I choose the colour?", answer: "Yes. Colours can be customised to suit your interior; ask us for the options." },
+      { question: "Can I choose the colour of the Serene 360 Swivel?", answer: "Yes. Colours can be customised to suit your interior; ask us for the options." },
     ],
     keywords: [
       "swivel massage chair",
@@ -1227,7 +1252,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
     faqs: [
       { question: "What is a mini massage gun?", answer: "A smaller, lighter percussion massager that gives the same rapid-stroke massage as a full-size gun but fits in a pocket or bag." },
       { question: "How many attachments come with the Thrum Mini?", answer: "Five interchangeable attachments for broad and targeted massage." },
-      { question: "How long should I use a massage gun on one muscle?", answer: "About 1 to 2 minutes per area, starting on the lowest setting." },
+      { question: "How long should I use the {name} on one muscle?", answer: "About 1 to 2 minutes per area, starting on the lowest setting." },
       { question: "Thrum Mini or Thrum Lite: which should I choose?", answer: "The Thrum Mini is the most portable; the Thrum Lite is a full-size compact gun with a hot and cold head. We can help you compare." },
     ],
     keywords: ["mini massage gun", "portable massage gun India", "pocket massage gun", "massage gun for gym", "corporate gift massage gun", "Thrum Mini"],
@@ -1261,7 +1286,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
     faqs: [
       { question: "What is a sonic head on a massage gun?", answer: "A dedicated attachment designed for focused, targeted massage on smaller areas." },
       { question: "Thrum Mini or Thrum Mini Sonic: what is the difference?", answer: "The Thrum Mini comes with five attachments for versatility; the Mini Sonic uses a single sonic head for focused massage." },
-      { question: "How long should I use a massage gun on one muscle?", answer: "About 1 to 2 minutes per area, starting on the lowest setting." },
+      { question: "How long should I use the {name} on one muscle?", answer: "About 1 to 2 minutes per area, starting on the lowest setting." },
     ],
     keywords: ["sonic massage gun", "mini massage gun", "handheld massager India", "travel massage gun", "Thrum Mini Sonic"],
     related: ["thrum-mini-massage-gun", "percussion-gun-jm04sa", "percussion-massager-jm019"],

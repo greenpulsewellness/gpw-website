@@ -1331,8 +1331,8 @@ export const products: Product[] = [
   {
     id: "sauna-blanket-rl301",
     name: "Ember Wrap Far Infrared Sauna Blanket",
-    category: "Heat & Thermal Therapy",
-    modality: "heat",
+    category: "Light & Photobiomodulation",
+    modality: "light",
     subCategory: "Thermal & Red Light Blankets",
     brand: "EMBER / AURORA",
     url: "/products/sauna-blanket-rl301",
@@ -1344,8 +1344,8 @@ export const products: Product[] = [
   {
     id: "red-light-blanket-rl302",
     name: "Aurora Wrap Red Light Therapy Blanket",
-    category: "Heat & Thermal Therapy",
-    modality: "heat",
+    category: "Light & Photobiomodulation",
+    modality: "light",
     subCategory: "Thermal & Red Light Blankets",
     brand: "EMBER / AURORA",
     url: "/products/red-light-blanket-rl302",

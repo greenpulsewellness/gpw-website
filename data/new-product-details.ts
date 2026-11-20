@@ -203,6 +203,312 @@ const SPECS_PENDING_FAQ: ProductFaq = {
   answer: "Send an enquiry and we will share the full specification sheet and photos with your quote.",
 };
 
+/**
+ * Extra depth for each page: buying guidance, placement, care, range comparisons and more
+ * customer questions. Merged into each detail() below. Same rules: no invented specs, no
+ * treatment claims, no prices.
+ */
+type Extra = {
+  overview?: string[];
+  points?: string[];
+  features?: ProductFeature[];
+  benefits?: { title: string; description: string; metric?: string }[];
+  environments?: { type: string; description: string }[];
+  included?: string[];
+  faqs?: ProductFaq[];
+};
+
+const PLUNGE_CARE_FAQS: ProductFaq[] = [
+  {
+    question: "How often should I change the water in a cold plunge?",
+    answer:
+      "It depends on how many people use it and how well the water is kept. Showering before each plunge, keeping the lid on and following the supplied water-care routine all help the water last longer. We walk you through the routine at handover.",
+  },
+  {
+    question: "What temperature should a cold plunge be?",
+    answer:
+      "It is a personal choice, and it is best to start less cold and for less time, then build up gradually. Follow the guidance of your wellness professional; the chiller lets you set and hold the temperature you choose.",
+  },
+  {
+    question: "How long should you stay in a cold plunge?",
+    answer:
+      "Beginners usually start with very short plunges and build up slowly. Follow your wellness professional's advice, get out if you feel unwell, and never plunge alone.",
+  },
+];
+
+const PLUNGE_FEATURES: ProductFeature[] = [
+  { title: "Set-and-Hold Temperature", description: "Choose your water temperature on the chiller and it holds it between sessions.", iconName: "ThermometerSnowflake" },
+  { title: "Planned Installation", description: "Power, water fill and drainage planned with you before delivery.", iconName: "Layers" },
+  { title: "Handover & Care Routine", description: "We show you how to run the chiller and look after the water.", iconName: "ShieldCheck" },
+];
+
+const PLUNGE_ENVIRONMENTS = [
+  { type: "Physio & Recovery Studios", description: "A cold station next to treatment and compression bays." },
+  { type: "Hotels & Resorts", description: "A contrast-therapy amenity beside the sauna or pool." },
+];
+
+const CHAIR_FAQS: ProductFaq[] = [
+  {
+    question: "How long should a massage chair session be?",
+    answer: "Most people enjoy 15 to 30 minutes. Start with shorter, gentler sessions and let the auto timer end the programme.",
+  },
+  {
+    question: "How do I clean a massage chair?",
+    answer: "Wipe the upholstery with a soft, slightly damp cloth and a mild cleaner, and keep the chair out of direct sunlight. Avoid harsh chemicals. We share care guidance at handover.",
+  },
+];
+
+const GUN_FAQS: ProductFaq[] = [
+  {
+    question: "Should I use a massage gun before or after a workout?",
+    answer: "Both. Many people use a short, light session to warm up before training and a slower session to cool down afterwards.",
+  },
+  {
+    question: "How do I charge and look after a massage gun?",
+    answer: "Charge it with the supplied cable, keep the attachments clean, and store it in a dry place. Don't use it while it is charging.",
+  },
+];
+
+const EXTRA: Record<string, Extra> = {
+  "halo-1a-infrared-sauna-single-full-spectrum": {
+    overview: [
+      "Because the Halo 1A warms you directly rather than heating a whole room of air, it is ready for a session after a short preheat and runs at temperatures that many people find easier and more comfortable than a traditional sauna.",
+      "It makes a natural partner for a cold plunge such as the Arctic Oval or Arctic Ring if you want to build a contrast routine at home, and for compression boots after training.",
+    ],
+    benefits: [{ title: "Quiet Ritual", description: "Music, soft LED light and warmth make it easy to unwind.", metric: "Bluetooth" }],
+    environments: [{ type: "Physio & Recovery Studios", description: "A compact warm-up cabin before hands-on sessions." }],
+    included: ["Assembly and testing by our team", "Care and cleaning guidance"],
+    faqs: [
+      { question: "How long does an infrared sauna take to heat up?", answer: "Infrared cabins warm up much faster than traditional saunas. Allow a short preheat of around 10 to 15 minutes before your session." },
+      { question: "How do I clean an infrared sauna?", answer: "Sit on a towel, wipe the bench and floor with a damp cloth after use, and leave the door open to air the cabin. Avoid harsh chemicals on the hemlock." },
+      { question: "Can I put the Halo 1A in a bedroom or bathroom?", answer: "Yes, as long as there is a suitable power point and some ventilation. Keep it away from direct water spray in a bathroom. We check the spot with you before delivery." },
+    ],
+  },
+
+  "arctic-oval-cold-plunge": {
+    overview: [
+      "If you are setting up a recovery corner at home, the Arctic Oval pairs naturally with a single-person infrared sauna such as the Halo 1 or Halo 1A for a heat-then-cold routine.",
+      "Choose the Arctic Oval if you want a simple, space-friendly plunge for one; choose the Arctic Octa for two people at once, or the Arctic Steel and Arctic Barrel for a more premium or outdoor look.",
+    ],
+    points: ["Sized for homes, studios and smaller gyms."],
+    features: PLUNGE_FEATURES,
+    benefits: [
+      { title: "Daily Ready", description: "Water held at your temperature, ready when you are.", metric: "Always On" },
+      { title: "Pairs with Heat", description: "Build a sauna-and-plunge routine at home.", metric: "Contrast" },
+    ],
+    environments: PLUNGE_ENVIRONMENTS,
+    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    faqs: PLUNGE_CARE_FAQS,
+  },
+
+  "arctic-octa-cold-plunge": {
+    overview: [
+      "Two-person plunges help busy floors move people through faster: teammates, training partners or couples can plunge together instead of queuing for a single tub.",
+      "Pair it with a group sauna such as the Halo 3 or Halo Hybrid 3 for a shared contrast area, or with PulseWave compression for a full team recovery room.",
+    ],
+    points: ["Suits gyms, teams and spas with steady footfall."],
+    features: PLUNGE_FEATURES,
+    benefits: [
+      { title: "Faster Throughput", description: "Two people per session on busy floors.", metric: "2× Capacity" },
+      { title: "Centrepiece Shape", description: "An eight-sided tub that stands out on a recovery floor.", metric: "Octagonal" },
+    ],
+    environments: PLUNGE_ENVIRONMENTS,
+    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    faqs: [
+      { question: "Arctic Octa or Arctic Tub: which is better for a gym?", answer: "The Arctic Octa lets two people plunge together; the Arctic Tub is a full-size single tub with two-stage filtration. We can help you choose based on your footfall and space." },
+      ...PLUNGE_CARE_FAQS,
+    ],
+  },
+
+  "arctic-steel-stainless-steel-cold-plunge-tub": {
+    overview: [
+      "Stainless steel suits wet, high-use environments and keeps its clean look over time, so the Arctic Steel works as well on a hotel pool deck or spa floor as in a private home gym.",
+      "It pairs well with the Halo saunas for contrast therapy and gives a more premium finish than a composite tub.",
+    ],
+    points: ["A premium finish suited to spas, hotels and high-end homes."],
+    features: PLUNGE_FEATURES,
+    benefits: [
+      { title: "Built to Last", description: "Stainless steel suits wet, busy recovery areas.", metric: "Durable" },
+      { title: "Design-Led", description: "A clean, modern look for premium interiors.", metric: "Premium" },
+    ],
+    environments: PLUNGE_ENVIRONMENTS,
+    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    faqs: [
+      { question: "Arctic Steel or Arctic Barrel: which should I choose?", answer: "The Arctic Steel is an oval stainless tub with a sleek, modern look; the Arctic Barrel is an upright drum in steel or wood that takes less floor space. We can share photos of both." },
+      ...PLUNGE_CARE_FAQS,
+    ],
+  },
+
+  "arctic-barrel-cold-plunge-drum": {
+    overview: [
+      "Barrel plunges are popular at resorts and wellness retreats because they look at home outdoors, next to a sauna cabin, pool or garden, and take up little floor space.",
+      "Pair the wood finish with a timber sauna for a Nordic-style contrast area, or the steel finish with a modern gym recovery zone.",
+    ],
+    points: ["Deep, upright immersion in a small floor area."],
+    features: PLUNGE_FEATURES,
+    benefits: [
+      { title: "Resort Look", description: "A natural fit beside saunas, pools and gardens.", metric: "Outdoor-Friendly" },
+      { title: "Deep Immersion", description: "An upright tub for a full-depth plunge.", metric: "Deep" },
+    ],
+    environments: [
+      { type: "Resorts & Wellness Retreats", description: "A striking outdoor plunge next to a sauna or pool." },
+      ...PLUNGE_ENVIRONMENTS,
+    ],
+    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    faqs: [
+      { question: "Can a barrel cold plunge be placed outdoors?", answer: "Yes, barrel plunges are popular outdoors. Tell us the location and we will plan shade, power, water and drainage, and suggest the best finish." },
+      ...PLUNGE_CARE_FAQS,
+    ],
+  },
+
+  "arctic-cube-cryotherapy-chamber": {
+    overview: [
+      "For operators, the Arctic Cube turns a few square metres into a premium, bookable service: sessions are short, so one chamber can see many guests across a day.",
+      "Pair it with saunas, cold plunges and compression to build a complete heat-cold-recovery journey, a format many longevity and performance centres use.",
+    ],
+    benefits: [{ title: "Short Sessions", description: "A few minutes per guest keeps throughput high.", metric: "High Throughput" }],
+    environments: [{ type: "Longevity & Medical-Wellness Clinics", description: "A premium addition to a structured wellness programme." }],
+    included: ["Site review and installation by our team", "Operator training at handover"],
+    faqs: [
+      { question: "How long is a cryotherapy session?", answer: "Sessions are short, typically a few minutes, and the trained operator sets the time for each guest." },
+      { question: "What should guests wear in a cryotherapy chamber?", answer: "Guests wear the protective items the operator specifies, such as gloves, socks and footwear, and must be completely dry. The operator checks this before every session." },
+      { question: "Is the Arctic Cube suitable for a gym?", answer: "Yes, for gyms with a trained operator, a ventilated room and a liquid nitrogen supply. Many gyms offer it as a premium add-on to memberships." },
+    ],
+  },
+
+  "arctic-pod-mini-cryotherapy-chamber": {
+    overview: [
+      "A compact chamber lets smaller studios and clinics add cryotherapy as a premium service without redesigning their floor plan.",
+      "Because sessions are only a few minutes long, one unit can serve many guests in a day, making it easy to add to an existing recovery menu alongside saunas, plunges and compression.",
+    ],
+    points: ["Operator monitoring for every session."],
+    features: [
+      { title: "Short Sessions", description: "A few minutes per guest.", iconName: "Zap" },
+      { title: "Site Review", description: "We check power and ventilation before installation.", iconName: "ShieldCheck" },
+      { title: "Operator Training", description: "Training for your staff at handover.", iconName: "Users" },
+    ],
+    benefits: [
+      { title: "Premium Add-On", description: "A standout service for studios and clinics.", metric: "Signature" },
+      { title: "High Throughput", description: "Short sessions let one unit serve many guests.", metric: "Many / Day" },
+    ],
+    environments: [{ type: "Boutique Studios & Clinics", description: "Cryotherapy without a large dedicated room." }],
+    included: ["Site review and installation by our team", "Operator training at handover"],
+    faqs: [
+      { question: "How long is a cryotherapy session?", answer: "Sessions are short, typically a few minutes, set by the trained operator." },
+      { question: "What should guests wear in a cryotherapy chamber?", answer: "Guests wear the protective items the operator specifies and must be completely dry. The operator checks this before every session." },
+      { question: "Can a mini cryotherapy chamber fit in a small clinic?", answer: "That is what it is designed for. Share your room size and we will confirm the fit, power and ventilation." },
+    ],
+  },
+
+  "serene-classic-massage-chair": {
+    overview: [
+      "It is a good fit for families who want a dependable chair everyone can use, and for businesses that want a comfortable amenity in a lounge or waiting area without the footprint or complexity of a flagship robotic chair.",
+      "If space is tight, look at the compact Serene Lounge Lite; for a designer swivel chair, the Serene 360 Swivel; and for the most advanced massage, the Serene Elite.",
+    ],
+    points: ["Simple enough for every member of the household."],
+    features: [
+      { title: "Easy Controller", description: "Clear controls that anyone can use.", iconName: "Monitor" },
+      { title: "Comfortable Upholstery", description: "Soft, easy-to-wipe finish.", iconName: "Sparkles" },
+      { title: "Delivered & Set Up", description: "Positioned and demonstrated by our team.", iconName: "ShieldCheck" },
+    ],
+    benefits: [
+      { title: "Family-Friendly", description: "One chair the whole household can use.", metric: "All Ages" },
+      { title: "Business-Ready", description: "A comfortable amenity for lounges and waiting areas.", metric: "Lounge" },
+    ],
+    environments: [{ type: "Corporate Offices", description: "A break-room chair for a quick reset during the day." }],
+    included: ["Delivery, positioning and demonstration by our team"],
+    faqs: [
+      { question: "Is the Serene Classic suitable for an office?", answer: "Yes. A full-body chair in a break room gives staff a quick, easy way to relax during the day." },
+      ...CHAIR_FAQS,
+    ],
+  },
+
+  "serene-lounge-lite-massage-chair": {
+    overview: [
+      "It is a natural choice for senior living rooms, bedrooms and small apartments, and for hotels or clinics that want a comfortable massage seat without giving up floor space.",
+      "Pair it with PulseWave compression boots or a Frostfire pad for a complete comfort corner.",
+    ],
+    benefits: [{ title: "Choose Your Colour", description: "Other materials and colours available.", metric: "Custom" }],
+    included: ["Delivery and demonstration by our team"],
+    faqs: [
+      { question: "Can I move the Serene Lounge Lite between rooms?", answer: "Yes. At 9.1 kg it is light enough to reposition by hand." },
+      { question: "Serene Lounge Lite or Serene 360 Swivel: which should I choose?", answer: "The Lounge Lite is a light, compact armchair with kneading, heat and airbags; the 360 Swivel is a larger reclining lounge chair on a rotating base with more massage modes." },
+      ...CHAIR_FAQS,
+    ],
+  },
+
+  "serene-360-swivel-massage-chair": {
+    overview: [
+      "Unlike a bulky robotic chair, it looks like a piece of designer furniture, so it fits naturally into living rooms, hotel suites and executive lounges where appearance matters as much as comfort.",
+    ],
+    benefits: [{ title: "Full Experience", description: "Massage, sound, scent and recline in one chair.", metric: "Multi-Sensory" }],
+    included: ["Delivery, positioning and demonstration by our team"],
+    faqs: [
+      { question: "Is the Serene 360 Swivel good for a hotel suite?", answer: "Yes. It looks like a designer armchair, swivels to face the room and adds massage, Bluetooth sound and scent, which suits suites and executive lounges." },
+      ...CHAIR_FAQS,
+    ],
+  },
+
+  "pulsewave-restore-air-compression-recovery-system": {
+    overview: [
+      "Sessions need no effort from the user: sit or lie back, zip the sleeves, choose a setting and relax, which makes compression one of the easiest recovery services to run on a busy floor.",
+      "It pairs well with a sauna and cold plunge for a full recovery circuit, or with a massage chair in a relaxation lounge.",
+    ],
+    points: ["Relax hands-free while the system runs."],
+    features: [
+      { title: "Hands-Free Sessions", description: "Sit back and relax while it runs.", iconName: "Armchair" },
+      { title: "Shared-Use Friendly", description: "Washable lining for busy studios.", iconName: "Users" },
+      { title: "Setup & Training", description: "We show your team how to fit and clean the sleeves.", iconName: "ShieldCheck" },
+    ],
+    benefits: [{ title: "Easy to Run", description: "Little staff time per session.", metric: "Low Effort" }],
+    environments: [{ type: "Senior Living", description: "A gentle, seated leg-comfort session in a lounge." }],
+    included: ["Setup and training by our team"],
+    faqs: [
+      { question: "How do I clean compression boots between users?", answer: "Remove and wash the inner lining as directed, and wipe the outer sleeves with a mild cleaner. We share a cleaning routine at handover." },
+      { question: "Can I use compression boots every day?", answer: "Many people use them regularly as part of their recovery routine. Follow the supplied guidance and speak to a medical professional if you have any health conditions." },
+      { question: "Are compression boots good for a gym or physio studio?", answer: "Yes. They are easy to run, need little staff time and suit post-training or post-session relaxation." },
+    ],
+  },
+
+  "thrum-mini-massage-gun": {
+    overview: [
+      "Mini massage guns are ideal for quick sessions before and after a workout, at the desk, or when travelling, when a full-size gun would be too bulky.",
+      "For deeper, longer sessions, look at the full-size Thrum Pro or Thrum Deep; for a different feel in the same small size, the Thrum Mini Sonic.",
+    ],
+    points: ["Ideal for quick warm-ups and cool-downs."],
+    features: [
+      { title: "Travel-Friendly", description: "Fits a carry-on, gym bag or drawer.", iconName: "Move" },
+      { title: "Gift-Ready", description: "A popular choice for corporate and retail gifting.", iconName: "Award" },
+      { title: "Bulk Supply", description: "Available for gyms, teams and retail.", iconName: "Users" },
+    ],
+    benefits: [{ title: "Gift-Ready", description: "Popular for corporate and retail gifting.", metric: "Gifting" }],
+    environments: [{ type: "Corporate Offices", description: "A desk-side tool for a quick reset." }],
+    faqs: [
+      { question: "Is a mini massage gun as good as a full-size one?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size gun such as the Thrum Pro or Thrum Deep may suit you better." },
+      ...GUN_FAQS,
+    ],
+  },
+
+  "thrum-mini-sonic-massage-gun": {
+    overview: [
+      "It is ideal for quick, focused relief on the shoulders, upper back, calves and forearms before and after training, at the desk or while travelling.",
+      "For more attachments in the same small size, look at the Thrum Mini; for longer, deeper sessions, the full-size Thrum Pro or Thrum Deep.",
+    ],
+    points: ["Ideal for quick sessions on the go."],
+    features: [
+      { title: "Travel-Friendly", description: "Fits a carry-on, gym bag or drawer.", iconName: "Move" },
+      { title: "Gift-Ready", description: "A popular choice for corporate and retail gifting.", iconName: "Award" },
+      { title: "Bulk Supply", description: "Available for gyms, teams and retail.", iconName: "Users" },
+    ],
+    benefits: [{ title: "Gift-Ready", description: "Popular for corporate and retail gifting.", metric: "Gifting" }],
+    environments: [{ type: "Corporate Offices", description: "A desk-side tool for a quick reset." }],
+    faqs: [
+      { question: "Is a mini massage gun as good as a full-size one?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size Thrum may suit you better." },
+      ...GUN_FAQS,
+    ],
+  },
+};
+
 type Input = {
   id: string;
   family: Family;
@@ -226,18 +532,19 @@ type Input = {
 
 function detail(o: Input): ProductDetail {
   const f = FAMILY[o.family];
+  const x = EXTRA[o.id] ?? {};
   return {
     id: o.id,
     subtitle: o.subtitle,
     tagline: o.tagline,
-    overview: o.overview,
-    mechanismOfAction: { heading: o.heading, description: o.mechanism, points: o.points },
-    features: o.features,
-    benefits: o.benefits,
+    overview: [...o.overview, ...(x.overview ?? [])],
+    mechanismOfAction: { heading: o.heading, description: o.mechanism, points: [...o.points, ...(x.points ?? [])] },
+    features: [...o.features, ...(x.features ?? [])],
+    benefits: [...o.benefits, ...(x.benefits ?? [])],
     specGroups: o.specsPending
       ? [...o.specGroups, { category: "Full Specifications", items: [{ label: "Dimensions, power and materials", value: "Shared with your quote" }] }]
       : o.specGroups,
-    whatsIncluded: o.included,
+    whatsIncluded: [...o.included, ...(x.included ?? [])],
     protocol: {
       recommendedDuration: f.duration,
       frequency: f.frequency,
@@ -245,8 +552,8 @@ function detail(o: Input): ProductDetail {
       protocolSteps: f.steps,
       contraindications: [f.safety],
     },
-    suitableEnvironments: o.environments ?? f.environments,
-    faqs: [...o.faqs, f.safetyFaq, f.deliveryFaq, ...(o.specsPending ? [SPECS_PENDING_FAQ] : [])],
+    suitableEnvironments: [...(o.environments ?? f.environments), ...(x.environments ?? [])],
+    faqs: [...o.faqs, ...(x.faqs ?? []), f.safetyFaq, f.deliveryFaq, ...(o.specsPending ? [SPECS_PENDING_FAQ] : [])],
     relatedProductIds: o.related,
     keywords: o.keywords,
   };

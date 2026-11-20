@@ -99,7 +99,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "How long does a charge last?", answer: "About 2.5 hours of use, with about 3 hours to charge." },
       { question: "Do the boots connect to each other?", answer: "Yes, Bluetooth synchronises both boots." },
     ],
-    related: ["pulsewave-glow-wireless-compression-boots-with-infrared-light", "pulsewave-charge-rechargeable-air-compression-boots", "compression-system-konbest-9690k"],
+    related: ["pulsewave-4-air-compression-boots-wireless-app-control", "pulsewave-restore-air-compression-recovery-system", "pulsewave-pro-8-air-compression-recovery-system-8-chamber"],
   }),
 
   "pulsewave-glow-wireless-compression-boots-with-infrared-light": compression({
@@ -292,7 +292,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "Can I switch off some chambers?", answer: "Yes, the touch controller supports individual chamber selection." },
       { question: "How long can a session run?", answer: "The timer is adjustable from 15 to 60 minutes in 5-minute steps." },
     ],
-    related: ["compression-system-konbest-9690k", "pulsewave-charge-rechargeable-air-compression-boots", "compression-boots-dj-sets"],
+    related: ["pulsewave-pro-8-air-compression-recovery-system-8-chamber", "pulsewave-restore-air-compression-recovery-system", "compression-boots-dj-sets"],
   }),
 
   "compression-system-konbest-9690k": compression({
@@ -376,7 +376,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "How is it different from the Pro 6?", answer: "It has eight chambers instead of six, for finer zone control, with the same 30–260 mmHg range." },
       { question: "How long does the battery last?", answer: "2 to 5 hours." },
     ],
-    related: ["compression-system-konbest-9690k", "pulsewave-max-8-chamber-air-compression-recovery-system", "pulsewave-4-air-compression-boots-wireless-app-control"],
+    related: ["pulsewave-max-8-chamber-air-compression-recovery-system", "pulsewave-restore-air-compression-recovery-system", "pulsewave-4-air-compression-boots-wireless-app-control"],
   }),
 
   "pulsewave-4-air-compression-boots-wireless-app-control": compression({
@@ -416,7 +416,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "Can each leg be set separately?", answer: "Yes, each leg can have its own pressure and mode." },
       { question: "Does it have an app?", answer: "Yes, for iOS and Android." },
     ],
-    related: ["pulsewave-4-plus-air-compression-boots", "pulsewave-4-direct-air-compression-boots", "pulsewave-5-portable-air-compression-boots"],
+    related: ["pulsewave-4-plus-air-compression-boots", "compression-boots-dj-sets", "pulsewave-restore-air-compression-recovery-system"],
   }),
 
   "pulsewave-4-plus-air-compression-boots": compression({
@@ -455,7 +455,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "Does it use hoses?", answer: "No. Pump modules dock directly on the boots." },
       { question: "How long does the battery last?", answer: "1 to 3 hours." },
     ],
-    related: ["pulsewave-4-air-compression-boots-wireless-app-control", "pulsewave-4-direct-air-compression-boots", "pulsewave-5-portable-air-compression-boots"],
+    related: ["pulsewave-4-air-compression-boots-wireless-app-control", "compression-boots-dj-sets", "pulsewave-max-8-chamber-air-compression-recovery-system"],
   }),
 
   "pulsewave-4-direct-air-compression-boots": compression({

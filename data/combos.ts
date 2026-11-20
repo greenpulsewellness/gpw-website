@@ -16,21 +16,24 @@ import type { SolutionId } from "./home";
 
 const P = {
   "Halo 1": "infrared-sauna-single-full-spectrum-mstar",
+  "Halo 1A": "halo-1a-infrared-sauna-single-full-spectrum",
   "Halo 2": "infrared-sauna-double-full-spectrum-mstar",
   "Halo 3": "infrared-sauna-group-full-spectrum-mstar",
   "Halo Hybrid 3": "infrared-sauna-group-combination-mstar",
   "Arctic Ring": "cold-plunge-single-round-yg",
   "Arctic Tub": "cold-plunge-tub-new-ice-bath",
-  "Arctic Fold": "cold-plunge-foldable-aircore",
-  "Arctic Zero": "cryo-mini-cryome",
-  "Luma Stand": "led-therapy-full-stand",
+  "Arctic Oval": "arctic-oval-cold-plunge",
+  "Arctic Octa": "arctic-octa-cold-plunge",
+  "Arctic Steel": "arctic-steel-stainless-steel-cold-plunge-tub",
+  "Arctic Barrel": "arctic-barrel-cold-plunge-drum",
+  "Arctic Cube": "arctic-cube-cryotherapy-chamber",
+  "Arctic Pod": "arctic-pod-mini-cryotherapy-chamber",
   "Luma Stand Pro": "led-therapy-full-stand-2",
-  "Luma Dome": "led-therapy-full-body-stand-chamber",
   "Luma Cocoon": "led-therapy-full-body-clam-1-m6",
   "Luma Cocoon Pro": "led-therapy-full-body-clam-2-m6l",
-  "Luma Tower": "led-stand-gy-t320",
-  "Luma Panel": "led-bracket-panel-mid",
-  "Luma Spot": "led-lamp-focus",
+  "Luma Go 500": "luma-go-portable-red-light-stand",
+  "Luma Go 1000": "luma-go-1000-portable-red-light-stand",
+  "Luma Go 1500": "luma-go-1500-portable-red-light-stand",
   "Luma Beam Quad": "led-handheld-gy-eust01",
   "Luma Beam Wand": "led-handheld-gy-hl-001",
   "Luma Beam Crown": "led-cap-gy-hgci",
@@ -41,14 +44,17 @@ const P = {
   "Oxa Cube Duo": "hbot-double-cube-chamber",
   "Serene Mid": "massage-chair-mid-range-lion",
   "Serene Elite": "massage-chair-elite-ms131",
-  "Serene Lounge": "lounge-sl-massage-chair",
-  "Serene Comfort": "comfort-sl-massage-chair",
-  "Serene 360": "lounge-360-massage-chair",
+  "Serene Classic": "serene-classic-massage-chair",
+  "Serene Lounge Lite": "serene-lounge-lite-massage-chair",
+  "Serene 360 Swivel": "serene-360-swivel-massage-chair",
   "PulseWave Go": "compression-boots-dj-sets",
-  "PulseWave Pro 6": "compression-system-konbest-9690k",
+  "PulseWave Pro 8": "pulsewave-pro-8-air-compression-recovery-system-8-chamber",
+  "PulseWave Restore": "pulsewave-restore-air-compression-recovery-system",
   "Thrum Lite": "percussion-gun-jm04sa",
   "Thrum Pro": "percussion-massager-jm003",
   "Thrum Deep": "percussion-massager-jm019",
+  "Thrum Mini": "thrum-mini-massage-gun",
+  "Thrum Mini Sonic": "thrum-mini-sonic-massage-gun",
   "Ember Wrap": "sauna-blanket-rl301",
   "Aurora Wrap": "red-light-blanket-rl302",
   "Frostfire Pad": "cold-therapy-unit-806pro",
@@ -97,7 +103,7 @@ export type Combo = {
   acquisition: "Buy or lease" | "Rent";
 };
 
-export const comboSegments: { id: ComboSegment; label: string }[] = [
+const allComboSegments: { id: ComboSegment; label: string }[] = [
   { id: "gyms", label: "Gyms & fitness" },
   { id: "spas", label: "Spas & hotels" },
   { id: "longevity", label: "Longevity centres" },
@@ -110,7 +116,7 @@ export const comboSegments: { id: ComboSegment; label: string }[] = [
   { id: "care", label: "Hospitals & homecare" },
 ];
 
-export const comboTiers: ComboTier[] = ["Essentials", "Signature", "Elite"];
+const allComboTiers: ComboTier[] = ["Essentials", "Signature", "Elite"];
 
 export const siteNeedLabels: Record<SiteNeed, string> = {
   sauna: "Sauna: dedicated power point and a ventilated room",
@@ -129,7 +135,8 @@ export const comboSafetyNote =
 /* Combos                                                              */
 /* ------------------------------------------------------------------ */
 
-export const combos: Combo[] = [
+/** Every combo, including archived ones (kept so they can come back). The site uses `combos`. */
+export const allCombos: Combo[] = [
   {
     id: "revive-contrast-corner",
     code: "C01",
@@ -139,7 +146,7 @@ export const combos: Combo[] = [
     segment: "gyms",
     audience: "Gyms & fitness studios",
     tier: "Essentials",
-    items: [["Halo 1", 1], ["Arctic Fold", 1], ["PulseWave Go", 4]],
+    items: [["Halo 1", 1], ["Arctic Oval", 1], ["PulseWave Go", 4]],
     pitch: "The smallest complete recovery zone: heat, cold and compression in one corner.",
     usage: "Heat, then cold, then compression: a 45-minute member circuit.",
     needs: ["sauna"],
@@ -154,7 +161,7 @@ export const combos: Combo[] = [
     segment: "gyms",
     audience: "Gyms & fitness studios",
     tier: "Signature",
-    items: [["Halo 2", 1], ["Arctic Tub", 1], ["PulseWave Go", 4], ["Luma Stand", 1], ["Serene Mid", 1]],
+    items: [["Halo 2", 1], ["Arctic Tub", 1], ["PulseWave Go", 4], ["Luma Go 1500", 1], ["Serene Mid", 1]],
     pitch: "The combo most gyms should buy: a real contrast-therapy lab you can sell as a paid add-on membership.",
     usage: "Heat 20 min, cold 3 min, a light session and compression, with the massage chair as the cool-down.",
     needs: ["sauna", "plunge"],
@@ -172,9 +179,9 @@ export const combos: Combo[] = [
     items: [
       ["Halo 3", 1],
       ["Arctic Tub", 1],
-      ["Luma Stand", 1],
+      ["Luma Stand Pro", 1],
       ["Serene Elite", 1],
-      ["PulseWave Pro 6", 4],
+      ["PulseWave Pro 8", 4],
       ["Aurora Wrap", 1],
       ["Thrum Pro", 2],
     ],
@@ -192,7 +199,7 @@ export const combos: Combo[] = [
     segment: "spas",
     audience: "Spas & hotel wellness",
     tier: "Essentials",
-    items: [["Halo 2", 1], ["Serene Lounge", 1], ["Luma Mask Duo", 1]],
+    items: [["Halo 2", 1], ["Serene Lounge Lite", 1], ["Luma Mask Duo", 1]],
     pitch: "The three things spa guests book most: sauna, massage chair and a facial light session. A low-capex start to a hotel wellness corner.",
     usage: "Sauna, then massage chair, then a face and neck LED mask as a guest ritual.",
     needs: ["sauna"],
@@ -207,7 +214,7 @@ export const combos: Combo[] = [
     segment: "spas",
     audience: "Spas & hotel wellness",
     tier: "Signature",
-    items: [["Halo Hybrid 3", 1], ["Serene Comfort", 1], ["Arctic Tub", 1], ["Aurora Wrap", 1], ["Luma Mask Duo", 1]],
+    items: [["Halo Hybrid 3", 1], ["Serene Classic", 1], ["Arctic Tub", 1], ["Aurora Wrap", 1], ["Luma Mask Duo", 1]],
     pitch: "A hybrid group sauna for couples and groups, a plunge for contrast and a red-light wrap for private rooms.",
     usage: "Group sauna and plunge, then the wrap and chair in a private room.",
     needs: ["sauna", "plunge"],
@@ -227,8 +234,8 @@ export const combos: Combo[] = [
       ["Arctic Tub", 1],
       ["Luma Cocoon", 1],
       ["Serene Elite", 1],
-      ["Serene 360", 1],
-      ["PulseWave Pro 6", 2],
+      ["Serene 360 Swivel", 1],
+      ["PulseWave Pro 8", 2],
       ["Aurora Wrap", 1],
     ],
     pitch: "A full wellness floor for luxury properties: heat, cold, full-body light, two chair experiences and compression.",
@@ -245,7 +252,7 @@ export const combos: Combo[] = [
     segment: "longevity",
     audience: "Longevity & wellness centres",
     tier: "Essentials",
-    items: [["Halo 2", 1], ["Arctic Ring", 1], ["Luma Stand", 1]],
+    items: [["Halo 2", 1], ["Arctic Ring", 1], ["Luma Stand Pro", 1]],
     pitch: "An entry point to longevity: heat, cold and light, the three pillars most longevity programmes are built on.",
     usage: "A weekly heat, cold and light routine sold as a membership.",
     needs: ["sauna", "plunge"],
@@ -278,11 +285,11 @@ export const combos: Combo[] = [
     items: [
       ["Halo 3", 1],
       ["Arctic Tub", 1],
-      ["Arctic Zero", 1],
+      ["Arctic Pod", 1],
       ["Luma Cocoon Pro", 1],
       ["Oxa Cube Duo", 1],
       ["Serene Elite", 1],
-      ["PulseWave Pro 6", 4],
+      ["PulseWave Pro 8", 4],
       ["Aurora Wrap", 1],
     ],
     pitch: "The full institute: every pillar, including cryo and a double hyperbaric chamber. Positions the centre as a destination.",
@@ -299,8 +306,8 @@ export const combos: Combo[] = [
     segment: "residential",
     audience: "Residential wellness",
     tier: "Essentials",
-    items: [["Halo 1", 1], ["Arctic Fold", 1], ["PulseWave Go", 2]],
-    pitch: "A home sauna with a foldable plunge and two sets of compression boots for the household.",
+    items: [["Halo 1", 1], ["Arctic Oval", 1], ["PulseWave Go", 2]],
+    pitch: "A home sauna with a compact oval plunge and two sets of compression boots for the household.",
     usage: "An evening routine: sauna, cold dip, compression.",
     needs: ["sauna"],
     acquisition: "Buy or lease",
@@ -314,7 +321,7 @@ export const combos: Combo[] = [
     segment: "residential",
     audience: "Residential wellness",
     tier: "Signature",
-    items: [["Halo 2", 1], ["Arctic Ring", 1], ["Serene Lounge", 1], ["PulseWave Go", 2], ["Luma Beam Quad", 1]],
+    items: [["Halo 2", 1], ["Arctic Ring", 1], ["Serene Lounge Lite", 1], ["PulseWave Go", 2], ["Luma Beam Quad", 1]],
     pitch: "A private wellness room for villas and premium apartments: a sauna for two, plunge, lounge chair and a handheld device.",
     usage: "A weekend wellness routine for a couple or family.",
     needs: ["sauna", "plunge", "handheld"],
@@ -332,7 +339,7 @@ export const combos: Combo[] = [
     items: [
       ["Halo 2", 1],
       ["Arctic Tub", 1],
-      ["Luma Stand", 1],
+      ["Luma Go 1500", 1],
       ["Serene Elite", 1],
       ["PulseWave Go", 2],
       ["Aurora Wrap", 1],
@@ -352,7 +359,7 @@ export const combos: Combo[] = [
     segment: "rehab",
     audience: "Physio & chiropractic centres",
     tier: "Essentials",
-    items: [["PulseWave Pro 6", 1], ["Frostfire Pad", 1], ["Thrum Deep", 1]],
+    items: [["PulseWave Pro 8", 1], ["Frostfire Pad", 1], ["Thrum Deep", 1]],
     pitch: "Add-on recovery tools for a physio practice: compression, cold/heat and a deep percussion gun. Pairs with traction tables later.",
     usage: "Cold/heat pad, then compression, then gun work as part of a session.",
     needs: [],
@@ -367,8 +374,8 @@ export const combos: Combo[] = [
     segment: "rehab",
     audience: "Physio & chiropractic centres",
     tier: "Signature",
-    items: [["PulseWave Pro 6", 1], ["Frostfire Pad", 1], ["Luma Tower", 1], ["Aurora Wrap", 1], ["Thrum Pro", 1]],
-    pitch: "Adds a tall LED stand and a red-light wrap for practices that want to offer light sessions next to manual work.",
+    items: [["PulseWave Pro 8", 1], ["Frostfire Pad", 1], ["Luma Go 1500", 1], ["Aurora Wrap", 1], ["Thrum Pro", 1]],
+    pitch: "Adds a portable red-light stand and a red-light wrap for practices that want to offer light sessions next to manual work.",
     usage: "Light, then cold/heat, then compression, finished with the gun.",
     needs: [],
     acquisition: "Buy or lease",
@@ -383,14 +390,14 @@ export const combos: Combo[] = [
     audience: "Multi-room physio & rehab centres",
     tier: "Elite",
     items: [
-      ["Luma Stand", 1],
-      ["PulseWave Pro 6", 1],
+      ["Luma Go 1500", 1],
+      ["PulseWave Pro 8", 1],
       ["Frostfire Pad", 1],
       ["Aurora Wrap", 1],
       ["Ember Wrap", 1],
       ["Luma Beam Wand", 1],
       ["Thrum Pro", 1],
-      ["Luma Panel", 1],
+      ["Luma Go 1000", 1],
     ],
     pitch: "Eight modalities for a multi-room centre, so every room can run a different routine.",
     usage: "Room-by-room routines across light, cold/heat, compression and percussion.",
@@ -421,8 +428,8 @@ export const combos: Combo[] = [
     segment: "rehab",
     audience: "Sports medicine clinics",
     tier: "Signature",
-    items: [["Frostfire Pad", 2], ["PulseWave Pro 6", 1], ["Arctic Fold", 1], ["Luma Beam Wand", 1], ["Thrum Deep", 1]],
-    pitch: "A fast-recovery set for sports clinics: two cold/heat pads, pro compression, a foldable ice bath and a deep gun.",
+    items: [["Frostfire Pad", 2], ["PulseWave Pro 8", 1], ["Arctic Oval", 1], ["Luma Beam Wand", 1], ["Thrum Deep", 1]],
+    pitch: "A fast-recovery set for sports clinics: two cold/heat pads, pro compression, an oval ice bath and a deep gun.",
     usage: "Ice bath and pads after sessions, then compression, the handheld device and gun work.",
     needs: ["handheld"],
     acquisition: "Buy or lease",
@@ -436,7 +443,7 @@ export const combos: Combo[] = [
     segment: "aesthetics",
     audience: "Aesthetic clinics & salons",
     tier: "Essentials",
-    items: [["Luma Mask Duo", 1], ["Luma Shell", 1], ["Luma Spot", 1]],
+    items: [["Luma Mask Duo", 1], ["Luma Shell", 1], ["Luma Go 500", 1]],
     pitch: "LED masks and a focus lamp for a light-therapy facial menu. The smallest way to add a glow bar.",
     usage: "Face and neck mask sessions, with the focus lamp for targeted areas.",
     needs: ["plug"],
@@ -451,8 +458,8 @@ export const combos: Combo[] = [
     segment: "aesthetics",
     audience: "Aesthetic clinics & salons",
     tier: "Signature",
-    items: [["Luma Mask Duo", 1], ["Luma Shell 2", 1], ["Luma Panel", 1], ["Luma Beam Crown", 1], ["Luma Tower", 1]],
-    pitch: "A five-device set for a dedicated light-therapy room: masks, panel, cap and a tall stand.",
+    items: [["Luma Mask Duo", 1], ["Luma Shell 2", 1], ["Luma Go 1000", 1], ["Luma Beam Crown", 1], ["Luma Go 1500", 1]],
+    pitch: "A five-device set for a dedicated light-therapy room: masks, two portable red-light stands and a cap.",
     usage: "Face, scalp and body-zone light sessions run back to back.",
     needs: ["handheld"],
     acquisition: "Buy or lease",
@@ -466,7 +473,7 @@ export const combos: Combo[] = [
     segment: "senior",
     audience: "Senior living centres",
     tier: "Essentials",
-    items: [["Serene Mid", 1], ["PulseWave Go", 1], ["Frostfire Pad", 1]],
+    items: [["Serene Classic", 1], ["PulseWave Go", 1], ["Frostfire Pad", 1]],
     pitch: "A comfort corner for a senior living common room: massage chair, gentle compression and a cold/heat pad.",
     usage: "Supervised relaxation sessions in the common area.",
     needs: [],
@@ -481,8 +488,8 @@ export const combos: Combo[] = [
     segment: "senior",
     audience: "Senior living centres",
     tier: "Signature",
-    items: [["Serene Comfort", 1], ["PulseWave Pro 6", 1], ["Ember Wrap", 1], ["Frostfire Pad", 1], ["Luma Beam Quad", 1]],
-    pitch: "A care set for assisted living: comfort chair, pro compression, a warm infrared blanket, pad and handheld device.",
+    items: [["Serene Classic", 1], ["PulseWave Pro 8", 1], ["Ember Wrap", 1], ["Frostfire Pad", 1], ["Luma Beam Quad", 1]],
+    pitch: "A care set for assisted living: massage chair, pro compression, a warm infrared blanket, pad and handheld device.",
     usage: "A staff-supervised circulation and comfort programme.",
     needs: ["handheld"],
     acquisition: "Buy or lease",
@@ -498,14 +505,14 @@ export const combos: Combo[] = [
     tier: "Elite",
     items: [
       ["Serene Elite", 1],
-      ["Serene 360", 1],
+      ["Serene 360 Swivel", 1],
       ["PulseWave Go", 8],
       ["Ember Wrap", 1],
       ["Aurora Wrap", 1],
       ["Frostfire Pad", 1],
-      ["Luma Tower", 1],
+      ["Luma Go 1500", 1],
     ],
-    pitch: "A full wellness floor for premium residences: two chairs, eight compression sets, both blankets, a pad and a tall light stand.",
+    pitch: "A full wellness floor for premium residences: two chairs, eight compression sets, both blankets, a pad and a portable light stand.",
     usage: "Scheduled group sessions across the week.",
     needs: [],
     acquisition: "Buy or lease",
@@ -519,7 +526,7 @@ export const combos: Combo[] = [
     segment: "corporate",
     audience: "Corporate offices & co-working",
     tier: "Essentials",
-    items: [["Serene Mid", 1], ["PulseWave Go", 1], ["Thrum Lite", 1]],
+    items: [["Serene Classic", 1], ["PulseWave Go", 1], ["Thrum Lite", 1]],
     pitch: "A small employee wellness corner for desk teams: chair, compression boots and a massage gun.",
     usage: "10-minute break resets for staff.",
     needs: [],
@@ -534,8 +541,8 @@ export const combos: Combo[] = [
     segment: "corporate",
     audience: "Corporate HQs & leadership lounges",
     tier: "Signature",
-    items: [["Serene Elite", 1], ["Serene 360", 1], ["PulseWave Go", 2], ["Ember Wrap", 1], ["Thrum Pro", 1]],
-    pitch: "A premium lounge for leadership floors: elite chair, 360 chair, compression, a warm blanket and a gun.",
+    items: [["Serene Elite", 1], ["Serene 360 Swivel", 1], ["PulseWave Go", 2], ["Ember Wrap", 1], ["Thrum Pro", 1]],
+    pitch: "A premium lounge for leadership floors: elite chair, swivel lounge chair, compression, a warm blanket and a gun.",
     usage: "An executive recharge between meetings.",
     needs: [],
     acquisition: "Buy or lease",
@@ -549,7 +556,7 @@ export const combos: Combo[] = [
     segment: "teams",
     audience: "Sports academies & college teams",
     tier: "Signature",
-    items: [["Arctic Tub", 1], ["PulseWave Pro 6", 6], ["Frostfire Pad", 4], ["Thrum Pro", 4], ["Aurora Wrap", 1]],
+    items: [["Arctic Tub", 1], ["PulseWave Pro 8", 6], ["Frostfire Pad", 4], ["Thrum Pro", 4], ["Aurora Wrap", 1]],
     pitch: "A team recovery room built for squads: ice bath, six pro compression sets, four pads, four guns and a red-light wrap.",
     usage: "A post-training squad rotation across stations.",
     needs: ["plunge"],
@@ -567,8 +574,8 @@ export const combos: Combo[] = [
     items: [
       ["Halo 3", 1],
       ["Arctic Tub", 1],
-      ["Arctic Zero", 1],
-      ["PulseWave Pro 6", 8],
+      ["Arctic Pod", 1],
+      ["PulseWave Pro 8", 8],
       ["Frostfire Pad", 4],
       ["Thrum Pro", 4],
       ["Aurora Wrap", 2],
@@ -603,7 +610,7 @@ export const combos: Combo[] = [
     segment: "care",
     audience: "Clinics & day-care centres",
     tier: "Signature",
-    items: [["PulseWave Pro 6", 1], ["Frostfire Pad", 1], ["Ember Wrap", 1], ["Luma Beam Quad", 1], ["Thrum Pro", 1]],
+    items: [["PulseWave Pro 8", 1], ["Frostfire Pad", 1], ["Ember Wrap", 1], ["Luma Beam Quad", 1], ["Thrum Pro", 1]],
     pitch: "A rental kit for clinics that want recovery tools without capex: pro compression, pad, warm blanket, handheld device and gun.",
     usage: "Clinic-run sessions for clients.",
     needs: ["handheld"],
@@ -619,13 +626,13 @@ export const combos: Combo[] = [
     audience: "Hospitals & nursing wards",
     tier: "Elite",
     items: [
-      ["PulseWave Pro 6", 1],
+      ["PulseWave Pro 8", 1],
       ["Frostfire Pad", 1],
       ["Ember Wrap", 1],
       ["Luma Beam Quad", 1],
       ["Thrum Pro", 1],
       ["Aurora Wrap", 1],
-      ["Luma Tower", 1],
+      ["Luma Go 1500", 1],
     ],
     pitch: "A ward-level rental package of seven devices for hospitals that need a flexible, no-capex programme.",
     usage: "Ward-round sessions delivered by nursing or physio staff.",
@@ -651,9 +658,46 @@ export const combos: Combo[] = [
 
 export type ComboId = string;
 
+/**
+ * Combos taken off the site in the November 2026 catalogue refresh (30 → 9). They stay in
+ * allCombos so they can come back by deleting the id here. Combos have no pages of their own,
+ * so no redirects are needed; an enquiry for an archived combo becomes a general combo enquiry.
+ */
+export const archivedComboIds: ReadonlySet<ComboId> = new Set([
+  "revive-contrast-corner", // C01
+  "revive-athlete-performance-hub", // C03
+  "revive-spa-welcome-ritual", // C04
+  "revive-spa-grand-sanctuary", // C06
+  "revive-longevity-starter-lab", // C07
+  "revive-longevity-elite-institute", // C09
+  "revive-villa-wellness-studio", // C11
+  "revive-private-wellness-residence", // C12
+  "rebound-start", // C13
+  "rebound-pro", // C15
+  "rebound-ortho-rehab-starter", // C16
+  "rebound-sports-rapid-care", // C17
+  "glow-studio-pro", // C19
+  "evergreen-comfort", // C20
+  "evergreen-residence", // C22
+  "revive-desk-reset-zone", // C23
+  "revive-pro-team-performance-suite", // C26
+  "vital-home", // C27
+  "vital-clinic", // C28
+  "vital-ward", // C29
+  "vital-recovery-home", // C30
+]);
+
+/** The combos shown on the site. */
+export const combos: Combo[] = allCombos.filter((c) => !archivedComboIds.has(c.id));
+
+/** Kinds of space and tiers that have at least one live combo (filters, enquiry form, stats). */
+export const comboSegments = allComboSegments.filter((seg) => combos.some((c) => c.segment === seg.id));
+export const comboTiers = allComboTiers.filter((t) => combos.some((c) => c.tier === t));
+
 /** Shown on the home page, in order. The `featured` one gets the Recommended badge. */
-export const homeComboIds = ["revive-contrast-corner", "revive-recovery-lab", "revive-athlete-performance-hub"];
+export const homeComboIds = ["revive-recovery-lab", "revive-longevity-core-protocol", "rebound-plus"];
 export const featuredComboId = "revive-recovery-lab";
 
+/** A live combo by id; archived combos return undefined. */
 export const comboById = (id: ComboId) => combos.find((c) => c.id === id);
 export const comboUnits = (c: Combo) => c.items.reduce((n, [, qty]) => n + qty, 0);

@@ -5,6 +5,7 @@ import { deviceDetails } from "./device-details";
 import { compressionDetails } from "./compression-details";
 import { massageChairDetails } from "./massage-chair-details";
 import { hbotDetails } from "./hbot-details";
+import { newProductDetails } from "./new-product-details";
 
 export type ProductFeature = {
   title: string;
@@ -71,6 +72,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
   ...compressionDetails,
   ...massageChairDetails,
   ...hbotDetails,
+  ...newProductDetails,
   "infrared-sauna-single-full-spectrum-mstar": {
     id: "infrared-sauna-single-full-spectrum-mstar",
     subtitle: "Single-Person Full Spectrum Far Infrared Sauna",
@@ -304,12 +306,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
         answer: "The Halo 1 comes flat-packed in heavy protective crates. The pre-built walls, floor, and roof click together with a built-in buckle system. Two people can assemble the complete unit with a basic screwdriver in around 40 to 60 minutes."
       }
     ],
-    relatedProductIds: [
-      "infrared-sauna-double-full-spectrum-mstar",
-      "cold-plunge-single-round-yg",
-      "cryo-mini-cryome",
-      "pulsewave-pro-8-air-compression-recovery-system-8-chamber",
-    ]
+    relatedProductIds: ["infrared-sauna-double-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber", "pulsewave-pro-8-air-compression-recovery-system-8-chamber"]
   },
 
   "infrared-sauna-double-full-spectrum-mstar": {
@@ -551,12 +548,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
         answer: "Yes. The built-in audio system features Bluetooth connectivity, allowing you to pair any smartphone or tablet in seconds to stream music, podcasts, or guided meditations through the dual ceiling speakers."
       }
     ],
-    relatedProductIds: [
-      "infrared-sauna-single-full-spectrum-mstar",
-      "infrared-sauna-group-full-spectrum-mstar",
-      "cold-plunge-single-round-yg",
-      "cryo-mini-cryome",
-    ]
+    relatedProductIds: ["infrared-sauna-single-full-spectrum-mstar", "infrared-sauna-group-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber"]
   },
 
   "infrared-sauna-double-combination-mstar": {
@@ -1036,12 +1028,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
         answer: "The sauna ships in heavy-duty reinforced crates. The modular walls, ceiling, floor, and glass door assemble using an intuitive buckle-lock mechanism. Two adults can assemble the complete cabin in roughly 60 to 90 minutes with basic tools."
       }
     ],
-    relatedProductIds: [
-      "infrared-sauna-double-full-spectrum-mstar",
-      "infrared-sauna-single-full-spectrum-mstar",
-      "cold-plunge-single-round-yg",
-      "cryo-mini-cryome",
-    ]
+    relatedProductIds: ["infrared-sauna-double-full-spectrum-mstar", "infrared-sauna-single-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber"]
   },
 
   "infrared-sauna-group-combination-mstar": {
@@ -1273,12 +1260,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
         answer: "The pre-fabricated wall, floor, and roof panels connect via a built-in buckle latch system. Two adults can assemble the complete cabin in approximately 60 to 90 minutes using standard hand tools."
       }
     ],
-    relatedProductIds: [
-      "infrared-sauna-group-full-spectrum-mstar",
-      "infrared-sauna-double-full-spectrum-mstar",
-      "cold-plunge-single-round-yg",
-      "cryo-mini-cryome",
-    ]
+    relatedProductIds: ["infrared-sauna-group-full-spectrum-mstar", "infrared-sauna-double-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber"]
   },
 
 
@@ -1375,7 +1357,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       { question: "Can it be used outdoors?", answer: "Yes. The Arctic Ring is suitable for both indoor and outdoor installation." },
       { question: "How many people can use it at once?", answer: "It is a single-person ice bath." },
     ],
-    relatedProductIds: ["cold-plunge-tub-new-ice-bath", "cold-plunge-foldable-aircore", "cryo-mini-cryome"],
+    relatedProductIds: ["cold-plunge-tub-new-ice-bath", "arctic-oval-cold-plunge", "arctic-pod-mini-cryotherapy-chamber"],
   },
 
   "cold-plunge-tub-new-ice-bath": {
@@ -1464,7 +1446,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       { question: "What is the tub made of?", answer: "A one-piece, CNC-machined composite shell made from acrylic, fibre and resin." },
       { question: "How is the water kept clean?", answer: "A two-stage filtration system with an integrated top filter housing makes replacement quick and easy." },
     ],
-    relatedProductIds: ["cold-plunge-single-round-yg", "cold-plunge-foldable-aircore", "cryo-mini-cryome"],
+    relatedProductIds: ["cold-plunge-single-round-yg", "arctic-oval-cold-plunge", "arctic-pod-mini-cryotherapy-chamber"],
   },
 
   "cryo-mini-cryome": {

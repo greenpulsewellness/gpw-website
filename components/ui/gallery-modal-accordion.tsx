@@ -43,12 +43,7 @@ export const MODALITIES: ModalityItem[] = [
     name: "Relax",
     url: "/home page/relax.webp",
   },
-  {
-    id: "mobility",
-    number: "06",
-    name: "Mobility",
-    url: "/home page/mobility.webp",
-  },
+  // Mobility (06) is off while wheelchairs are archived; restore the tile if they come back.
 ];
 
 export default function GalleryModalAccordion() {

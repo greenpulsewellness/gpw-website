@@ -153,7 +153,7 @@ export const aboutData = {
       description:
         "Compact recovery products that fit consulting bays and waiting areas. Your clinic decides how it uses them; our material makes no treatment claims.",
       image: "/Target client/audience-physio.jpg",
-      modalities: ["Rise Standing Chairs", "PulseWave Compression", "Luma Light Devices", "Glide Mobility Aids"],
+      modalities: ["PulseWave Compression", "Thrum Massage Guns", "Luma Light Devices", "Frostfire Cold & Heat Pads"],
       typicalFootprint: "150 – 500 sq.ft per bay",
       outcomes: ["Compact footprints", "Simple controls for staff", "Durable clinical finishes"],
     },
@@ -173,9 +173,9 @@ export const aboutData = {
       title: "Senior Living & Care Settings",
       tagline: "Comfort, accessibility and dignity.",
       description:
-        "Comfortable seating and mobility products for shared lounges and care settings, with simple controls and layouts that keep movement easy.",
+        "Comfortable seating, gentle warmth and leg compression for shared lounges and care settings, with simple controls and layouts that keep movement easy.",
       image: "/Target client/audience-seniorliving.jpg",
-      modalities: ["Serene Lounge Chairs", "Glide Mobility Aids", "Rise Standing Chairs", "Low-Entry Saunas"],
+      modalities: ["Serene Lounge Chairs", "PulseWave Compression", "Ember & Aurora Warming Wraps", "Frostfire Cold & Heat Pads"],
       typicalFootprint: "200 – 600 sq.ft shared lounge",
       outcomes: ["Accessible layouts", "Simple single-touch controls", "Comfort-first finishes"],
     },

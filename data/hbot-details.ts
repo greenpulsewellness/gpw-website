@@ -140,7 +140,7 @@ export const hbotDetails: Record<string, ProductDetail> = {
       { question: "What is the door made of?", answer: "A 30 / 40 mm high-transparency acrylic panel." },
       { question: "Does it need a trained operator?", answer: "Yes. A regulatory check and a trained operator are required." },
     ],
-    related: ["hbot-double-cube-chamber", "hbot-single-mini-komjet", "oxy-1-hyperbaric-oxygen-chamber-single"],
+    related: ["hbot-double-cube-chamber", "led-therapy-full-body-clam-2-m6l", "infrared-sauna-double-full-spectrum-mstar"],
   }),
 
   "hbot-double-cube-chamber": hbot({
@@ -173,7 +173,7 @@ export const hbotDetails: Record<string, ProductDetail> = {
       { question: "What is the oxygen flow?", answer: "15 L/min at 93% ± 3% concentration." },
       { question: "Does it need a trained operator?", answer: "Yes. A regulatory check and a trained operator are required." },
     ],
-    related: ["hbot-single-cube-chamber", "oxy-2-hyperbaric-oxygen-chamber-double", "hbot-single-mini-komjet"],
+    related: ["hbot-single-cube-chamber", "led-therapy-full-body-clam-2-m6l", "arctic-cube-cryotherapy-chamber"],
   }),
 
   "hbot-single-mini-komjet": hbot({

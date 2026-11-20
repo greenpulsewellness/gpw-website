@@ -155,7 +155,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
     faqs: [
       { question: "What is different from the Luma Stand?", answer: "The Stand Pro adds the 810 nm band, independent wavelength control and preset programmes with adjustable pulse and duty cycle." },
     ],
-    related: ["led-therapy-full-stand", "led-therapy-full-body-clam-1-m6", "led-therapy-full-body-clam-2-m6l"],
+    related: ["led-therapy-full-body-clam-1-m6", "led-therapy-full-body-clam-2-m6l", "luma-go-1500-portable-red-light-stand"],
   }),
 
   "led-therapy-full-body-clam-1-m6": fullBody({
@@ -191,7 +191,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What power does it need?", answer: "110 V or 220 V with a 20 A dedicated breaker." },
       { question: "Can the logo be customised?", answer: "Yes, custom logos take about 7 days." },
     ],
-    related: ["led-therapy-full-body-clam-2-m6l", "led-therapy-full-stand", "led-therapy-full-body-stand-chamber"],
+    related: ["led-therapy-full-body-clam-2-m6l", "led-therapy-full-stand-2", "red-light-blanket-rl302"],
   }),
 
   "led-therapy-full-body-clam-2-m6l": fullBody({
@@ -227,7 +227,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What power does it need?", answer: "220 V or 380 V with a 40 A dedicated breaker." },
       { question: "What is different from the Luma Cocoon?", answer: "The Cocoon Pro adds PEMF and more than double the LEDs and power (41,600 LEDs at 6,500 W)." },
     ],
-    related: ["led-therapy-full-body-clam-1-m6", "led-therapy-full-body-stand-chamber", "led-therapy-full-stand-2"],
+    related: ["led-therapy-full-body-clam-1-m6", "led-therapy-full-stand-2", "hbot-single-cube-chamber"],
   }),
 
   "led-therapy-full-body-stand-chamber": fullBody({
@@ -274,7 +274,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
     leds: "100",
     power: "~100 W",
     dims: "220 × 260 × 60 mm",
-    related: ["luma-go-1000-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "led-stand-gy-t320"],
+    related: ["luma-go-1000-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "led-mask-gy-009"],
   }),
   "luma-go-1000-portable-red-light-stand": goStand({
     id: "luma-go-1000-portable-red-light-stand",
@@ -283,7 +283,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
     leds: "200",
     power: "~200 W",
     dims: "220 × 480 × 60 mm",
-    related: ["luma-go-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "led-stand-gy-t320"],
+    related: ["luma-go-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "red-light-blanket-rl302"],
   }),
   "luma-go-1500-portable-red-light-stand": goStand({
     id: "luma-go-1500-portable-red-light-stand",
@@ -292,7 +292,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
     leds: "300",
     power: "~300 W",
     dims: "220 × 690 × 60 mm",
-    related: ["luma-go-portable-red-light-stand", "luma-go-1000-portable-red-light-stand", "led-stand-gy-t320"],
+    related: ["luma-go-portable-red-light-stand", "luma-go-1000-portable-red-light-stand", "led-therapy-full-stand-2"],
   }),
 
   /* ---------------- Tower, Spot, Panel ---------------- */
@@ -506,7 +506,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What does 4-in-1 mean?", answer: "TENS, a 650 nm red laser, an 808 nm infrared laser and 1 MHz ultrasound in one handheld." },
       { question: "Is it rechargeable?", answer: "Yes, it has a built-in 1,850 mAh battery." },
     ],
-    relatedProductIds: ["led-handheld-gy-hl-001", "led-cap-gy-hgci", "led-lamp-focus"],
+    relatedProductIds: ["led-handheld-gy-hl-001", "led-cap-gy-hgci", "luma-go-portable-red-light-stand"],
   },
 
   "led-handheld-gy-hl-001": {
@@ -566,7 +566,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What wavelengths does it use?", answer: "650 nm red and 808 nm infrared laser diodes." },
       { question: "Does it pulse?", answer: "Yes, it offers continuous-wave and pulsed modes." },
     ],
-    relatedProductIds: ["led-handheld-gy-eust01", "led-cap-gy-hgci", "led-lamp-focus"],
+    relatedProductIds: ["led-handheld-gy-eust01", "led-cap-gy-hgci", "luma-go-portable-red-light-stand"],
   },
 
   "led-cap-gy-hgci": {

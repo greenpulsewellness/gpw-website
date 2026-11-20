@@ -111,7 +111,7 @@ export const massageChairDetails: Record<string, ProductDetail> = {
       { question: "How many programmes does it have?", answer: "12 automatic programmes." },
       { question: "Does it have audio?", answer: "Yes, Bluetooth speakers, plus a USB charging port and a storage box." },
     ],
-    related: ["massage-chair-elite-ms131", "comfort-sl-massage-chair", "lounge-sl-massage-chair"],
+    related: ["massage-chair-elite-ms131", "serene-classic-massage-chair", "serene-lounge-lite-massage-chair"],
   }),
 
   "massage-chair-elite-ms131": chair({
@@ -179,7 +179,7 @@ export const massageChairDetails: Record<string, ProductDetail> = {
       { question: "Can it charge my phone?", answer: "Yes, it has an integrated wireless smartphone charging pad." },
       { question: "What power does it use?", answer: "170 W at AC 110–240 V." },
     ],
-    related: ["massage-chair-mid-range-lion", "comfort-sl-massage-chair", "lounge-sl-massage-chair"],
+    related: ["massage-chair-mid-range-lion", "serene-classic-massage-chair", "serene-lounge-lite-massage-chair"],
   }),
 
   "lounge-sl-massage-chair": chair({

@@ -16,7 +16,6 @@ export const PRODUCT_TYPES: ProductType[] = [
   { id: "red-light", label: "Red Light Therapy", keywords: ["red light", "photobiomodulation"] },
   { id: "compression-boots", label: "Compression Boots", keywords: ["compression"] },
   { id: "hyperbaric", label: "Hyperbaric Chambers", keywords: ["hyperbaric"] },
-  { id: "wheelchairs", label: "Wheelchairs", keywords: ["wheelchair"] },
 ];
 
 export function productTypeById(id: string | null | undefined): ProductType | undefined {

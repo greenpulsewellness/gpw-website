@@ -11,7 +11,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
   title: "Wellness Equipment Combos",
-  description: `${combos.length} ready-made wellness and recovery equipment combos for gyms, spas, longevity centres, physio practices, senior living, corporate offices, sports teams and homecare. Supplied, installed and serviced across India by ${brand.name}.`,
+  description: `${combos.length} ready-made wellness and recovery equipment combos for gyms, spas, longevity centres, physio practices, senior living, corporate offices, sports teams and homes. Supplied, installed and serviced across India by ${brand.name}.`,
   alternates: { canonical: "/combos" },
   openGraph: {
     url: "/combos",
@@ -50,7 +50,7 @@ const stats = [
   { value: String(combos.length), label: "Ready-made combos" },
   { value: String(comboSegments.length), label: "Kinds of space" },
   { value: String(comboTiers.length), label: "Tiers" },
-  { value: "Buy · Lease · Rent", label: "Your choice" },
+  { value: "Buy · Lease", label: "Your choice" },
 ];
 
 export default function CombosPage() {
@@ -75,8 +75,8 @@ export default function CombosPage() {
               Ready-made combos for every wellness space.
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/65 md:text-lg">
-              {combos.length} curated equipment bundles, from a gym&apos;s first recovery corner to a full longevity
-              institute. Each one is installed, commissioned and serviced by us, and tailored to your floor.
+              {combos.length} curated equipment bundles, from a home heat-and-chill corner to a longevity
+              centre&apos;s core protocol. Each one is installed, commissioned and serviced by us, and tailored to your floor.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
@@ -116,7 +116,7 @@ export default function CombosPage() {
 
         {/* Tier explainer */}
         <section className="shell pb-12 md:pb-16">
-          <ul className="grid gap-3 md:grid-cols-3 md:gap-4">
+          <ul className={`grid gap-3 md:gap-4 ${comboTiers.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
             {comboTiers.map((tier) => (
               <li key={tier} className="rounded-[22px] border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-5 md:p-6">
                 <TierPill tier={tier} />

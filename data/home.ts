@@ -572,6 +572,20 @@ export const products: Product[] = [
     ...productShots("infrared-sauna-single-full-spectrum-mstar", "Halo 1 Infrared Sauna (Single Person, Full Spectrum)", "halo-1"),
   },
   {
+    id: "halo-1a-infrared-sauna-single-full-spectrum",
+    name: "Halo 1A Infrared Sauna (Single Person, Full Spectrum)",
+    category: "Heat & Thermal Therapy",
+    modality: "heat",
+    subCategory: "Full Spectrum Infrared Saunas",
+    brand: "HALO",
+    url: "/products/halo-1a-infrared-sauna-single-full-spectrum",
+    description: "Single-person full-spectrum infrared sauna for compact spaces, with a wooden cabin and gentle radiant warmth for one.",
+    tiers: ["Pro", "Signature"],
+    specs: ["Full Spectrum", "Infrared", "1 Person"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("halo-1a-infrared-sauna-single-full-spectrum", "Halo 1A Infrared Sauna (Single Person, Full Spectrum)"),
+  },
+  {
     id: "infrared-sauna-double-full-spectrum-mstar",
     name: "Halo 2 Infrared Sauna (2 Person, Full Spectrum)",
     category: "Heat & Thermal Therapy",
@@ -662,6 +676,62 @@ export const products: Product[] = [
     ...productShots("cold-plunge-tub-new-ice-bath", "Arctic Tub Cold Plunge Ice Bath Tub", "arctic-tub"),
   },
   {
+    id: "arctic-oval-cold-plunge",
+    name: "Arctic Oval Cold Plunge (Single Person)",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-oval-cold-plunge",
+    description: "Oval single-person cold plunge tub with a chiller, sized for homes, studios and smaller recovery rooms.",
+    tiers: ["Essential", "Pro"],
+    specs: ["Oval Tub", "Chiller", "1 Person"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("arctic-oval-cold-plunge", "Arctic Oval Cold Plunge (Single Person)"),
+  },
+  {
+    id: "arctic-octa-cold-plunge",
+    name: "Arctic Octa Cold Plunge (2 Person)",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-octa-cold-plunge",
+    description: "Octagonal cold plunge with room for two, paired with a chiller for shared recovery spaces.",
+    tiers: ["Essential", "Pro"],
+    specs: ["Octagonal Tub", "Chiller", "2 Persons"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("arctic-octa-cold-plunge", "Arctic Octa Cold Plunge (2 Person)"),
+  },
+  {
+    id: "arctic-steel-stainless-steel-cold-plunge-tub",
+    name: "Arctic Steel Stainless Steel Cold Plunge Tub (Oval)",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-steel-stainless-steel-cold-plunge-tub",
+    description: "Oval stainless steel cold plunge tub with a chiller, built for a premium finish in spas, gyms and private homes.",
+    tiers: ["Pro", "Signature"],
+    specs: ["Stainless Steel", "Oval Tub", "Chiller"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("arctic-steel-stainless-steel-cold-plunge-tub", "Arctic Steel Stainless Steel Cold Plunge Tub (Oval)"),
+  },
+  {
+    id: "arctic-barrel-cold-plunge-drum",
+    name: "Arctic Barrel Cold Plunge Drum (Steel or Wood)",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-barrel-cold-plunge-drum",
+    description: "Upright barrel-style cold plunge drum in a steel or wood finish, with a chiller, for indoor or outdoor recovery areas.",
+    tiers: ["Pro", "Signature"],
+    specs: ["Barrel Drum", "Steel or Wood", "Chiller"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("arctic-barrel-cold-plunge-drum", "Arctic Barrel Cold Plunge Drum (Steel or Wood)"),
+  },
+  {
     id: "cold-plunge-foldable-aircore",
     name: "Arctic Fold Portable Foldable Cold Plunge",
     category: "Cold & Cryo Therapy",
@@ -725,6 +795,34 @@ export const products: Product[] = [
     tiers: ["Pro", "Signature"],
     specs: ["−110 to −180 °C","90 Sessions/Day","Auto-Drying"],
     ...productShots("cryo-ultra-cryome-pro", "Arctic Ultra Premium Cryotherapy Cryosauna (High Throughput)", "arctic-ultra"),
+  },
+  {
+    id: "arctic-cube-cryotherapy-chamber",
+    name: "Arctic Cube Cryotherapy Chamber",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-cube-cryotherapy-chamber",
+    description: "Cube-style cryotherapy chamber for wellness centres and sports facilities, run by a trained operator.",
+    tiers: ["Pro", "Signature"],
+    specs: ["Cryotherapy", "Cube Chamber", "Operator-Run"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("arctic-cube-cryotherapy-chamber", "Arctic Cube Cryotherapy Chamber"),
+  },
+  {
+    id: "arctic-pod-mini-cryotherapy-chamber",
+    name: "Arctic Pod Mini Cryotherapy Chamber",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-pod-mini-cryotherapy-chamber",
+    description: "Compact single-person cryotherapy chamber with a small footprint, run by a trained operator.",
+    tiers: ["Pro", "Signature"],
+    specs: ["Cryotherapy", "Compact Chamber", "1 Person"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("arctic-pod-mini-cryotherapy-chamber", "Arctic Pod Mini Cryotherapy Chamber"),
   },
   {
     id: "led-therapy-full-stand",
@@ -926,6 +1024,48 @@ export const products: Product[] = [
     ...productShots("comfort-sl-massage-chair", "Serene Comfort SL Track Massage Chair", "serene-comfort"),
   },
   {
+    id: "serene-classic-massage-chair",
+    name: "Serene Classic Full Body Massage Chair",
+    category: "Active Recovery & Massage (Relax)",
+    modality: "relax",
+    subCategory: "Robotic & SL-Track Massage Systems",
+    brand: "SERENE",
+    url: "/products/serene-classic-massage-chair",
+    description: "Full-body massage chair with automatic programmes and recline, a dependable everyday chair for homes, lounges and waiting areas.",
+    tiers: ["Essential", "Pro"],
+    specs: ["Full Body", "Auto Programmes", "Recline"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("serene-classic-massage-chair", "Serene Classic Full Body Massage Chair"),
+  },
+  {
+    id: "serene-lounge-lite-massage-chair",
+    name: "Serene Lounge Lite SL Track Massage Chair",
+    category: "Active Recovery & Massage (Relax)",
+    modality: "relax",
+    subCategory: "Robotic & SL-Track Massage Systems",
+    brand: "SERENE",
+    url: "/products/serene-lounge-lite-massage-chair",
+    description: "Lounge-style SL-track massage chair with a relaxed, low-profile design for living rooms, lounges and relaxation areas.",
+    tiers: ["Essential", "Pro"],
+    specs: ["SL Track", "Lounge Style", "Compact"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("serene-lounge-lite-massage-chair", "Serene Lounge Lite SL Track Massage Chair"),
+  },
+  {
+    id: "serene-360-swivel-massage-chair",
+    name: "Serene 360 Swivel Lounge Massage Chair",
+    category: "Active Recovery & Massage (Relax)",
+    modality: "relax",
+    subCategory: "Robotic & SL-Track Massage Systems",
+    brand: "SERENE",
+    url: "/products/serene-360-swivel-massage-chair",
+    description: "Lounge massage chair on a 360° swivel base, combining relaxing massage with the look of a modern armchair.",
+    tiers: ["Essential", "Pro"],
+    specs: ["360° Swivel", "Lounge Style", "Massage Chair"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("serene-360-swivel-massage-chair", "Serene 360 Swivel Lounge Massage Chair"),
+  },
+  {
     id: "compression-boots-dj-sets",
     name: "PulseWave Go Wireless Air Compression Boots",
     category: "Active Recovery & Massage (Relax)",
@@ -1088,6 +1228,20 @@ export const products: Product[] = [
     ...productShots("pulsewave-recover-air-compression-recovery-system", "PulseWave Recover Air Compression Recovery System", "pulsewave-recover"),
   },
   {
+    id: "pulsewave-restore-air-compression-recovery-system",
+    name: "PulseWave Restore Air Compression Recovery System",
+    category: "Active Recovery & Massage (Relax)",
+    modality: "relax",
+    subCategory: "Pneumatic Compression Systems",
+    brand: "PULSEWAVE",
+    url: "/products/pulsewave-restore-air-compression-recovery-system",
+    description: "Air compression recovery system with sequential leg compression and a removable, washable inner lining for easy hygiene between users.",
+    tiers: ["Essential", "Pro"],
+    specs: ["Air Compression", "Removable Lining", "Recovery System"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("pulsewave-restore-air-compression-recovery-system", "PulseWave Restore Air Compression Recovery System"),
+  },
+  {
     id: "pulsewave-max-8-chamber-air-compression-recovery-system",
     name: "PulseWave Max 8-Chamber Rechargeable Air Compression Recovery Boots",
     category: "Active Recovery & Massage (Relax)",
@@ -1138,6 +1292,34 @@ export const products: Product[] = [
     tiers: ["Essential", "Pro"],
     specs: ["12 mm Stroke", "3 Speeds", "Brushless Motor"],
     ...productShots("percussion-massager-jm019", "Thrum Deep Deep Tissue Massage Gun (12 mm)", "thrum-deep"),
+  },
+  {
+    id: "thrum-mini-massage-gun",
+    name: "Thrum Mini Massage Gun",
+    category: "Active Recovery & Massage (Relax)",
+    modality: "relax",
+    subCategory: "Percussion Massage Therapy",
+    brand: "THRUM",
+    url: "/products/thrum-mini-massage-gun",
+    description: "Pocket-sized percussion massage gun with five interchangeable attachments, made for the gym bag, desk or travel.",
+    tiers: ["Essential"],
+    specs: ["Mini Handheld", "5 Attachments", "Percussion"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("thrum-mini-massage-gun", "Thrum Mini Massage Gun"),
+  },
+  {
+    id: "thrum-mini-sonic-massage-gun",
+    name: "Thrum Mini Sonic Massage Gun",
+    category: "Active Recovery & Massage (Relax)",
+    modality: "relax",
+    subCategory: "Percussion Massage Therapy",
+    brand: "THRUM",
+    url: "/products/thrum-mini-sonic-massage-gun",
+    description: "Compact handheld massage gun with a sonic head attachment for quick, targeted muscle relaxation on the go.",
+    tiers: ["Essential"],
+    specs: ["Mini Handheld", "Sonic Head", "Percussion"],
+    // New in the November 2026 catalogue refresh: placeholder frame until photos arrive (MEDIA_NEEDED.md).
+    image: productImage("thrum-mini-sonic-massage-gun", "Thrum Mini Sonic Massage Gun"),
   },
   {
     id: "sauna-blanket-rl301",
@@ -1464,9 +1646,40 @@ export const productById = (id: ProductId) =>
  * (blog copy, combos) render as plain text.
  */
 export const hiddenProductIds: ReadonlySet<ProductId> = new Set([
-  "infrared-sauna-group-combination-mstar", // Halo Hybrid 3
+  // Archived in the November 2026 catalogue refresh (struck out in the client's product sheet).
+  // Each one has a permanent redirect to its nearest replacement in next.config.ts.
+  "cold-plunge-foldable-aircore", // Arctic Fold
+  "cryo-mini-cryome", // Arctic Zero
+  "cryo-chill-cryome-icechill", // Arctic Chill
+  "cryo-one-cryome", // Arctic One
+  "cryo-ultra-cryome-pro", // Arctic Ultra
+  "led-therapy-full-stand", // Luma Stand
+  "led-therapy-full-body-stand-chamber", // Luma Dome
+  "oxy-1-hyperbaric-oxygen-chamber-single", // Oxy 1
+  "oxy-2-hyperbaric-oxygen-chamber-double", // Oxy 2
   "hbot-single-mini-komjet", // Oxa Mini
-  "pulsewave-pro-8-air-compression-recovery-system-8-chamber", // PulseWave Pro 8
+  "lounge-sl-massage-chair", // Serene Lounge
+  "lounge-360-massage-chair", // Serene 360
+  "comfort-sl-massage-chair", // Serene Comfort
+  "compression-system-konbest-9690k", // PulseWave Pro 6
+  "pulsewave-glow-wireless-compression-boots-with-infrared-light", // PulseWave Glow
+  "pulsewave-ease-air-compression-leg-massager", // PulseWave Ease
+  "pulsewave-charge-rechargeable-air-compression-boots", // PulseWave Charge
+  "pulsewave-recover-air-compression-recovery-system", // PulseWave Recover
+  "pulsewave-4-direct-air-compression-boots", // PulseWave 4 Direct
+  "pulsewave-5-portable-air-compression-boots", // PulseWave 5
+  "frostfire-joint-wrap", // Frostfire Joint Wrap
+  "led-stand-gy-t320", // Luma Tower
+  "led-lamp-focus", // Luma Spot
+  "led-bracket-panel-mid", // Luma Panel
+  "glide-flex-foldable-electric-wheelchair", // Glide Flex
+  "glide-trek-1-electric-wheelchair", // Glide Trek 1
+  "glide-trek-2-electric-wheelchair", // Glide Trek 2
+  "glide-core-wheelchair", // Glide Core
+  "glide-junior-pediatric-electric-wheelchair", // Glide Junior
+  "rise-1-standing-wheelchair", // Rise 1
+  "rise-2-standing-wheelchair", // Rise 2
+  "rise-3-standing-wheelchair", // Rise 3
 ]);
 
 /** True for a /products/<id> link whose product is hidden. */
@@ -1651,7 +1864,7 @@ export const packagesSection = {
   title: "Recovery suites, bundled.",
   line: "Starting points for a complete recovery floor — every suite is tailored.",
   cta: "Get a quote",
-  allLink: "Explore all 30 combos",
+  allLink: "Explore all 9 combos",
 };
 // Combos themselves live in data/combos.ts
 

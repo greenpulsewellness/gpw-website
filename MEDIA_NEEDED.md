@@ -94,8 +94,43 @@ All: **4:5 image**, real interiors fitted with equipment (no people required).
 |---|---|---|---|---|---|
 | `experience-loop` | Video + poster | 21:9 (safe centre crop to 4:5) | 15–25s loop | `/media/experience/experience-loop.mp4` | Showroom or expo walk-through: visitors trying equipment. Dark overlay applied — keep lower-left calm for the headline. |
 
+## 10. Catalogue refresh (Nov 2026): product photos needed
+
+These products are live on the site with the placeholder frame. Photos come from Arsheen.
+
+**Format:** WebP, **4:3**, long edge 2048px, product on a neutral backdrop. For each product, save three
+shots in `/public/GreenPulse/<folder>/` named `<folder>-1-front.webp`, `<folder>-2-side.webp` and
+`<folder>-3-real-use.webp`, then in `data/home.ts` replace that product's
+`image: productImage("<id>", "<name>")` line with `...productShots("<id>", "<name>", "<folder>")`
+(a one-line change). With only one photo, pass it as the third argument of `productImage` instead.
+Run `npm run optimize:images` before committing.
+
+| Slot id | Folder | Product |
+|---|---|---|
+| `product-halo-1a-infrared-sauna-single-full-spectrum` | `/public/GreenPulse/halo-1a/` | Halo 1A Infrared Sauna (Single Person) |
+| `product-arctic-oval-cold-plunge` | `/public/GreenPulse/arctic-oval/` | Arctic Oval Cold Plunge |
+| `product-arctic-octa-cold-plunge` | `/public/GreenPulse/arctic-octa/` | Arctic Octa Cold Plunge |
+| `product-arctic-steel-stainless-steel-cold-plunge-tub` | `/public/GreenPulse/arctic-steel/` | Arctic Steel Stainless Steel Cold Plunge Tub |
+| `product-arctic-barrel-cold-plunge-drum` | `/public/GreenPulse/arctic-barrel/` | Arctic Barrel Cold Plunge Drum |
+| `product-arctic-cube-cryotherapy-chamber` | `/public/GreenPulse/arctic-cube/` | Arctic Cube Cryotherapy Chamber |
+| `product-arctic-pod-mini-cryotherapy-chamber` | `/public/GreenPulse/arctic-pod/` | Arctic Pod Mini Cryotherapy Chamber |
+| `product-serene-classic-massage-chair` | `/public/GreenPulse/serene-classic/` | Serene Classic Massage Chair |
+| `product-serene-lounge-lite-massage-chair` | `/public/GreenPulse/serene-lounge-lite/` | Serene Lounge Lite Massage Chair |
+| `product-serene-360-swivel-massage-chair` | `/public/GreenPulse/serene-360-swivel/` | Serene 360 Swivel Massage Chair |
+| `product-pulsewave-restore-air-compression-recovery-system` | `/public/GreenPulse/pulsewave-restore/` | PulseWave Restore Compression System |
+| `product-thrum-mini-massage-gun` | `/public/GreenPulse/thrum-mini/` | Thrum Mini Massage Gun |
+| `product-thrum-mini-sonic-massage-gun` | `/public/GreenPulse/thrum-mini-sonic/` | Thrum Mini Sonic Massage Gun |
+
+**Replacement images** (the client's sheet says "change image from SGCROW"). Give the new files new names
+(e.g. `-v2`) so the old cached copies aren't served, then update the folder/slug in `data/home.ts`:
+
+| Slot id | Current folder | Product |
+|---|---|---|
+| `product-led-mask-gy-009` | `/public/GreenPulse/luma-mask-duo/` | Luma Mask Duo LED Face & Neck Mask |
+| `product-led-mask-gy-bmh` | `/public/GreenPulse/luma-shell/` | Luma Shell LED Face Mask (Hard Shell) |
+
 ---
 
 **Total:** 1 logo · 1 hero video · 4 solution stills + 4 hover loops · 8 product shots ·
 3 spotlight videos · 6 audience images · 1 experience video = **27 assets**
-(+ 9 video posters).
+(+ 9 video posters), plus the catalogue-refresh product photos in section 10.

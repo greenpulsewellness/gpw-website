@@ -46,7 +46,7 @@ const homeJsonLd = {
               "@type": "Service",
               name: "AgeWell Longevity & Cellular Suites",
               url: `${SITE_URL}/solutions/agewell`,
-              description: "Comfort, mobility and light products for senior living and longevity centres.",
+              description: "Comfort seating, warmth and compression products for senior living and longevity centres.",
             },
           },
           {

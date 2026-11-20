@@ -52,6 +52,8 @@ function Chip({
   );
 }
 
+const acquisitionOptions = (["Buy or lease", "Rent"] as const).filter((a) => combos.some((c) => c.acquisition === a));
+
 export function ComboExplorer() {
   const [segment, setSegment] = useState<ComboSegment | "all">("all");
   const [tier, setTier] = useState<ComboTier | "all">("all");
@@ -170,8 +172,10 @@ export function ComboExplorer() {
                 </button>
               ))}
             </div>
+            {/* Only offered when live combos include both buy/lease and rental options */}
+            {acquisitionOptions.length > 1 && (
             <div className="flex rounded-full border border-white/10 bg-white/[0.03] p-1" role="group" aria-label="Buy or rent">
-              {(["all", "Buy or lease", "Rent"] as const).map((a) => (
+              {(["all", ...acquisitionOptions] as const).map((a) => (
                 <button
                   key={a}
                   type="button"
@@ -186,6 +190,7 @@ export function ComboExplorer() {
                 </button>
               ))}
             </div>
+            )}
           </div>
           <p className="label-mono text-[10px] text-white/45" aria-live="polite">
             {filtered.length} {filtered.length === 1 ? "combo" : "combos"}

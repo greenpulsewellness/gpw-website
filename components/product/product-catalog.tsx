@@ -230,8 +230,14 @@ export function ProductCatalog() {
   const searchParams = useSearchParams();
   const router = useRouter();
 
+  // Only categories that currently have products (e.g. Mobility is empty while wheelchairs are archived).
+  const liveModalities = useMemo(
+    () => MODALITIES.filter((m) => m.id === "all" || products.some((p) => p.modality === m.id)),
+    [products],
+  );
+
   const rawParam = searchParams.get("category") || searchParams.get("modality") || "all";
-  const initialModality = (MODALITIES.some((m) => m.id === rawParam) ? rawParam : "all") as
+  const initialModality = (liveModalities.some((m) => m.id === rawParam) ? rawParam : "all") as
     | ProductModality
     | "all";
 
@@ -247,12 +253,12 @@ export function ProductCatalog() {
   useEffect(() => {
     setSelectedTypeId(productTypeById(searchParams.get("type"))?.id ?? null);
     const cat = searchParams.get("category") || searchParams.get("modality");
-    if (cat && MODALITIES.some((m) => m.id === cat)) {
+    if (cat && liveModalities.some((m) => m.id === cat)) {
       setSelectedModality(cat as ProductModality);
-    } else if (!cat) {
+    } else {
       setSelectedModality("all");
     }
-  }, [searchParams]);
+  }, [searchParams, liveModalities]);
 
   const handleModalityChange = (modalityId: ProductModality | "all") => {
     setSelectedModality(modalityId);
@@ -377,7 +383,7 @@ export function ProductCatalog() {
             aria-label="Equipment category"
             className="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 [mask-image:linear-gradient(to_right,transparent,black_12px,black_calc(100%-24px),transparent)] md:-mx-8 md:px-8 lg:order-1 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 lg:[mask-image:none]"
           >
-            {MODALITIES.map((modality) => {
+            {liveModalities.map((modality) => {
               const Icon = modality.icon;
               const isSelected = selectedModality === modality.id;
               return (

@@ -62,12 +62,6 @@ const catalogJsonLd = {
         name: "Compression Therapy & Robotic Massage",
         url: `${SITE_URL}/products#relax`,
       },
-      {
-        "@type": "ListItem",
-        position: 6,
-        name: "Chiropractic Tables & Mobility Systems",
-        url: `${SITE_URL}/products#mobility`,
-      },
     ],
   },
 };

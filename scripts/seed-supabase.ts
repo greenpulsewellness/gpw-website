@@ -6,6 +6,7 @@
  *   npm run seed:supabase              # insert rows that don't exist yet
  *   npm run seed:supabase -- --force   # overwrite existing rows too
  *   npm run seed:supabase -- --dry     # preview counts, no network
+ *   npm run seed:supabase -- --force --products-only   # refresh only catalog.products (blog untouched)
  *
  * Needs NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in .env.local, and the
  * schemas from supabase/migrations/0001_… and 0002_… (and exposing catalog, content, crm in the Data API settings). Safe to re-run: by default rows already
@@ -20,6 +21,8 @@ import { getProductDetail } from "../data/products-data";
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry");
 const FORCE = args.includes("--force");
+/** Refresh only the product copy; leave authors, pillars and blog posts (edited in Supabase) alone. */
+const PRODUCTS_ONLY = args.includes("--products-only");
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -131,6 +134,11 @@ async function upsert(schema: string, table: string, rows: object[], onConflict:
 
 async function main() {
   // Order matters: posts reference authors.
+  if (PRODUCTS_ONLY) {
+    await upsert("catalog", "products", productRows, "id");
+    console.log(DRY ? "\nDry run OK — nothing written." : `\nDone: products only${FORCE ? " (force: existing rows overwritten)" : ""}.`);
+    return;
+  }
   await upsert("content", "authors", authorRows, "id");
   await upsert("catalog", "products", productRows, "id");
   await upsert("content", "blog_pillars", pillarRows, "slug");

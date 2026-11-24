@@ -20,7 +20,7 @@ export const LIGHT_EXTRAS: BlogExtras = {
         id: "setting-up-a-routine",
         heading: "Setting up a routine at home",
         content: [
-          `Pick a regular time, a comfortable spot and a device that you will actually reach for. Face-focused? Start with a mask, such as the ${P("maskDuo", "Luma Mask Duo")}. Whole-body? A stand like the ${P("lumaStand1", "Luma Stand")} or the portable ${P("lumaGo500", "Luma Go 500")} are friendlier than a bed for most homes.`,
+          `Pick a regular time, a comfortable spot and a device that you will actually reach for. Face-focused? Start with a mask, such as the ${P("maskDuo", "Luma Mask Duo")}. Whole-body? A portable stand such as the ${P("lumaGo500", "Luma Go 500")} or ${P("lumaGo1500", "Luma Go 1500")} is friendlier than a bed for most homes.`,
           `Keep sessions short and regular rather than long and rare. Many people attach them to an existing habit, like the evening wind-down or a post-workout cool-down. Our ${L("stack", "recovery stack guide")} shows where light fits among other tools.`,
         ],
       },
@@ -64,7 +64,7 @@ export const LIGHT_EXTRAS: BlogExtras = {
         heading: "Mask or panel: which for the face?",
         content: [
           `A mask sits on your face and delivers light at a fixed distance, so the routine is simple and hands-free. A panel covers more area and lets you treat the neck, shoulders or body too, but you need to hold a steady distance and position.`,
-          `If skin is your single goal, a mask is simpler. If you want a device for the face and body, a panel like the ${P("lumaPanel", "Luma Panel")} is more flexible. We compare the large formats in ${L("lightFormat", "bed vs panel vs stand")}.`,
+          `If skin is your single goal, a mask is simpler. If you want a device for the face and body, a portable stand like the ${P("lumaGo500", "Luma Go 500")} is more flexible. We compare the large formats in ${L("lightFormat", "bed vs panel vs stand")}.`,
         ],
       },
       {
@@ -72,7 +72,7 @@ export const LIGHT_EXTRAS: BlogExtras = {
         heading: "Fit, comfort and care",
         content: [
           `Try the strap and the weight. A mask should sit comfortably without pressing on your eyes or nose, and it should not slip. Check for a comfortable eye area and a timer that switches off automatically.`,
-          `To clean, wipe the inside with a soft cloth as the manual directs and let it dry. Never use harsh chemicals on the LEDs, and store it somewhere dust-free. Charge it fully before use if it is cordless, like the ${P("shell2", "Luma Shell 2")}.`,
+          `To clean, wipe the inside with a soft cloth as the manual directs and let it dry. Never use harsh chemicals on the LEDs, and store it somewhere dust-free. Charge it fully before use if it is cordless, like the ${P("maskDuo", "Luma Mask Duo")}, whose controller runs on a rechargeable battery.`,
           `If you use the mask with skincare, apply products as advised in the instructions. Some prefer to use a mask on clean, bare skin. For the science of the colours and wavelengths, see ${L("wavelengths", "our wavelengths explainer")}.`,
         ],
         callout: {
@@ -149,7 +149,7 @@ export const LIGHT_EXTRAS: BlogExtras = {
       },
       {
         question: "Can I use a red light stand at home?",
-        answer: `Yes. Stands such as the Luma Go and Luma Tower are designed to be mobile, and they suit homes, studios and clinics with limited space.`,
+        answer: `Yes. Stands such as the Luma Go range are designed to be mobile, and they suit homes, studios and clinics with limited space.`,
       },
       {
         question: "Does a red light bed need special wiring?",
@@ -178,7 +178,7 @@ export const LIGHT_EXTRAS: BlogExtras = {
         id: "other-colours",
         heading: "What about the other colours?",
         content: [
-          `Some devices add blue, green, yellow or white light. These sit in the visible spectrum and are usually marketed for skincare-style routines. For example, the ${P("shell2", "Luma Shell 2")} lists wavelengths from 390 to 630 nm plus white light across seven modes, and the ${P("maskDuo", "Luma Mask Duo")} offers seven colour modes.`,
+          `Some devices add blue, green, yellow or white light. These sit in the visible spectrum and are usually marketed for skincare-style routines. For example, the ${P("maskDuo", "Luma Mask Duo")} adds green (525 nm) and yellow (590 nm) light alongside red (660 nm) and near-infrared (850 nm).`,
           `If you are comparing masks, our ${L("masks", "LED face mask guide")} explains how to weigh colour modes against fit and comfort. If you are comparing body devices, see ${L("lightFormat", "bed vs panel vs stand")}.`,
         ],
       },
@@ -186,7 +186,7 @@ export const LIGHT_EXTRAS: BlogExtras = {
         id: "pulse-and-dose",
         heading: "Pulsing, power and dose",
         content: [
-          `Wavelength is only one dial. Power (how intense the light is), distance (how far you sit) and time (how long you stay) together make up the dose. Some devices also pulse the light at set frequencies, like the 10 Hz and 40 Hz modes on the ${P("lumaPanel", "Luma Panel")}.`,
+          `Wavelength is only one dial. Power (how intense the light is), distance (how far you sit) and time (how long you stay) together make up the dose. Some devices can also pulse the light instead of shining it continuously, like the ${P("auroraWrap", "Aurora Wrap")} blanket and the ${P("beamWand", "Luma Beam Wand")}.`,
           `Too much is not necessarily better. Follow the supplied guidance and keep notes on what you use. Handheld lasers behave differently from LED panels because their light is concentrated, so read the safety guidance in ${L("handheld", "our handheld guide")}.`,
         ],
         callout: {

@@ -76,14 +76,14 @@ export function ComboCard({
         <TierPill tier={combo.tier} />
       </header>
 
-      <h3 className="relative mt-6 sm:mt-8 text-2xl font-semibold leading-tight tracking-[-0.02em] text-white md:text-[1.75rem]">
+      <h3 className="relative mt-4 sm:mt-5 text-2xl font-semibold leading-tight tracking-[-0.02em] text-white md:text-[1.75rem]">
         {combo.name}
       </h3>
       <p className="relative mt-1.5 text-sm text-white/55">{combo.audience}</p>
       <p className="relative mt-4 text-sm leading-relaxed text-white/80 md:text-[0.9375rem]">{combo.pitch}</p>
 
       {/* What's inside */}
-      <div className="relative mt-6">
+      <div className="relative mt-5">
         <p className="label-mono mb-2 text-[10px] text-white/40">What&apos;s inside</p>
         <ul className="divide-y divide-white/[0.07] border-y border-white/[0.07]">
           {combo.items.map(([name, qty]) => {
@@ -95,14 +95,14 @@ export function ComboCard({
               <li key={name}>
                 {/* Hidden products stay in the combo but have no page to link to. */}
                 {hiddenProductIds.has(id) ? (
-                  <div className="flex items-center gap-3 py-2.5 text-sm text-white/85">
+                  <div className="flex items-center gap-3 py-2 text-sm text-white/85">
                     {qtyLabel}
                     <span className="flex-1">{name}</span>
                   </div>
                 ) : (
                   <Link
                     href={`/products/${id}`}
-                    className="group/item flex items-center gap-3 py-2.5 text-sm text-white/85 transition-colors hover:text-white"
+                    className="group/item flex items-center gap-3 py-2 text-sm text-white/85 transition-colors hover:text-white"
                   >
                     {qtyLabel}
                     <span className="flex-1">{name}</span>
@@ -118,32 +118,28 @@ export function ComboCard({
         </ul>
       </div>
 
+      {/* Combos page: usage and site needs fold away so cards stay short */}
       {detailed && (
-        <div className="relative mt-5 space-y-4">
-          <div className="rounded-2xl bg-white/[0.04] p-4">
-            <p className="label-mono text-[10px] text-white/40">How it&apos;s used</p>
-            <p className="mt-1.5 text-sm leading-relaxed text-white/75">{combo.usage}</p>
-          </div>
+        <details className="group/needs relative mt-4 rounded-2xl border border-white/[0.07] px-4 py-3 [&_summary::-webkit-details-marker]:hidden">
+          <summary className="flex cursor-pointer list-none items-center justify-between text-sm text-white/70 transition-colors hover:text-white">
+            {combo.needs.length > 0 ? "How it\u2019s used & site needs" : "How it\u2019s used"}
+            <ChevronDown className="size-4 transition-transform group-open/needs:rotate-180" aria-hidden />
+          </summary>
+          <p className="mt-3 text-[0.8125rem] leading-relaxed text-white/70">{combo.usage}</p>
           {combo.needs.length > 0 && (
-            <details className="group/needs rounded-2xl border border-white/[0.07] px-4 py-3 [&_summary::-webkit-details-marker]:hidden">
-              <summary className="flex cursor-pointer list-none items-center justify-between text-sm text-white/70 transition-colors hover:text-white">
-                Site requirements
-                <ChevronDown className="size-4 transition-transform group-open/needs:rotate-180" aria-hidden />
-              </summary>
-              <ul className="mt-3 space-y-1.5">
-                {combo.needs.map((n) => (
-                  <li key={n} className="flex gap-2 text-[0.8125rem] leading-snug text-white/55">
-                    <span className="mt-1.5 size-1 shrink-0 rounded-full bg-white/40" aria-hidden />
-                    {siteNeedLabels[n]}
-                  </li>
-                ))}
-              </ul>
-            </details>
+            <ul className="mt-3 space-y-1.5 border-t border-white/[0.07] pt-3">
+              {combo.needs.map((n) => (
+                <li key={n} className="flex gap-2 text-[0.8125rem] leading-snug text-white/55">
+                  <span className="mt-1.5 size-1 shrink-0 rounded-full bg-white/40" aria-hidden />
+                  {siteNeedLabels[n]}
+                </li>
+              ))}
+            </ul>
           )}
-        </div>
+        </details>
       )}
 
-      <div className="relative mt-auto pt-6">
+      <div className="relative mt-auto pt-5">
         <p className="label-mono mb-4 flex flex-wrap gap-x-3 gap-y-1 text-[10px] text-white/45">
           <span>{combo.items.length} products</span>
           <span aria-hidden>·</span>

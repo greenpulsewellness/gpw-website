@@ -57,3 +57,9 @@ GPW_SENSITIVE_FILES/
 
 # original logo artwork (source files, not used by the site)
 /public/Logo AW/
+
+# Google service-account key for the analytics report script (never commit)
+.google-key.json
+
+# Generated monthly client reports (npm run report)
+/reports/

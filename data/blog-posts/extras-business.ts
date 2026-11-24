@@ -77,7 +77,7 @@ export const BUSINESS_EXTRAS: BlogExtras = {
         heading: "Seasonal and local touches",
         content: [
           `Adapt the menu to your climate and guests. A warm-weather resort may lead with cold and contrast. A hill station or winter destination might lead with infrared and massage. Our ${L("contrast", "contrast therapy guide")} shows how to build a signature heat and cold ritual, and our ${L("chair", "massage chair guide")} covers the quiet, seated side.`,
-          `Think about sound, scent and light, because they make the difference between a gym room and a sanctuary. Cabins with chromotherapy lighting and Bluetooth sound, like the ${P("halo3", "Halo 3")}, help set the tone.`,
+          `Think about sound, scent and light, because they make the difference between a gym room and a sanctuary. Cabins with Bluetooth sound and coloured lighting, like the ${P("halo1", "Halo 1")} with its 7-colour star lights, help set the tone.`,
         ],
         callout: {
           type: "tip",

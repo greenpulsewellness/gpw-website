@@ -50,7 +50,6 @@ const stats = [
   { value: String(combos.length), label: "Ready-made combos" },
   { value: String(comboSegments.length), label: "Kinds of space" },
   { value: String(comboTiers.length), label: "Tiers" },
-  { value: "Buy · Lease", label: "Your choice" },
 ];
 
 export default function CombosPage() {
@@ -95,16 +94,11 @@ export default function CombosPage() {
               </a>
             </div>
 
-            <dl className="mx-auto mt-14 grid max-w-4xl grid-cols-2 overflow-hidden rounded-[24px] border border-white/10 bg-white/[0.02] md:grid-cols-4">
+            <dl className="mx-auto mt-14 grid max-w-3xl grid-cols-3 overflow-hidden rounded-[24px] border border-white/10 bg-white/[0.02]">
               {stats.map((s, i) => (
                 <div
                   key={s.label}
-                  className={[
-                    "px-4 py-5 md:py-6",
-                    i % 2 === 1 ? "border-l border-white/10" : "",
-                    i >= 2 ? "border-t border-white/10 md:border-t-0" : "",
-                    i === 2 ? "md:border-l" : "",
-                  ].join(" ")}
+                  className={["px-3 py-5 sm:px-4 md:py-6", i > 0 ? "border-l border-white/10" : ""].join(" ")}
                 >
                   <dt className="label-mono text-[10px] text-white/45">{s.label}</dt>
                   <dd className="mt-1.5 text-xl font-semibold tracking-tight text-white md:text-2xl">{s.value}</dd>

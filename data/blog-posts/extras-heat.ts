@@ -8,7 +8,7 @@ export const HEAT_EXTRAS: BlogExtras = {
         heading: "Buying for a home vs buying for a business",
         content: [
           `The same cabin can serve a family or a spa, but the buying logic is different. At home you are optimising for comfort, footprint and how often you will really use it. In a business you are optimising for capacity, turnaround, durability and the cost of keeping the room in service.`,
-          `For a home, the ${P("halo1", "Halo 1")} or ${P("halo2", "Halo 2")} usually wins. For a studio, spa or clinic, the ${P("halo3", "Halo 3")} or a ${P("haloHybrid3", "Halo Hybrid 3")} gives you the capacity to run back-to-back sessions. Commercial buyers should also think about wipe-down routines, towel handling and booking flow, which we cover in ${L("lounge", "how to start a recovery lounge")}.`,
+          `For a home, the ${P("halo1", "Halo 1")} or ${P("halo2", "Halo 2")} usually wins. For a studio, spa or clinic, the three-person ${P("halo3", "Halo 3")} gives you the capacity to run back-to-back sessions. Commercial buyers should also think about wipe-down routines, towel handling and booking flow, which we cover in ${L("lounge", "how to start a recovery lounge")}.`,
           `One more difference: businesses need a service plan. Ask who maintains the heaters, how quickly parts arrive and what the warranty says about commercial use. Our guide to ${L("buying", "buying, installation and support")} lists the questions worth asking.`,
         ],
       },
@@ -127,7 +127,7 @@ export const HEAT_EXTRAS: BlogExtras = {
         content: [
           `Specs only tell part of the story. Where the heaters sit and how many there are decides whether your back, legs and chest get an even share of warmth. Good cabins place heaters around the body and keep hot surfaces out of reach.`,
           `When you try a cabin, check three things: is the warmth even, can you adjust it, and is any heater so close that it feels harsh? A well-designed cabin should feel the same whether you sit at one end of the bench or the other.`,
-          `Wood and glass matter here too. Light-coloured wood reflects warmth gently, and a well-sealed glass door keeps heat in. The ${P("haloHybrid2", "Halo Hybrid 2")} pairs ceramic tube heaters with carbon panels in red cedar, while the ${P("halo2", "Halo 2")} uses full-spectrum heating with hemlock or red cedar options.`,
+          `Wood and glass matter here too. Light-coloured wood reflects warmth gently, and a well-sealed glass door keeps heat in. The ${P("haloHybrid2", "Halo Hybrid 2")} pairs ceramic tube heaters with carbon panels in red cedar, while the ${P("halo2", "Halo 2")} pairs infrared heating panels with a red light heating tube in hemlock.`,
         ],
       },
       {
@@ -220,7 +220,7 @@ export const HEAT_EXTRAS: BlogExtras = {
         id: "blanket-care-and-safety",
         heading: "Using and caring for a blanket",
         content: [
-          `A blanket is simple, but it deserves the same sensible habits as any heat device. Follow the manual's maximum time and temperature, never fall asleep inside one, and keep the controller and cables clear of the heated area. The ${P("emberWrap", "Ember Wrap")} offers temperatures up to 90 °C across three heat zones, so start low and work up.`,
+          `A blanket is simple, but it deserves the same sensible habits as any heat device. Follow the manual's maximum time and temperature, never fall asleep inside one, and keep the controller and cables clear of the heated area. The ${P("emberWrap", "Ember Wrap")} offers temperatures from 25 °C up to 80 °C, so start low and work up.`,
           `Wipe the inner surface between sessions, let it air out and store it flat or loosely rolled. Check cables occasionally for wear. If you have circulation issues, diabetes, reduced skin sensation or a medical implant, speak to your doctor before using any heated product.`,
         ],
       },

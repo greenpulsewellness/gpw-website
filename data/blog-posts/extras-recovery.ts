@@ -9,7 +9,7 @@ export const RECOVERY_EXTRAS: BlogExtras = {
         content: [
           `Sit or lie back with your legs supported, ideally slightly raised. Start on a low pressure and a standard programme, and increase gradually if you feel comfortable. Sessions are typically 20 to 30 minutes, and most units have a timer so you can relax without watching the clock.`,
           `Wear thin, comfortable clothing under the boots, and keep the hoses free of kinks. Charge wireless units fully beforehand. Many people use boots while reading, working or watching something, which is a big reason they actually stick with it.`,
-          `Pressure is not a competition. Higher mmHg does not automatically mean better. The ${P("pulsewavePro6", "PulseWave Pro 6")} reaches 260 mmHg, and the ${P("pulsewaveGo", "PulseWave Go")} tops out at 150 mmHg. Choose the range that feels good for you.`,
+          `Pressure is not a competition. Higher mmHg does not automatically mean better. The ${P("pulsewaveGo", "PulseWave Go")} and ${P("pulsewaveMax", "PulseWave Max")} run from 50 to 150 mmHg across 11 levels and from 40 to 150 mmHg across 12 levels respectively, and most people settle on a comfortable setting well inside that range. Choose what feels good for you.`,
         ],
         callout: {
           type: "tip",
@@ -20,7 +20,7 @@ export const RECOVERY_EXTRAS: BlogExtras = {
         id: "travel-and-daily-life",
         heading: "Travel, desk days and standing jobs",
         content: [
-          `Compression is not just for athletes. Frequent flyers, retail staff, teachers, nurses and desk workers often enjoy a session at the end of a long day. Compact models like the ${P("pulsewaveEase", "PulseWave Ease")} (about four hours of battery) and the ${P("pulsewave5", "PulseWave 5")} travel well.`,
+          `Compression is not just for athletes. Frequent flyers, retail staff, teachers, nurses and desk workers often enjoy a session at the end of a long day. Wireless, rechargeable boots like the ${P("pulsewaveGo", "PulseWave Go")} (about 2.5 hours per charge, no hoses) travel well.`,
           `For older users, gentle settings and supervision are key, and a doctor's advice comes first. We talk about this in ${L("senior", "wellness lounges for senior living")}.`,
         ],
       },
@@ -48,7 +48,7 @@ export const RECOVERY_EXTRAS: BlogExtras = {
       },
       {
         question: "What pressure should I use?",
-        answer: `Start low and increase gradually to a level that feels firm but comfortable. Our boots range from about 30 to 260 mmHg depending on the model.`,
+        answer: `Start low and increase gradually to a level that feels firm but comfortable. The PulseWave Go and Max run from 50 to 150 mmHg across 11 levels.`,
       },
       {
         question: "Can compression boots be used in a business?",
@@ -72,20 +72,20 @@ export const RECOVERY_EXTRAS: BlogExtras = {
         id: "other-features",
         heading: "Features that matter as much as chamber count",
         content: [
-          `• **Wireless design:** the ${P("pulsewaveGo", "PulseWave Go")} and ${P("pulsewave4", "PulseWave 4")} have no hose tangle.`,
-          `• **Control:** app, hand controller or on-boot LED. Staff often prefer physical buttons, like the ${P("pulsewave4Direct", "PulseWave 4 Direct")}'s hand controller, because they are fast and foolproof.`,
+          `• **Wireless design:** the ${P("pulsewaveGo", "PulseWave Go")} carries its controller on the boot, so there is no hose tangle.`,
+          `• **Control:** on-boot LED, touch controller or a separate control unit. Staff often prefer simple physical controls because they are fast and foolproof.`,
           `• **Battery life:** rechargeable models such as the ${P("pulsewaveMax", "PulseWave Max")} give you freedom to use them anywhere.`,
-          `• **Timer and programmes:** the Max offers six programmes and a 15–60 minute timer.`,
-          `• **Zone control:** the ${P("pulsewavePro8", "PulseWave Pro 8")} supports zone selection.`,
-          `• **Heat or light add-ons:** the ${P("pulsewaveGlow", "PulseWave Glow")} includes infrared light emitters.`,
+          `• **Timer and programmes:** the Max offers six massage modes, 13 chamber combinations and eight timer settings.`,
+          `• **Chamber count and combinations:** the Max comes with 5, 6 or 8 chambers and mixes them in 13 combination modes.`,
+          `• **Hygiene:** the ${P("pulsewaveRecover", "PulseWave Recover")} has a removable, washable lining, which helps when several people share the same sleeves.`,
         ],
       },
       {
         id: "buying-for-a-business",
         heading: "Buying for a business",
         content: [
-          `Think about throughput. A studio with six pairs can run six people at once, and a hand controller or auto-timer reduces staff time per session. Consider spare covers, cleaning wipes and storage. Boots in a rack look good and keep the room tidy.`,
-          `Match chamber count to the service level you sell. Premium suites like the ones in ${L("hotel", "recovery suites for hotels and resorts")} benefit from eight-chamber systems, while a gym zone may value volume (see ${L("gym", "gym recovery zone pricing")}). Clinics lean towards the app-controlled six-chamber Pro 6, as in ${L("clinic", "equipping a clinic")}.`,
+          `Think about throughput. A studio with six pairs can run six people at once, and a simple controller or auto-timer reduces staff time per session. Consider spare covers, cleaning wipes and storage. Boots in a rack look good and keep the room tidy.`,
+          `Match chamber count to the service level you sell. Premium suites like the ones in ${L("hotel", "recovery suites for hotels and resorts")} benefit from eight-chamber systems like the Max, while a gym zone may value volume (see ${L("gym", "gym recovery zone pricing")}). Clinics and studios where sleeves are shared often choose the Recover for its washable lining, as in ${L("clinic", "equipping a clinic")}.`,
         ],
         callout: {
           type: "tip",
@@ -104,7 +104,7 @@ export const RECOVERY_EXTRAS: BlogExtras = {
       },
       {
         question: "Which PulseWave is best for runners?",
-        answer: `Many runners like the wireless PulseWave Go or PulseWave 4 for convenience. Serious athletes may prefer the six-chamber Pro 6 for its wider pressure range and app control.`,
+        answer: `Many runners like the wireless PulseWave Go for convenience: five chambers, no hoses and about 2.5 hours per charge. Athletes who want a longer, smoother wave may prefer the PulseWave Max in its eight-chamber version, which is also rechargeable.`,
       },
       {
         question: "Can I use compression boots on my arms?",
@@ -163,9 +163,9 @@ export const RECOVERY_EXTRAS: BlogExtras = {
         id: "which-one-for-whom",
         heading: "Which Thrum for which person?",
         content: [
-          `**The traveller or casual lifter:** the ${P("thrumLite", "Thrum Lite")} fits in a gym bag, charges by Type-C and the hot and cold head adds variety.`,
-          `**The serious trainer or practitioner:** the ${P("thrumPro", "Thrum Pro")} gives you 30 speeds so you can go from a light warm-up to a firmer finish, plus an LCD that shows what you are doing.`,
-          `**The person with big, dense muscles:** the ${P("thrumDeep", "Thrum Deep")}, with its 12 mm stroke, reaches more deeply into quads, glutes and upper back.`,
+          `**The traveller or casual lifter:** the ${P("thrumLite", "Thrum Lite")} fits in a gym bag, charges by Type-C and runs for up to 8 hours.`,
+          `**The serious trainer or practitioner:** the ${P("thrumPro", "Thrum Pro")} gives you 30 speed levels so you can go from a light warm-up to a firmer finish, with 6 or 8 heads to choose from.`,
+          `**The person who likes warmth:** the ${P("thrumDeep", "Thrum Deep")} has a heated head that adds gentle warmth to the massage on tight shoulders, back and legs.`,
           `If you buy one gun for a shared space, such as a studio, the Pro is the safest all-rounder. Keep a spare set of heads and wipe them down between users.`,
         ],
       },
@@ -174,7 +174,7 @@ export const RECOVERY_EXTRAS: BlogExtras = {
         heading: "Technique: a minute per muscle",
         content: [
           `Turn the gun on before you place it on your body, start on a low speed and glide slowly. Spend about 30 to 60 seconds on large muscles like quads, glutes, calves and upper back. Pause on tight spots without pushing hard.`,
-          `Use the right head for each area: a round head for large muscles, a flat head for broad areas and a bullet or fork head for precise spots (check the manual for what each head is designed for). The ${P("thrumLite", "Thrum Lite")} includes a hot and cold head too.`,
+          `Use the right head for each area: a round head for large muscles, a flat head for broad areas and a bullet or fork head for precise spots (check the manual for what each head is designed for). The ${P("thrumDeep", "Thrum Deep")} adds a heated head too.`,
           `Avoid bony areas, joints, the front of the neck, the spine itself and any injured or swollen area.`,
         ],
       },
@@ -194,7 +194,7 @@ export const RECOVERY_EXTRAS: BlogExtras = {
     faqs: [
       {
         question: "What amplitude should a massage gun have?",
-        answer: `Mid-range amplitudes suit most people. Deeper strokes, like the 12 mm stroke of the Thrum Deep, reach large muscles more deeply but can feel intense on smaller ones.`,
+        answer: `Mid-range amplitudes suit most people. Deeper strokes reach large muscles more deeply but can feel intense on smaller ones.`,
       },
       {
         question: "How long can I use a massage gun on one muscle?",

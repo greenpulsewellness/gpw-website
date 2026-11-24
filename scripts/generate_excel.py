@@ -259,5 +259,6 @@ def create_xlsx(csv_text, output_path):
     print(f"Excel workbook created successfully: {output_path} with {len(rows)-1} rows.")
 
 if __name__ == "__main__":
-    out_file = "/Users/mohammedanas/Documents/ALL PROJECTS/GPW WEBSITE/public/India_Luxury_Fitness_Clubs.xlsx"
+    # Saved next to this script, never in /public (that folder is downloadable from the website).
+    out_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "India_Luxury_Fitness_Clubs.xlsx")
     create_xlsx(raw_csv_data, out_file)

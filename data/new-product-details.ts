@@ -4,7 +4,8 @@ import type { ProductDetail, ProductFaq, ProductFeature, ProductSpecGroup } from
  * Detail pages for the products added in the November 2026 catalogue refresh.
  *
  * Specs come from the supplier material the client shared on 19 Nov 2026 (WEBSITE UPDATES folder):
- * Halo 1A = FBG-1T11A catalogue page, Arctic Cube = GUO nitrogen chamber sheet, Serene Lounge Lite =
+ * Halo 1A = FBG-1T11A catalogue page, Halo 2A = FBG-281 catalogue page, Halo 2B = MSTAR 2-seater price sheet,
+ * Halo 4A = FRB-4T3 catalogue page, Arctic Cube = GUO nitrogen chamber sheet, Serene Lounge Lite =
  * Hightop HY-6441, Serene 360 Swivel = Medior MD-88828D. Products without a spec sheet yet
  * (`specsPending`) describe only what is confirmed and say full specs come with the quote; never
  * invent figures for them.
@@ -13,7 +14,7 @@ import type { ProductDetail, ProductFaq, ProductFeature, ProductSpecGroup } from
  * (they feed the FAQPage structured data). Wellness wording only: no treatment claims, no prices.
  */
 
-type Family = "sauna" | "plunge" | "cryo" | "chair" | "compression" | "gun";
+type Family = "sauna" | "plunge" | "cryo" | "chair" | "compression" | "gun" | "sonic";
 
 const FAMILY: Record<
   Family,
@@ -196,6 +197,31 @@ const FAMILY: Record<
       answer: "Yes. GreenPulse Wellness supplies the {name} individually or in bulk for gyms, teams, retail and corporate gifting.",
     },
   },
+  sonic: {
+    duration: "1 to 2 minutes per area",
+    frequency: "Daily, as part of your routine",
+    preparation: ["Charge the device fully before first use.", "Start with clean, dry skin and choose the head for the area."],
+    steps: [
+      { step: "Start low", instruction: "Begin on the lowest intensity and glide the head slowly over the area." },
+      { step: "Move", instruction: "Follow the contours of the face, scalp or shoulders, without pressing hard." },
+      { step: "Finish", instruction: "Clean the head after use and stop if anything feels uncomfortable." },
+    ],
+    safety:
+      "Not suitable for everyone. Keep away from the eyes, broken or irritated skin and recent cosmetic treatments, and consult a medical professional first if you are pregnant or have a medical implant or skin condition.",
+    environments: [
+      { type: "Private Use", description: "An everyday face and scalp massage at home or while travelling." },
+      { type: "Retail & Corporate Gifting", description: "A boxed, giftable self-care product." },
+    ],
+    safetyFaq: {
+      question: "Where should you not use the {name}?",
+      answer:
+        "Keep the {name} away from the eyes and from broken or irritated skin. Speak to a medical professional first if you are pregnant or have a medical implant or skin condition.",
+    },
+    deliveryFaq: {
+      question: "Can I order the {name} in bulk for a spa or for gifting?",
+      answer: "Yes. GreenPulse Wellness supplies the {name} individually or in bulk for spas, salons, retail and corporate gifting.",
+    },
+  },
 };
 
 const SPECS_PENDING_FAQ: ProductFaq = {
@@ -273,7 +299,7 @@ const EXTRA: Record<string, Extra> = {
   "halo-1a-infrared-sauna-single-full-spectrum": {
     overview: [
       "Because the Halo 1A warms you directly rather than heating a whole room of air, it is ready for a session after a short preheat and runs at temperatures that many people find easier and more comfortable than a traditional sauna.",
-      "It makes a natural partner for a cold plunge such as the Arctic Oval or Arctic Ring if you want to build a contrast routine at home, and for compression boots after training.",
+      "It makes a natural partner for a cold plunge such as the Arctic Flex or Arctic Ring if you want to build a contrast routine at home, and for compression boots after training.",
     ],
     benefits: [{ title: "Quiet Ritual", description: "Music, soft LED light and warmth make it easy to unwind.", metric: "Bluetooth" }],
     environments: [{ type: "Physio & Recovery Studios", description: "A compact warm-up cabin before hands-on sessions." }],
@@ -285,38 +311,44 @@ const EXTRA: Record<string, Extra> = {
     ],
   },
 
-  "arctic-oval-cold-plunge": {
+  "arctic-flex-foldable-cold-plunge": {
     overview: [
-      "If you are setting up a recovery corner at home, the Arctic Oval pairs naturally with a single-person infrared sauna such as the Halo 1 or Halo 1A for a heat-then-cold routine.",
-      "Choose the Arctic Oval if you want a simple, space-friendly plunge for one; choose the Arctic Octa for two people at once, or the Arctic Steel and Arctic Barrel for a more premium or outdoor look.",
+      "If you are setting up a recovery corner at home, the Arctic Flex pairs naturally with a single-person infrared sauna such as the Halo 1 or Halo 1A for a heat-then-cold routine.",
+      "Choose the Arctic Flex if you want a simple, space-friendly plunge for one; choose the Arctic Octa for a group, or the Arctic Steel and Arctic Barrel for a more premium look.",
     ],
     points: ["Sized for homes, studios and smaller gyms."],
-    features: PLUNGE_FEATURES,
+    features: [
+      { title: "Planned Installation", description: "Water fill, drainage and power planned with you before delivery.", iconName: "Layers" },
+      { title: "Handover & Care Routine", description: "We show you how to look after the water.", iconName: "ShieldCheck" },
+    ],
     benefits: [
-      { title: "Daily Ready", description: "Water held at your temperature, ready when you are.", metric: "Always On" },
+      { title: "Packs Away", description: "Deflate it and store it in its bag.", metric: "Portable" },
       { title: "Pairs with Heat", description: "Build a sauna-and-plunge routine at home.", metric: "Contrast" },
     ],
     environments: PLUNGE_ENVIRONMENTS,
-    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
-    faqs: PLUNGE_CARE_FAQS,
+    included: ["Setup by our team", "Water-care routine at handover"],
+    faqs: [PLUNGE_CARE_FAQS[0], PLUNGE_CARE_FAQS[2]],
   },
 
   "arctic-octa-cold-plunge": {
     overview: [
-      "Two-person plunges help busy floors move people through faster: teammates, training partners or couples can plunge together instead of queuing for a single tub.",
-      "Pair it with a group sauna such as the Halo 3 or Halo Hybrid 3 for a shared contrast area, or with PulseWave compression for a full team recovery room.",
+      "Group plunges help busy floors move people through faster: teammates, training partners or friends can plunge together instead of queuing for a single tub.",
+      "Pair it with a group sauna such as the Halo 3 for a shared contrast area, or with PulseWave compression for a full team recovery room.",
     ],
-    points: ["Suits gyms, teams and spas with steady footfall."],
-    features: PLUNGE_FEATURES,
+    points: ["Suits gyms, teams, events and spas with steady footfall."],
+    features: [
+      { title: "Planned Installation", description: "Water fill, drainage and power planned with you before delivery.", iconName: "Layers" },
+      { title: "Handover & Care Routine", description: "We show you how to look after the water.", iconName: "ShieldCheck" },
+    ],
     benefits: [
-      { title: "Faster Throughput", description: "Two people per session on busy floors.", metric: "2× Capacity" },
+      { title: "Faster Throughput", description: "4 to 8 people per session on busy floors.", metric: "Group" },
       { title: "Centrepiece Shape", description: "An eight-sided tub that stands out on a recovery floor.", metric: "Octagonal" },
     ],
     environments: PLUNGE_ENVIRONMENTS,
-    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    included: ["Setup by our team", "Water-care routine at handover"],
     faqs: [
-      { question: "Arctic Octa or Arctic Tub: which is better for a gym?", answer: "The Arctic Octa lets two people plunge together; the Arctic Tub is a full-size single tub with two-stage filtration. We can help you choose based on your footfall and space." },
-      ...PLUNGE_CARE_FAQS,
+      { question: "Arctic Octa or Arctic Tub: which is better for a gym?", answer: "The Arctic Octa lets a group of 4 to 8 plunge together; the Arctic Tub is a full-size single tub with two-stage filtration. We can help you choose based on your footfall and space." },
+      PLUNGE_CARE_FAQS[0], PLUNGE_CARE_FAQS[2],
     ],
   },
 
@@ -326,23 +358,26 @@ const EXTRA: Record<string, Extra> = {
       "It pairs well with the Halo saunas for contrast therapy and gives a more premium finish than a composite tub.",
     ],
     points: ["A premium finish suited to spas, hotels and high-end homes."],
-    features: PLUNGE_FEATURES,
+    features: [
+      { title: "Planned Installation", description: "Water fill, drainage and power planned with you before delivery.", iconName: "Layers" },
+      { title: "Handover & Care Routine", description: "We show you how to look after the water.", iconName: "ShieldCheck" },
+    ],
     benefits: [
       { title: "Built to Last", description: "Stainless steel suits wet, busy recovery areas.", metric: "Durable" },
-      { title: "Design-Led", description: "A clean, modern look for premium interiors.", metric: "Premium" },
+      { title: "Made to Size", description: "The size can be customised for your space.", metric: "Custom" },
     ],
     environments: PLUNGE_ENVIRONMENTS,
-    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    included: ["Installation by our team", "Water-care routine at handover"],
     faqs: [
-      { question: "Arctic Steel or Arctic Barrel: which should I choose?", answer: "The Arctic Steel is an oval stainless tub with a sleek, modern look; the Arctic Barrel is an upright drum in steel or wood that takes less floor space. We can share photos of both." },
-      ...PLUNGE_CARE_FAQS,
+      { question: "Arctic Steel or Arctic Barrel Steel: which should I choose?", answer: "The Arctic Steel is an oval stainless tub you lie back in; the Arctic Barrel Steel is an upright stainless plunge with its chiller, heater and handrails built in, which takes less floor space." },
+      PLUNGE_CARE_FAQS[0], PLUNGE_CARE_FAQS[2],
     ],
   },
 
   "arctic-barrel-cold-plunge-drum": {
     overview: [
       "Barrel plunges are popular at resorts and wellness retreats because they look at home outdoors, next to a sauna cabin, pool or garden, and take up little floor space.",
-      "Pair the wood finish with a timber sauna for a Nordic-style contrast area, or the steel finish with a modern gym recovery zone.",
+      "Pair it with a timber sauna for a Nordic-style contrast area. For a modern gym or pool deck, the Arctic Barrel Steel gives the same upright plunge in stainless steel.",
     ],
     points: ["Deep, upright immersion in a small floor area."],
     features: PLUNGE_FEATURES,
@@ -356,7 +391,29 @@ const EXTRA: Record<string, Extra> = {
     ],
     included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
     faqs: [
-      { question: "Can a barrel cold plunge be placed outdoors?", answer: "Yes, barrel plunges are popular outdoors. Tell us the location and we will plan shade, power, water and drainage, and suggest the best finish." },
+      { question: "Can a barrel cold plunge be placed outdoors?", answer: "Yes, barrel plunges are popular outdoors. Tell us the location and we will plan shade, power, water and drainage." },
+      ...PLUNGE_CARE_FAQS,
+    ],
+  },
+
+  "arctic-barrel-steel-cold-plunge-drum": {
+    overview: [
+      "Stainless steel shrugs off splashes, pool chemicals and heavy daily use, which is why steel plunges are a common sight on hotel pool decks and in performance gyms.",
+      "Pair it with a Halo sauna for contrast therapy, or choose the wood-clad Arctic Barrel for the same upright plunge with a warmer, resort look.",
+    ],
+    points: ["Deep, upright immersion in a small floor area."],
+    features: PLUNGE_FEATURES,
+    benefits: [
+      { title: "Built for Busy Spaces", description: "Stainless steel suits wet, high-use areas.", metric: "Durable" },
+      { title: "Deep Immersion", description: "An upright tub for a full-depth plunge.", metric: "Deep" },
+    ],
+    environments: [
+      { type: "Hotel Pools & Spas", description: "A clean, modern plunge beside the pool or in the thermal suite." },
+      ...PLUNGE_ENVIRONMENTS,
+    ],
+    included: ["Installation and chiller setup by our team", "Water-care routine at handover"],
+    faqs: [
+      { question: "Arctic Barrel Steel or Arctic Barrel (wood): which should I choose?", answer: "Both are upright plunges with a built-in chiller. The steel version is a single all-in-one unit that can also heat the water; the wood version is a red pine drum with steps and a separate chiller under them, suited to spa gardens, resorts and sauna areas." },
       ...PLUNGE_CARE_FAQS,
     ],
   },
@@ -449,7 +506,7 @@ const EXTRA: Record<string, Extra> = {
     ],
   },
 
-  "pulsewave-restore-air-compression-recovery-system": {
+  "pulsewave-recover-air-compression-recovery-system": {
     overview: [
       "Sessions need no effort from the user: sit or lie back, zip the sleeves, choose a setting and relax, which makes compression one of the easiest recovery services to run on a busy floor.",
       "It pairs well with a sauna and cold plunge for a full recovery circuit, or with a massage chair in a relaxation lounge.",
@@ -473,7 +530,7 @@ const EXTRA: Record<string, Extra> = {
   "thrum-mini-massage-gun": {
     overview: [
       "Mini massage guns are ideal for quick sessions before and after a workout, at the desk, or when travelling, when a full-size gun would be too bulky.",
-      "For deeper, longer sessions, look at the full-size Thrum Pro or Thrum Deep; for a different feel in the same small size, the Thrum Mini Sonic.",
+      "For deeper, longer sessions, look at the full-size Thrum Pro or Thrum Deep; for a gentle sonic massager for the face and scalp, the Thrum Mini Sonic.",
     ],
     points: ["Ideal for quick warm-ups and cool-downs."],
     features: [
@@ -491,20 +548,20 @@ const EXTRA: Record<string, Extra> = {
 
   "thrum-mini-sonic-massage-gun": {
     overview: [
-      "It is ideal for quick, focused relief on the shoulders, upper back, calves and forearms before and after training, at the desk or while travelling.",
-      "For more attachments in the same small size, look at the Thrum Mini; for longer, deeper sessions, the full-size Thrum Pro or Thrum Deep.",
+      "It is a natural partner for an LED face mask in a home or spa skincare routine, and a thoughtful gift for anyone who wants a few calm minutes of self-care each day.",
+      "For muscle recovery after training, look at the Thrum Mini or the full-size Thrum Pro and Thrum Deep instead.",
     ],
-    points: ["Ideal for quick sessions on the go."],
+    points: ["Easy to fit into a morning or evening routine."],
     features: [
-      { title: "Travel-Friendly", description: "Fits a carry-on, gym bag or drawer.", iconName: "Move" },
-      { title: "Gift-Ready", description: "A popular choice for corporate and retail gifting.", iconName: "Award" },
-      { title: "Bulk Supply", description: "Available for gyms, teams and retail.", iconName: "Users" },
+      { title: "Travel-Friendly", description: "Small enough for a washbag or carry-on.", iconName: "Move" },
+      { title: "Gift-Ready", description: "Boxed, with a choice of three colours.", iconName: "Award" },
+      { title: "Bulk Supply", description: "Available for spas, salons and retail.", iconName: "Users" },
     ],
-    benefits: [{ title: "Gift-Ready", description: "Popular for corporate and retail gifting.", metric: "Gifting" }],
-    environments: [{ type: "Corporate Offices", description: "A desk-side tool for a quick reset." }],
+    benefits: [{ title: "Gift-Ready", description: "Popular for retail and corporate gifting.", metric: "Gifting" }],
+    environments: [{ type: "Spas & Salons", description: "A gentle face and scalp add-on to treatments." }],
     faqs: [
-      { question: "Is the {name} as good as a full-size massage gun?", answer: "It gives the same type of percussive massage in a smaller, lighter body, which suits quick sessions and travel. For longer, deeper sessions a full-size Thrum may suit you better." },
-      ...GUN_FAQS,
+      { question: "Is the {name} a percussion massage gun?", answer: "No. It uses gentle sonic vibration rather than percussive strokes, so it suits the face, scalp and neck. For deep muscle work after training, a percussion gun such as the Thrum Mini or Thrum Pro suits better." },
+      GUN_FAQS[1],
     ],
   },
 };
@@ -533,16 +590,21 @@ type Input = {
 /** Short product names used to make shared questions product-specific ("{name}"). */
 const NAME: Record<string, string> = {
   "halo-1a-infrared-sauna-single-full-spectrum": "Halo 1A",
-  "arctic-oval-cold-plunge": "Arctic Oval",
+  "halo-2-infrared-sauna-2-person-full-spectrum": "Halo 2",
+  "halo-2a-infrared-sauna-2-person-full-spectrum": "Halo 2A",
+  "halo-2b-infrared-sauna-2-person-black": "Halo 2B",
+  "halo-4a-infrared-sauna-4-person-black": "Halo 4A",
+  "arctic-flex-foldable-cold-plunge": "Arctic Flex",
   "arctic-octa-cold-plunge": "Arctic Octa",
   "arctic-steel-stainless-steel-cold-plunge-tub": "Arctic Steel",
   "arctic-barrel-cold-plunge-drum": "Arctic Barrel",
+  "arctic-barrel-steel-cold-plunge-drum": "Arctic Barrel Steel",
   "arctic-cube-cryotherapy-chamber": "Arctic Cube",
   "arctic-pod-mini-cryotherapy-chamber": "Arctic Pod",
   "serene-classic-massage-chair": "Serene Classic",
   "serene-lounge-lite-massage-chair": "Serene Lounge Lite",
   "serene-360-swivel-massage-chair": "Serene 360 Swivel",
-  "pulsewave-restore-air-compression-recovery-system": "PulseWave Restore",
+  "pulsewave-recover-air-compression-recovery-system": "PulseWave Recover",
   "thrum-mini-massage-gun": "Thrum Mini",
   "thrum-mini-sonic-massage-gun": "Thrum Mini Sonic",
 };
@@ -686,156 +748,657 @@ export const newProductDetails: Record<string, ProductDetail> = {
       "small sauna for home",
       "Halo 1A",
     ],
-    related: ["infrared-sauna-single-full-spectrum-mstar", "infrared-sauna-double-full-spectrum-mstar", "sauna-blanket-rl301"],
+    related: ["halo-1-infrared-sauna-single-full-spectrum", "halo-2-infrared-sauna-2-person-full-spectrum", "halo-2a-infrared-sauna-2-person-full-spectrum"],
   }),
 
   /* ---------------------------------------------------------------- */
-  /* Arctic plunges — spec sheets still to come                         */
+  /* Halo 2 — FBG-2T11A (Nov 2026: client sheet says use this model,   */
+  /* with specs matching the Halo 1A)                                  */
   /* ---------------------------------------------------------------- */
-  "arctic-oval-cold-plunge": detail({
-    id: "arctic-oval-cold-plunge",
-    family: "plunge",
-    subtitle: "Oval Single-Person Cold Plunge with Chiller",
-    tagline: "Everyday cold plunges at home, with no ice to buy.",
+  "halo-2-infrared-sauna-2-person-full-spectrum": detail({
+    id: "halo-2-infrared-sauna-2-person-full-spectrum",
+    family: "sauna",
+    subtitle: "2-Person Infrared Sauna with Red Light Therapy Panel",
+    tagline: "A two-person infrared sauna in a 120 × 90 cm footprint, with a built-in red light panel.",
     overview: [
-      "The Arctic Oval is a single-person cold plunge with a smooth oval tub and a chiller that cools and holds the water at your chosen temperature, so you can plunge every day without buying or carrying ice.",
-      "Its compact, rounded shape makes a seated plunge comfortable and suits home recovery spaces, boutique studios, physio practices and smaller gyms.",
-      "The chiller keeps the water circulating between sessions. GreenPulse Wellness plans the water fill, drainage and power point with you before installation.",
+      "The Halo 2 is a two-person infrared sauna cabin that measures 120 cm wide, 90 cm deep and 190 cm tall, so two adults can sit side by side in a spare room, home gym, bathroom or small studio without building work.",
+      "The cabin is built from hemlock inside and out, a pale, straight-grained wood that stays stable with heat and humidity and gives the cabin a calm, natural feel. A clear tempered glass front keeps the space feeling open.",
+      "Warmth comes from infrared heating panels on the walls and a red light heating tube at leg level, joined by a dedicated red light therapy panel, so one session combines radiant infrared warmth with red light.",
+      "A touch control panel sets the temperature and timer and connects to your phone over Bluetooth, with FM radio, USB and AUX inputs playing through the built-in stereo speaker. An LED flat lamp lights the cabin. The whole unit draws 1,890 W.",
     ],
-    heading: "Chilled, Circulated Cold Water",
-    mechanism: "A chiller cools and circulates the water, keeping it at a steady set temperature between sessions.",
-    points: ["Holds a steady water temperature without ice.", "Oval shape for a comfortable seated plunge.", "Compact enough for smaller rooms."],
+    heading: "Radiant Infrared Warmth plus Red Light",
+    mechanism:
+      "Infrared heating panels and a red light heating tube emit radiant warmth that the body absorbs directly, creating a comfortable sweat at lower air temperatures than a traditional steam or rock sauna. A separate red light therapy panel adds red light during the session.",
+    points: [
+      "Radiant heat warms the body directly instead of only heating the air.",
+      "Lower cabin temperatures keep sessions comfortable to breathe in.",
+      "Red light heating tube adds warmth at leg and foot level.",
+      "Dedicated red light therapy panel combines heat and light in one session.",
+    ],
     features: [
-      { title: "Oval Tub", description: "A comfortable seated shape for one person.", iconName: "Layers" },
-      { title: "Chiller", description: "Cools and holds the water at your chosen temperature.", iconName: "Snowflake" },
-      { title: "Circulation", description: "Water keeps moving between sessions.", iconName: "Wind" },
+      { title: "Infrared Heating Panels", description: "Wall-mounted panels surround both seats with even, radiant warmth.", iconName: "Flame" },
+      { title: "Red Light Heating Tube", description: "A low-mounted tube warms the legs and feet.", iconName: "Sun" },
+      { title: "Red Light Therapy Panel", description: "A dedicated red light panel built into the cabin.", iconName: "Sparkles" },
+      { title: "Hemlock Inside & Out", description: "Natural hemlock interior and exterior.", iconName: "Trees" },
+      { title: "Touch Control Panel", description: "Set temperature and timer; Bluetooth, FM, USB and AUX audio.", iconName: "Sliders" },
+      { title: "Stereo Speaker & LED Lamp", description: "Built-in sound and an LED flat lamp.", iconName: "Speaker" },
+      { title: "Clear Tempered Glass", description: "A glass front that keeps the cabin bright and open.", iconName: "ShieldCheck" },
     ],
     benefits: [
-      { title: "No Ice Needed", description: "The chiller does the work between sessions.", metric: "Set & Hold" },
-      { title: "Space-Friendly", description: "A single-person size for homes and studios.", metric: "1 Person" },
+      { title: "Room for Two", description: "Two adults side by side in a 120 × 90 cm footprint.", metric: "2 Persons" },
+      { title: "Heat + Red Light", description: "Infrared warmth and red light in the same session.", metric: "2-in-1" },
+      { title: "Planned Power", description: "1,890 W, with the power point confirmed with you before delivery.", metric: "1,890 W" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Cold plunge with chiller" }, { label: "Shape", value: "Oval" }, { label: "Capacity", value: "1 person" }] }],
-    specsPending: true,
-    included: ["Oval cold plunge tub", "Chiller unit", "User manual"],
+    specGroups: [
+      {
+        category: "Cabin",
+        items: [
+          { label: "Capacity", value: "2 persons" },
+          { label: "Cabin Size", value: "1200 × 900 × 1900 mm (W × D × H)" },
+          { label: "Interior Wood", value: "Hemlock" },
+          { label: "Exterior Wood", value: "Hemlock" },
+          { label: "Front", value: "Clear tempered glass" },
+        ],
+      },
+      {
+        category: "Heating & Light",
+        items: [
+          { label: "Heating", value: "Infrared heating panels and red light heating tube" },
+          { label: "Light Therapy", value: "Red light therapy panel" },
+          { label: "Power", value: "1,890 W" },
+        ],
+      },
+      {
+        category: "Controls & Comfort",
+        items: [
+          { label: "Control", value: "Touch control panel" },
+          { label: "Audio", value: "Bluetooth, FM, USB and AUX; stereo speaker" },
+          { label: "Lighting", value: "LED flat lamp" },
+        ],
+      },
+    ],
+    included: ["Halo 2 infrared sauna cabin", "Touch control panel", "Red light therapy panel", "User manual"],
     faqs: [
       {
-        question: "Do I need ice for the Arctic Oval cold plunge?",
-        answer: "No. The chiller cools the water and holds it at the temperature you set, so there is no ice to buy.",
+        question: "How much space does the Halo 2 infrared sauna need?",
+        answer: "The cabin measures 1200 × 900 mm and 1900 mm tall. Leave a little clearance around it for ventilation and the door.",
       },
       {
-        question: "How many people fit in the Arctic Oval?",
-        answer: "It is a single-person plunge. For two people at once, see the Arctic Octa.",
+        question: "Can two adults sit comfortably in the Halo 2?",
+        answer: "Yes. The 120 cm wide cabin is designed for two people sitting side by side.",
       },
       {
-        question: "Can a cold plunge be installed at home in India?",
-        answer: "Yes. The Arctic Oval is sized for homes. It needs a power point, a way to fill it with water and a place to drain it, which we plan with you before delivery.",
+        question: "How much power does a two-person infrared sauna use?",
+        answer: "The Halo 2 is rated at 1,890 W. GreenPulse Wellness confirms the power point with you before delivery.",
       },
       {
-        question: "Can I use a cold plunge after a sauna?",
-        answer: "Many people alternate sauna and cold plunge, known as contrast therapy. Follow the advice of your wellness professional on timing and temperature.",
+        question: "Does the Halo 2 have red light therapy?",
+        answer: "Yes. Alongside the infrared heating panels it has a red light heating tube and a dedicated red light therapy panel.",
+      },
+      {
+        question: "Can I play music in the sauna?",
+        answer: "Yes. The touch control panel connects over Bluetooth and also has FM radio, USB and AUX inputs, playing through the built-in stereo speaker.",
+      },
+      {
+        question: "Halo 2 or Halo 2A: which two-person sauna should I choose?",
+        answer: "Both seat two people in hemlock cabins. The Halo 2 adds a dedicated red light therapy panel in a 120 × 90 cm footprint; the Halo 2A is slightly deeper at 118 × 109 cm, with red light heating tubes, LED strip lighting and a resonance speaker. Ask us and we will compare both for your room.",
       },
     ],
-    keywords: ["cold plunge for home", "oval cold plunge tub", "ice bath with chiller", "cold plunge India", "single person ice bath", "Arctic Oval"],
-    related: ["arctic-octa-cold-plunge", "cold-plunge-single-round-yg", "arctic-steel-stainless-steel-cold-plunge-tub"],
+    keywords: [
+      "2 person infrared sauna",
+      "two person infrared sauna India",
+      "home infrared sauna for two",
+      "infrared sauna with red light therapy",
+      "hemlock infrared sauna cabin",
+      "Halo 2",
+    ],
+    related: ["halo-1a-infrared-sauna-single-full-spectrum", "halo-2a-infrared-sauna-2-person-full-spectrum", "arctic-ring-round-cold-plunge"],
+  }),
+
+  /* ---------------------------------------------------------------- */
+  /* Halo 2A — FBG-281                                                 */
+  /* ---------------------------------------------------------------- */
+  "halo-2a-infrared-sauna-2-person-full-spectrum": detail({
+    id: "halo-2a-infrared-sauna-2-person-full-spectrum",
+    family: "sauna",
+    subtitle: "2-Person Full-Spectrum Infrared Sauna",
+    tagline: "A full-spectrum infrared sauna for two, with red light heating tubes and soft LED lighting.",
+    overview: [
+      "The Halo 2A is a two-person full-spectrum infrared sauna cabin that measures 1180 × 1090 mm and stands 1950 mm tall, so it fits a spare room, home gym or treatment room without building work.",
+      "It is built from hemlock inside and out, a pale, straight-grained wood that stays stable with heat and humidity. A clear tempered glass front keeps the cabin feeling open.",
+      "Warmth comes from infrared heating panels and full-spectrum red light heating tubes, so two people can share a session at the same time.",
+      "A touch control panel sets the temperature and timer and connects to your phone over Bluetooth, with FM radio and USB playing through a resonance speaker. An LED flat lamp and LED strip lights set the mood. The cabin draws 2,020 W.",
+    ],
+    heading: "Radiant Infrared Warmth for Two",
+    mechanism:
+      "Infrared heating panels and red light heating tubes emit radiant warmth that the body absorbs directly, creating a comfortable sweat at lower air temperatures than a traditional steam or rock sauna.",
+    points: [
+      "Radiant heat warms the body directly instead of only heating the air.",
+      "Lower cabin temperatures keep sessions comfortable to breathe in.",
+      "Full-spectrum red light heating tubes add warmth alongside the panels.",
+      "Room for two people to share a session.",
+    ],
+    features: [
+      { title: "Infrared Heating Panels", description: "Wall-mounted panels surround you with even, radiant warmth.", iconName: "Flame" },
+      { title: "Red Light Heating Tubes", description: "Full-spectrum tubes add warmth alongside the panels.", iconName: "Zap" },
+      { title: "Hemlock Inside & Out", description: "Natural hemlock interior and exterior.", iconName: "Layers" },
+      { title: "Touch Control Panel", description: "Set temperature and timer; Bluetooth, FM and USB audio.", iconName: "Sliders" },
+      { title: "LED Lamp & Strip Light", description: "An LED flat lamp and LED strip lighting.", iconName: "Sparkles" },
+      { title: "Clear Tempered Glass", description: "A glass front that keeps the cabin feeling open.", iconName: "ShieldCheck" },
+    ],
+    benefits: [
+      { title: "Room for Two", description: "Share a session with a partner or client.", metric: "2 Persons" },
+      { title: "Compact Footprint", description: "A two-person cabin in about 1.2 × 1.1 m.", metric: "118 × 109 cm" },
+      { title: "Planned Power", description: "2,020 W, confirmed with you before delivery.", metric: "2,020 W" },
+    ],
+    specGroups: [
+      {
+        category: "Cabin",
+        items: [
+          { label: "Capacity", value: "2 persons" },
+          { label: "Cabin Size", value: "1180 × 1090 × 1950 mm (W × D × H)" },
+          { label: "Interior Wood", value: "Hemlock" },
+          { label: "Exterior Wood", value: "Hemlock" },
+          { label: "Front", value: "Clear tempered glass" },
+        ],
+      },
+      {
+        category: "Heating",
+        items: [
+          { label: "Heating", value: "Infrared heating panels and full-spectrum red light heating tubes" },
+          { label: "Power", value: "2,020 W" },
+        ],
+      },
+      {
+        category: "Controls & Comfort",
+        items: [
+          { label: "Control", value: "Touch control panel" },
+          { label: "Audio", value: "Bluetooth, FM and USB; resonance speaker" },
+          { label: "Lighting", value: "LED flat lamp and LED strip light" },
+        ],
+      },
+    ],
+    included: ["Halo 2A infrared sauna cabin", "Touch control panel", "User manual", "Assembly and testing by our team"],
+    environments: [
+      { type: "Private Residences", description: "A sauna for two in a spare room, home gym or large bathroom." },
+      { type: "Spas & Wellness Studios", description: "A couples cabin that fits a standard treatment room." },
+      { type: "Hotels & Serviced Apartments", description: "A shared in-suite wellness amenity." },
+    ],
+    faqs: [
+      {
+        question: "How much space does a two-person infrared sauna need?",
+        answer: "The Halo 2A measures 1180 × 1090 mm and 1950 mm tall. Leave a little clearance around it for ventilation and the door.",
+      },
+      {
+        question: "How much power does the Halo 2A use?",
+        answer: "It is rated at 2,020 W. GreenPulse Wellness confirms the power point with you before delivery.",
+      },
+      {
+        question: "What does full spectrum mean in an infrared sauna?",
+        answer: "A full-spectrum sauna combines different infrared heaters in one cabin. The Halo 2A pairs infrared heating panels with full-spectrum red light heating tubes.",
+      },
+      {
+        question: "Halo 2, Halo 2A or Halo 2B: which two-person sauna should I choose?",
+        answer: "All three seat two. The Halo 2A is all-hemlock with full-spectrum heating tubes and LED strip lighting; the Halo 2B has a black lacquer finish and a red light therapy lamp. Ask us and we will compare them for your room.",
+      },
+    ],
+    keywords: ["2 person infrared sauna", "full spectrum infrared sauna India", "home infrared sauna for two", "hemlock infrared sauna", "couples sauna", "Halo 2A"],
+    related: ["halo-2b-infrared-sauna-2-person-black", "halo-2-infrared-sauna-2-person-full-spectrum", "arctic-flex-foldable-cold-plunge"],
+  }),
+
+  /* ---------------------------------------------------------------- */
+  /* Halo 2B — MSTAR 2-seater (price-sheet spec, black lacquer)        */
+  /* ---------------------------------------------------------------- */
+  "halo-2b-infrared-sauna-2-person-black": detail({
+    id: "halo-2b-infrared-sauna-2-person-black",
+    family: "sauna",
+    subtitle: "2-Person Infrared Sauna with Red Light, Black Finish",
+    tagline: "A two-person infrared sauna in black lacquered hemlock, with red light and a starlight ceiling.",
+    overview: [
+      "The Halo 2B is a two-person infrared sauna in Canadian hemlock with a black lacquer exterior. It measures 1200 × 1050 mm and stands 1900 mm tall.",
+      "Warmth comes from far-infrared carbon heating panels and red light heating tubes, with a red light therapy lamp in the cabin, so one session combines radiant warmth with red light.",
+      "Inside, a starlight ceiling, a reading light and dual speakers make the cabin a calm place to unwind. A smart controller handles temperature and timer and plays music over Bluetooth, FM, MP3 or USB.",
+      "Practical touches include a negative ion generator, a wooden door handle, a towel rack, a magazine rack and a cup holder. The front is 8 mm clear tempered glass and the cabin draws 2,000 W on a 220 V supply.",
+    ],
+    heading: "Radiant Infrared Warmth plus Red Light",
+    mechanism:
+      "Far-infrared carbon panels and red light heating tubes emit radiant warmth that the body absorbs directly, creating a comfortable sweat at lower air temperatures than a traditional steam or rock sauna. A red light therapy lamp adds red light during the session.",
+    points: [
+      "Radiant heat warms the body directly instead of only heating the air.",
+      "Lower cabin temperatures keep sessions comfortable to breathe in.",
+      "Red light heating tubes add warmth at seat and leg level.",
+      "A red light therapy lamp combines heat and light in one session.",
+    ],
+    features: [
+      { title: "Carbon Heating Panels", description: "Far-infrared carbon panels for even, radiant warmth.", iconName: "Flame" },
+      { title: "Red Light Tubes & Lamp", description: "Red light heating tubes plus a red light therapy lamp.", iconName: "Sparkles" },
+      { title: "Black Lacquer Finish", description: "Canadian hemlock with a black lacquered exterior.", iconName: "Layers" },
+      { title: "Starlight Ceiling", description: "A starlight ceiling and reading light set the mood.", iconName: "Eye" },
+      { title: "Smart Controller", description: "Temperature, timer and Bluetooth, FM, MP3 and USB audio.", iconName: "Sliders" },
+      { title: "Dual Speakers", description: "Built-in speakers for music during your session.", iconName: "Monitor" },
+      { title: "Tempered Glass Front", description: "8 mm clear tempered glass.", iconName: "ShieldCheck" },
+    ],
+    benefits: [
+      { title: "Room for Two", description: "Share a session with a partner or client.", metric: "2 Persons" },
+      { title: "Heat + Red Light", description: "Infrared warmth and red light in the same session.", metric: "2-in-1" },
+      { title: "Statement Finish", description: "A black exterior that stands out in a modern space.", metric: "Black" },
+    ],
+    specGroups: [
+      {
+        category: "Cabin",
+        items: [
+          { label: "Capacity", value: "2 persons" },
+          { label: "Cabin Size", value: "1200 × 1050 × 1900 mm (W × D × H)" },
+          { label: "Wood", value: "Canadian hemlock with black lacquer finish" },
+          { label: "Front", value: "8 mm clear tempered glass" },
+        ],
+      },
+      {
+        category: "Heating & Light",
+        items: [
+          { label: "Heating", value: "Far-infrared carbon panels and red light heating tubes" },
+          { label: "Light Therapy", value: "Red light therapy lamp" },
+          { label: "Power", value: "2,000 W" },
+          { label: "Supply", value: "220 V" },
+        ],
+      },
+      {
+        category: "Controls & Comfort",
+        items: [
+          { label: "Control", value: "Smart controller (FM, MP3, USB, Bluetooth)" },
+          { label: "Audio", value: "Dual speakers" },
+          { label: "Lighting", value: "Reading light and starlight ceiling" },
+          { label: "Extras", value: "Negative ion generator, towel rack, magazine rack, cup holder" },
+        ],
+      },
+    ],
+    included: ["Halo 2B infrared sauna cabin", "Smart controller", "User manual", "Assembly and testing by our team"],
+    environments: [
+      { type: "Private Residences", description: "A sauna for two in a spare room, home gym or large bathroom." },
+      { type: "Spas & Wellness Studios", description: "A couples cabin with a premium black finish." },
+      { type: "Hotels & Serviced Apartments", description: "A shared in-suite wellness amenity." },
+    ],
+    faqs: [
+      {
+        question: "How much space does the Halo 2B need?",
+        answer: "The cabin measures 1200 × 1050 mm and 1900 mm tall. Leave a little clearance around it for ventilation and the door.",
+      },
+      {
+        question: "How much power does the Halo 2B use?",
+        answer: "It is rated at 2,000 W on a 220 V supply. GreenPulse Wellness confirms the power point with you before delivery.",
+      },
+      {
+        question: "Does the Halo 2B have red light therapy?",
+        answer: "Yes. Alongside the far-infrared carbon panels it has red light heating tubes and a red light therapy lamp.",
+      },
+      {
+        question: "Halo 2, Halo 2A or Halo 2B: which two-person sauna should I choose?",
+        answer: "All three seat two. The Halo 2B has a black lacquer finish, a red light therapy lamp and a starlight ceiling; the Halo 2A is all-hemlock with full-spectrum heating tubes. Ask us and we will compare them for your room.",
+      },
+    ],
+    keywords: ["2 person infrared sauna", "black infrared sauna", "infrared sauna with red light therapy", "home sauna for two India", "couples infrared sauna", "Halo 2B"],
+    related: ["halo-2a-infrared-sauna-2-person-full-spectrum", "halo-2-infrared-sauna-2-person-full-spectrum", "aurora-wrap-red-light-therapy-blanket"],
+  }),
+
+  /* ---------------------------------------------------------------- */
+  /* Halo 4A — FRB-4T3                                                 */
+  /* ---------------------------------------------------------------- */
+  "halo-4a-infrared-sauna-4-person-black": detail({
+    id: "halo-4a-infrared-sauna-4-person-black",
+    family: "sauna",
+    subtitle: "4-Person Infrared Sauna with Red Light Therapy Panel, Black Finish",
+    tagline: "Our largest infrared sauna: room for four, with a red light panel and a Wi-Fi touch screen.",
+    overview: [
+      "The Halo 4A is a four-person infrared sauna cabin measuring 1800 × 1200 mm and 2000 mm tall, with a curved glass front and a black-painted hemlock exterior that makes it a centrepiece in a spa, gym or large home.",
+      "Inside, the cabin is lined in natural hemlock. Infrared heating panels surround the bench and a red light therapy panel is built into the back wall, so a group can share radiant warmth and red light in one session.",
+      "A touch-screen control panel sets the temperature and timer and connects over Bluetooth and Wi-Fi, with a stereo speaker for music. LED strip lighting gives the cabin a soft glow. The cabin draws 3,655 W.",
+    ],
+    heading: "Radiant Infrared Warmth plus Red Light, for a Group",
+    mechanism:
+      "Infrared heating panels emit radiant warmth that the body absorbs directly, creating a comfortable sweat at lower air temperatures than a traditional steam or rock sauna. A red light therapy panel adds red light during the session.",
+    points: [
+      "Radiant heat warms the body directly instead of only heating the air.",
+      "Lower cabin temperatures keep sessions comfortable to breathe in.",
+      "Dedicated red light therapy panel combines heat and light in one session.",
+      "Room for four people at once.",
+    ],
+    features: [
+      { title: "Infrared Heating Panels", description: "Panels around the bench for even, radiant warmth.", iconName: "Flame" },
+      { title: "Red Light Therapy Panel", description: "A dedicated red light panel built into the back wall.", iconName: "Sparkles" },
+      { title: "Black Exterior", description: "Hemlock painted black outside, natural hemlock inside.", iconName: "Layers" },
+      { title: "Touch-Screen Control", description: "Temperature and timer, with Bluetooth and Wi-Fi.", iconName: "Smartphone" },
+      { title: "Stereo Speaker & LED Strip", description: "Built-in sound and soft LED strip lighting.", iconName: "Monitor" },
+      { title: "Clear Tempered Glass", description: "A curved glass front that opens up the cabin.", iconName: "ShieldCheck" },
+    ],
+    benefits: [
+      { title: "Room for Four", description: "Share sessions with a group, family or team.", metric: "4 Persons" },
+      { title: "Heat + Red Light", description: "Infrared warmth and red light in the same session.", metric: "2-in-1" },
+      { title: "Statement Piece", description: "A black, curved-glass cabin for premium spaces.", metric: "180 × 120 cm" },
+    ],
+    specGroups: [
+      {
+        category: "Cabin",
+        items: [
+          { label: "Capacity", value: "4 persons" },
+          { label: "Cabin Size", value: "1800 × 1200 × 2000 mm (W × D × H)" },
+          { label: "Interior Wood", value: "Hemlock" },
+          { label: "Exterior Wood", value: "Hemlock, painted black" },
+          { label: "Front", value: "Clear tempered glass" },
+        ],
+      },
+      {
+        category: "Heating & Light",
+        items: [
+          { label: "Heating", value: "Infrared heating panels" },
+          { label: "Light Therapy", value: "Red light therapy panel" },
+          { label: "Power", value: "3,655 W" },
+        ],
+      },
+      {
+        category: "Controls & Comfort",
+        items: [
+          { label: "Control", value: "Touch-screen control panel with Bluetooth and Wi-Fi" },
+          { label: "Audio", value: "Stereo speaker" },
+          { label: "Lighting", value: "LED strip light" },
+        ],
+      },
+    ],
+    included: ["Halo 4A infrared sauna cabin", "Touch-screen control panel", "Red light therapy panel", "User manual", "Assembly and testing by our team"],
+    environments: [
+      { type: "Spas & Wellness Centres", description: "A group cabin for couples, families or small groups." },
+      { type: "Gyms & Sports Teams", description: "A shared recovery sauna next to a cold plunge." },
+      { type: "Large Private Residences", description: "A family sauna for a home gym or wellness room." },
+    ],
+    faqs: [
+      {
+        question: "How much space does a four-person infrared sauna need?",
+        answer: "The Halo 4A measures 1800 × 1200 mm and 2000 mm tall. Leave clearance around it for ventilation and the door; we check the room with you before delivery.",
+      },
+      {
+        question: "How much power does the Halo 4A use?",
+        answer: "It is rated at 3,655 W, so it usually needs a dedicated power point. GreenPulse Wellness confirms the supply with you before delivery.",
+      },
+      {
+        question: "Does the Halo 4A have red light therapy?",
+        answer: "Yes. Alongside the infrared heating panels it has a dedicated red light therapy panel.",
+      },
+      {
+        question: "Can I control the Halo 4A from my phone?",
+        answer: "The touch-screen control panel connects over Bluetooth and Wi-Fi for music and settings.",
+      },
+    ],
+    keywords: ["4 person infrared sauna", "large infrared sauna", "black infrared sauna", "commercial infrared sauna India", "infrared sauna with red light therapy", "Halo 4A"],
+    related: ["halo-3-infrared-sauna-3-person-full-spectrum", "arctic-octa-cold-plunge"],
+  }),
+
+  /* ---------------------------------------------------------------- */
+  /* Arctic plunges — New Ice Bath Product Catalog (Ambohr)            */
+  /* ---------------------------------------------------------------- */
+  "arctic-flex-foldable-cold-plunge": detail({
+    id: "arctic-flex-foldable-cold-plunge",
+    family: "plunge",
+    // AirCore S, New Ice Bath Product Catalog (Ambohr) p.28, Nov 2026. Sold as a tub; a chiller is paired separately.
+    subtitle: "Inflatable Single-Person Ice Bath Tub",
+    tagline: "A lightweight inflatable ice bath for one that packs away in its bag.",
+    overview: [
+      "The Arctic Flex is a single-person inflatable ice bath tub with a slanted side that supports your back as you sit, and a length and height shaped to fit most bodies. It holds 561 litres and measures 1654 × 850 × 730 mm.",
+      "The walls are drop-stitch PVC with a wire-drawing filling, 8 cm thick once inflated, which keeps the tub light yet sturdy. The double-layer, reinforced surface is scratch-resistant, waterproof and easy to clean, so it works indoors or outdoors.",
+      "It comes with a cover, a hand pump, a repair kit and a carry bag, in black or grey. Add a matching chiller if you want the water held at a set temperature; ask us and we will pair one with your tub.",
+    ],
+    heading: "Cold-Water Immersion",
+    mechanism: "You sit in cold water up to your chest. Fill the tub with cold water and ice, or pair it with a chiller that cools and holds the water at a set temperature.",
+    points: ["Slanted side for a supported, seated plunge.", "8 cm inflatable drop-stitch walls.", "Can be paired with a chiller."],
+    features: [
+      { title: "Inflatable & Portable", description: "Light enough to move; deflates into its carry bag.", iconName: "Move" },
+      { title: "Supportive Slanted Side", description: "Shaped for a comfortable seated plunge.", iconName: "Maximize" },
+      { title: "8 cm Drop-Stitch Walls", description: "Reinforced, scratch-resistant, waterproof PVC.", iconName: "ShieldCheck" },
+      { title: "Indoor or Outdoor", description: "Suits a home gym, terrace or studio.", iconName: "Wind" },
+    ],
+    benefits: [
+      { title: "Room for One", description: "A full seated plunge for one person.", metric: "561 L" },
+      { title: "Easy to Move", description: "Inflate it where you need it.", metric: "Inflatable" },
+    ],
+    specGroups: [
+      {
+        category: "Key Details",
+        items: [
+          { label: "Type", value: "Inflatable angled ice bath tub" },
+          { label: "Capacity", value: "1 person, 561 L (148 gal)" },
+          { label: "Size", value: "1654 × 850 × 730 mm" },
+          { label: "Material", value: "Drop-stitch PVC with wire-drawing filling, 8 cm inflated wall" },
+          { label: "Colours", value: "Black, grey" },
+          { label: "Use", value: "Indoor and outdoor" },
+          { label: "Chiller", value: "Not included; can be paired with a matching chiller" },
+        ],
+      },
+    ],
+    included: ["Arctic Flex inflatable tub", "Cover", "Hand pump", "Repair kit", "Carry bag"],
+    faqs: [
+      { question: "Does the Arctic Flex come with a chiller?", answer: "The tub is sold on its own. You can fill it with cold water and ice, or ask us to pair it with a matching chiller that holds the water at a set temperature." },
+      { question: "How big is the Arctic Flex?", answer: "1654 × 850 × 730 mm, holding 561 litres. It is a single-person tub." },
+      { question: "Can the Arctic Flex be packed away?", answer: "Yes. It is inflatable, so once drained and deflated it packs into its carry bag." },
+      { question: "Can a cold plunge be installed at home in India?", answer: "Yes. The Arctic Flex is sized for homes. You need a way to fill it and a place to drain it, which we plan with you before delivery." },
+      { question: "Can I use a cold plunge after a sauna?", answer: "Many people alternate sauna and cold plunge, known as contrast therapy. Follow the advice of your wellness professional on timing and temperature." },
+    ],
+    keywords: ["inflatable ice bath", "portable cold plunge", "cold plunge for home", "single person ice bath", "cold plunge India", "Arctic Flex"],
+    related: ["arctic-octa-cold-plunge", "arctic-ring-round-cold-plunge", "arctic-steel-stainless-steel-cold-plunge-tub"],
   }),
 
   "arctic-octa-cold-plunge": detail({
     id: "arctic-octa-cold-plunge",
     family: "plunge",
-    subtitle: "Octagonal Two-Person Cold Plunge with Chiller",
-    tagline: "A cold plunge built for sharing.",
+    // AirCore D, New Ice Bath Product Catalog (Ambohr) p.29, Nov 2026. Sold as a tub; a chiller is paired separately.
+    subtitle: "Inflatable Octagonal Group Ice Bath for 4 to 8 People",
+    tagline: "An extra-large ice bath built for sharing, that packs away between events.",
     overview: [
-      "The Arctic Octa is an octagonal cold plunge large enough for two people, with a chiller that keeps the water at a steady set temperature so it is ready whenever your members or guests are.",
-      "It suits gyms, team facilities, spas and recovery studios that want a shared cold-water station, and its eight-sided shape makes a distinctive centrepiece on a recovery floor.",
+      "The Arctic Octa is an extra-large octagonal inflatable ice bath that holds 4 to 8 people. It measures 2000 × 2000 × 740 mm and holds 1837 litres, making it a centrepiece for outdoor ice-bath sessions, team recovery and events.",
+      "It is made from durable inflatable PVC, is easy to set up, and comes with a cover, a hand pump, a repair kit and a carry bag, in black or grey, with a 1-year warranty.",
+      "Fill it with cold water and ice, or ask us to pair it with a chiller sized for the volume.",
     ],
-    heading: "Chilled, Circulated Cold Water",
-    mechanism: "A chiller cools and circulates the water, keeping it at a steady set temperature between sessions.",
-    points: ["Room for two people at once.", "Holds a steady water temperature without ice.", "A distinctive octagonal shape."],
+    heading: "Shared Cold-Water Immersion",
+    mechanism: "A group sits in cold water together. Fill the tub with cold water and ice, or pair it with a chiller that cools and holds the water at a set temperature.",
+    points: ["Holds 4 to 8 people.", "Inflatable PVC, easy to set up and pack away.", "Can be paired with a chiller."],
     features: [
-      { title: "Octagonal Tub", description: "Space for two people to plunge together.", iconName: "Layers" },
-      { title: "Chiller", description: "Keeps the water at your chosen temperature.", iconName: "Snowflake" },
-      { title: "Circulation", description: "Water keeps moving between sessions.", iconName: "Wind" },
+      { title: "4 to 8 People", description: "Space for a team to plunge together.", iconName: "Users" },
+      { title: "Inflatable", description: "Easy to set up and pack away between events.", iconName: "Move" },
+      { title: "Octagonal Shape", description: "An eight-sided tub that stands out.", iconName: "Layers" },
+      { title: "1-Year Warranty", description: "Covered by the supplier for a year.", iconName: "ShieldCheck" },
     ],
     benefits: [
-      { title: "Shared Sessions", description: "Two guests can use it at the same time.", metric: "2 Persons" },
-      { title: "No Ice Needed", description: "The chiller does the work between sessions.", metric: "Set & Hold" },
+      { title: "Shared Sessions", description: "A group can plunge at the same time.", metric: "4–8 People" },
+      { title: "Large Volume", description: "Holds 1837 litres.", metric: "1837 L" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Cold plunge with chiller" }, { label: "Shape", value: "Octagonal" }, { label: "Capacity", value: "2 persons" }] }],
-    specsPending: true,
-    included: ["Octagonal cold plunge tub", "Chiller unit", "User manual"],
+    specGroups: [
+      {
+        category: "Key Details",
+        items: [
+          { label: "Type", value: "Inflatable octagonal ice bath tub" },
+          { label: "Capacity", value: "4–8 people, 1837 L (485 gal)" },
+          { label: "Size", value: "2000 × 2000 × 740 mm" },
+          { label: "Material", value: "Inflatable PVC" },
+          { label: "Colours", value: "Black, grey" },
+          { label: "Warranty", value: "1 year" },
+          { label: "Chiller", value: "Not included; can be paired with a chiller" },
+        ],
+      },
+    ],
+    included: ["Arctic Octa inflatable tub", "Cover", "Hand pump", "Repair kit", "Carry bag"],
     faqs: [
-      { question: "How many people can use the Arctic Octa at once?", answer: "Two people can plunge together, which suits gyms, teams and shared recovery spaces." },
-      { question: "Is the Arctic Octa suitable for a gym?", answer: "Yes. Its two-person size and chiller make it a practical shared cold plunge station for gyms and sports facilities." },
-      { question: "Does a cold plunge need a drain?", answer: "You need a way to fill and drain the tub. GreenPulse Wellness plans the water and drainage with you before installation." },
+      { question: "How many people can use the Arctic Octa at once?", answer: "4 to 8 people. It measures 2000 × 2000 mm and holds 1837 litres." },
+      { question: "Does the Arctic Octa come with a chiller?", answer: "The tub is sold on its own. Fill it with cold water and ice, or ask us to pair it with a chiller sized for the volume." },
+      { question: "Is the Arctic Octa suitable for a gym or event?", answer: "Yes. It is built for group sessions, team recovery and outdoor ice-bath events, and packs away afterwards." },
+      { question: "Does a cold plunge need a drain?", answer: "You need a way to fill and drain the tub. GreenPulse Wellness plans the water and drainage with you before setup." },
     ],
-    keywords: ["2 person cold plunge", "octagonal cold plunge", "gym ice bath", "commercial cold plunge India", "shared ice bath with chiller", "Arctic Octa"],
-    related: ["arctic-oval-cold-plunge", "cold-plunge-tub-new-ice-bath", "arctic-barrel-cold-plunge-drum"],
+    keywords: ["group ice bath", "inflatable ice bath", "octagonal cold plunge", "ice bath for events", "team cold plunge India", "Arctic Octa"],
+    related: ["arctic-flex-foldable-cold-plunge", "cold-plunge-tub-new-ice-bath", "arctic-barrel-cold-plunge-drum"],
   }),
 
   "arctic-steel-stainless-steel-cold-plunge-tub": detail({
     id: "arctic-steel-stainless-steel-cold-plunge-tub",
     family: "plunge",
-    subtitle: "Stainless Steel Oval Cold Plunge Tub with Chiller",
-    tagline: "A premium stainless steel plunge that looks as good as it feels.",
+    // ArmorSteel O, New Ice Bath Product Catalog (Ambohr) p.33, Nov 2026. Sold as a tub; a chiller is paired separately.
+    subtitle: "Stainless Steel Oval Cold Plunge Tub",
+    tagline: "A premium stainless steel plunge that can be made to fit your space.",
     overview: [
-      "The Arctic Steel is an oval cold plunge tub made from stainless steel, paired with a chiller that keeps the water at a steady set temperature.",
+      "The Arctic Steel is an oval stainless steel cold plunge tub that measures 1500 × 770 × 610 mm and holds 450 litres, with room to lie back for a full-body plunge. The size can be customised.",
       "Stainless steel gives a clean, premium finish and smooth, easy-to-wipe surfaces, which makes the Arctic Steel a natural fit for luxury spas, hotel wellness floors, premium gyms and high-end homes.",
+      "Pair it with a chiller to hold the water at a set temperature; ask us and we will match one to your tub.",
     ],
-    heading: "Chilled, Circulated Cold Water",
-    mechanism: "A chiller cools and circulates the water, keeping it at a steady set temperature between sessions.",
-    points: ["Stainless steel tub with a premium finish.", "Holds a steady water temperature without ice.", "Smooth surfaces that are easy to clean."],
+    heading: "Cold-Water Immersion",
+    mechanism: "You lie back in cold water. Fill the tub with cold water and ice, or pair it with a chiller that cools and holds the water at a set temperature.",
+    points: ["Oval stainless steel tub, 450 litres.", "Smooth surfaces that are easy to clean.", "Can be paired with a chiller."],
     features: [
       { title: "Stainless Steel Tub", description: "A durable, premium oval tub.", iconName: "ShieldCheck" },
-      { title: "Chiller", description: "Keeps the water at your chosen temperature.", iconName: "Snowflake" },
+      { title: "Custom Sizes", description: "The size can be made to fit your space.", iconName: "Maximize" },
       { title: "Easy-Clean Surfaces", description: "Smooth steel wipes clean between guests.", iconName: "Sparkles" },
     ],
     benefits: [
       { title: "Premium Finish", description: "Stainless steel suits high-end spas and homes.", metric: "Stainless Steel" },
-      { title: "Easy Upkeep", description: "Smooth surfaces are simple to wipe clean.", metric: "Low Maintenance" },
+      { title: "Full-Body Plunge", description: "Room to lie back.", metric: "450 L" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Cold plunge with chiller" }, { label: "Tub", value: "Stainless steel, oval" }] }],
-    specsPending: true,
-    included: ["Stainless steel cold plunge tub", "Chiller unit", "User manual"],
+    specGroups: [
+      {
+        category: "Key Details",
+        items: [
+          { label: "Type", value: "Oval stainless steel cold plunge tub" },
+          { label: "Size", value: "1500 × 770 × 610 mm (customisable)" },
+          { label: "Capacity", value: "450 L (119 gal)" },
+          { label: "Chiller", value: "Not included; can be paired with a chiller" },
+        ],
+      },
+    ],
+    included: ["Arctic Steel stainless steel tub"],
     faqs: [
       { question: "Why choose a stainless steel cold plunge?", answer: "Stainless steel is durable, has a premium look and its smooth surface is easy to keep clean, which suits spas, hotels and busy gyms." },
-      { question: "Does the Arctic Steel come with a chiller?", answer: "Yes. A chiller cools the water and holds it at the temperature you set." },
-      { question: "Can the Arctic Steel go outdoors?", answer: "Tell us where you plan to place it and we will confirm the right setup, including shade, power and drainage." },
+      { question: "Does the Arctic Steel come with a chiller?", answer: "The tub is sold on its own. Ask us and we will pair it with a chiller that holds the water at a set temperature." },
+      { question: "Can the size be changed?", answer: "Yes. The standard tub is 1500 × 770 × 610 mm, and the size can be customised." },
     ],
-    keywords: ["stainless steel cold plunge", "stainless steel ice bath tub", "luxury cold plunge India", "spa cold plunge with chiller", "Arctic Steel"],
-    related: ["arctic-barrel-cold-plunge-drum", "cold-plunge-tub-new-ice-bath", "arctic-oval-cold-plunge"],
+    keywords: ["stainless steel cold plunge", "stainless steel ice bath tub", "luxury cold plunge India", "oval cold plunge tub", "Arctic Steel"],
+    related: ["arctic-barrel-steel-cold-plunge-drum", "cold-plunge-tub-new-ice-bath", "arctic-flex-foldable-cold-plunge"],
   }),
 
   "arctic-barrel-cold-plunge-drum": detail({
     id: "arctic-barrel-cold-plunge-drum",
     family: "plunge",
-    subtitle: "Barrel-Style Cold Plunge Drum in Steel or Wood",
-    tagline: "A deep, upright plunge that makes a statement indoors or out.",
+    // ArmorSteel ACR, New Ice Bath Product Catalog (Ambohr) p.6 and p.31, plus the supplier drawing, Nov 2026.
+    subtitle: "Red Pine Wood Cold Plunge Drum with Built-in Chiller",
+    tagline: "A deep, upright wooden plunge with its own 1 HP chiller under the steps.",
     overview: [
-      "The Arctic Barrel is an upright, barrel-style cold plunge available in a steel or wood finish, with a chiller that keeps the water at a steady set temperature.",
-      "Its upright shape gives a deep plunge in a small floor area. The wood finish suits spa gardens, pool decks and resort cabanas, while the steel finish suits modern gyms and recovery studios.",
+      "The Arctic Barrel is an upright red pine wood cold plunge drum with a stainless steel tub, stainless steel steps and handrails, and an independent 1 HP chiller built into the step unit.",
+      "The drum is 90 cm across and 110 cm tall, with an inside 80 cm across and 95 cm deep. The whole unit measures 170 × 90 × 128 cm and weighs 125 kg.",
+      "The chiller has 3 kW of cooling capacity and cools 300 litres from 20 °C to 3 °C in about 3.5 hours (at 25 °C room temperature). A 120 W pump, a 40-mesh filter and ozone sterilisation keep the water moving and clean. It runs at about 50 dB, is rated IPX5 and can be used outdoors, and the design pairs well with a sauna room.",
     ],
-    heading: "Chilled, Circulated Cold Water",
-    mechanism: "A chiller cools and circulates the water, keeping it at a steady set temperature between sessions.",
-    points: ["Upright barrel shape for a deep plunge.", "Steel or wood finish.", "Holds a steady water temperature without ice."],
+    heading: "Chilled, Filtered Cold Water",
+    mechanism: "The built-in chiller cools and circulates the water through the filter and ozone steriliser, keeping it at a steady set temperature between sessions.",
+    points: ["Upright drum, 95 cm deep inside.", "1 HP chiller, 3 kW cooling capacity.", "Filtration and ozone sterilisation."],
     features: [
-      { title: "Barrel Design", description: "A deep, upright plunge with a small footprint.", iconName: "Layers" },
-      { title: "Steel or Wood Finish", description: "Choose the look that suits your space.", iconName: "Trees" },
-      { title: "Chiller", description: "Keeps the water at your chosen temperature.", iconName: "Snowflake" },
+      { title: "Red Pine Wood Drum", description: "Warm timber cladding over a stainless steel tub.", iconName: "Trees" },
+      { title: "Built-in 1 HP Chiller", description: "Sits under the steps, with a temperature display.", iconName: "Snowflake" },
+      { title: "Ozone Sterilisation", description: "Plus a 40-mesh filter and 120 W pump.", iconName: "Sparkles" },
+      { title: "Outdoor Ready", description: "IPX5 rated and anti-UV.", iconName: "ShieldCheck" },
     ],
     benefits: [
-      { title: "Statement Piece", description: "A striking centrepiece for spas and outdoor areas.", metric: "Steel or Wood" },
-      { title: "Small Footprint", description: "A deep plunge without a large floor area.", metric: "Upright" },
+      { title: "Statement Piece", description: "A striking centrepiece for spas and outdoor areas.", metric: "Red Pine" },
+      { title: "Cools Fast", description: "300 L from 20 °C to 3 °C in about 3.5 hours.", metric: "3 kW" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Cold plunge drum with chiller" }, { label: "Finish", value: "Steel or wood" }] }],
-    specsPending: true,
-    included: ["Cold plunge drum", "Chiller unit", "User manual"],
+    specGroups: [
+      {
+        category: "Tub",
+        items: [
+          { label: "Finish", value: "Red pine wood drum, stainless steel tub, steps and handrails" },
+          { label: "Drum (outside)", value: "Ø 90 cm × 110 cm high" },
+          { label: "Drum (inside)", value: "Ø 80 cm × 95 cm deep" },
+          { label: "Overall Size (L × W × H)", value: "170 × 90 × 128 cm" },
+          { label: "Weight", value: "125 kg" },
+        ],
+      },
+      {
+        category: "Chiller",
+        items: [
+          { label: "Horsepower", value: "1 HP" },
+          { label: "Power", value: "1.13 kW" },
+          { label: "Cooling Capacity", value: "3 kW" },
+          { label: "Water Temperature", value: "Down to 0 °C (no heater)" },
+          { label: "Cooling Time", value: "About 3.5 hours (300 L, 20 °C to 3 °C, 25 °C room)" },
+          { label: "Water Pump", value: "120 W" },
+          { label: "Filter / Sterilisation", value: "40 mesh / ozone" },
+          { label: "Noise", value: "50 dB" },
+          { label: "Waterproof Rating", value: "IPX5" },
+          { label: "Operating Ambient", value: "Down to −10 °C" },
+        ],
+      },
+    ],
+    included: ["Arctic Barrel wood drum", "Steps and handrails with built-in chiller", "User manual"],
     faqs: [
-      { question: "What is a barrel cold plunge?", answer: "It is an upright, drum-shaped tub you sit or stand in, giving a deep plunge in a small floor area." },
-      { question: "Which finish should I choose, steel or wood?", answer: "Wood suits spa gardens, decks and resorts; steel suits modern gyms and studios. We can share photos of both with your quote." },
+      { question: "How big is the Arctic Barrel?", answer: "The drum is 90 cm across and 110 cm tall, 95 cm deep inside. The whole unit with its steps measures 170 × 90 × 128 cm." },
+      { question: "How cold does the Arctic Barrel get?", answer: "The 1 HP chiller cools the water down to as low as 0 °C, and takes about 3.5 hours to bring 300 litres from 20 °C to 3 °C." },
+      { question: "Can it be placed outdoors?", answer: "Yes. It is rated IPX5 and anti-UV. Tell us the location and we will plan shade, power, water and drainage." },
       { question: "Does the Arctic Barrel need ice?", answer: "No. Its chiller cools the water and holds it at your chosen temperature." },
     ],
-    keywords: ["barrel cold plunge", "wooden ice bath barrel", "cold plunge drum", "outdoor cold plunge India", "resort ice bath", "Arctic Barrel"],
-    related: ["arctic-steel-stainless-steel-cold-plunge-tub", "arctic-octa-cold-plunge", "cold-plunge-tub-new-ice-bath"],
+    keywords: ["barrel cold plunge", "wooden ice bath barrel", "wooden cold plunge", "cold plunge with chiller", "outdoor cold plunge India", "resort ice bath", "Arctic Barrel"],
+    related: ["arctic-barrel-steel-cold-plunge-drum", "arctic-octa-cold-plunge", "cold-plunge-tub-new-ice-bath"],
+  }),
+
+  "arctic-barrel-steel-cold-plunge-drum": detail({
+    id: "arctic-barrel-steel-cold-plunge-drum",
+    family: "plunge",
+    // ArmorSteel All-in C, New Ice Bath Product Catalog (Ambohr) p.6 and p.32, Nov 2026 (matches the site photo).
+    subtitle: "All-in-One Stainless Steel Cold Plunge with Chiller and Heater",
+    tagline: "A stainless steel plunge with its 1 HP chiller, 1 kW heater and handrails built into one unit.",
+    overview: [
+      "The Arctic Barrel Steel is an integrated stainless steel ice bath machine: the tub, a 1 HP chiller, a 1 kW heater, filtration and tall handrails are built into one unit. Stainless steel throughout means it will not rust, so it suits pool decks, spas, gyms and outdoor terraces.",
+      "It measures 113 × 78 × 183 cm (including the handrails) and weighs 76 kg. The water can be set from 0 °C to 40 °C, and the chiller's 3 kW cooling capacity brings 300 litres from 20 °C to 3 °C in about 3.5 hours (at 25 °C room temperature).",
+      "A 120 W pump, two-stage filtration (20 micron + 40 mesh) and ozone sterilisation keep the water clean. It runs at about 50 dB on a safe 24 V DC pump, is rated IPX4 and anti-UV for outdoor use, and the appearance can be customised.",
+    ],
+    heading: "Chilled or Warmed, Filtered Water",
+    mechanism: "The built-in chiller and heater hold the water at the temperature you set, from 0 °C to 40 °C, while the pump circulates it through two filters and an ozone steriliser.",
+    points: ["Chiller and heater in one unit, 0–40 °C.", "Two-stage filtration and ozone.", "Stainless steel that will not rust."],
+    features: [
+      { title: "All-in-One Unit", description: "Tub, chiller, heater and handrails built together.", iconName: "Layers" },
+      { title: "Cold or Warm", description: "Set the water anywhere from 0 °C to 40 °C.", iconName: "Snowflake" },
+      { title: "Clean Water", description: "20-micron + 40-mesh filters and ozone sterilisation.", iconName: "Sparkles" },
+      { title: "Stainless Steel", description: "Never rusts; IPX4 and anti-UV for outdoor use.", iconName: "ShieldCheck" },
+    ],
+    benefits: [
+      { title: "Plug-In Simplicity", description: "Everything in one unit, no separate chiller to place.", metric: "All-in-One" },
+      { title: "Cools Fast", description: "300 L from 20 °C to 3 °C in about 3.5 hours.", metric: "3 kW" },
+    ],
+    specGroups: [
+      {
+        category: "Unit",
+        items: [
+          { label: "Type", value: "Integrated stainless steel ice bath machine" },
+          { label: "Size (L × W × H)", value: "113 × 78 × 183 cm (including handrails)" },
+          { label: "Weight", value: "76 kg" },
+          { label: "Colour", value: "Silver" },
+          { label: "Waterproof Rating", value: "IPX4" },
+        ],
+      },
+      {
+        category: "Chiller & Water",
+        items: [
+          { label: "Horsepower", value: "1 HP" },
+          { label: "Power", value: "1.19 kW" },
+          { label: "Cooling Capacity", value: "3 kW" },
+          { label: "Heater", value: "1 kW" },
+          { label: "Water Temperature", value: "0–40 °C" },
+          { label: "Cooling Time", value: "About 3.5 hours (300 L, 20 °C to 3 °C, 25 °C room)" },
+          { label: "Water Pump", value: "120 W, 24 V DC" },
+          { label: "Filters / Sterilisation", value: "20 micron + 40 mesh / ozone" },
+          { label: "Noise", value: "50 dB" },
+          { label: "Operating Ambient", value: "Down to −10 °C" },
+        ],
+      },
+    ],
+    included: ["Arctic Barrel Steel all-in-one unit with chiller, heater and handrails", "User manual"],
+    faqs: [
+      { question: "Does the Arctic Barrel Steel need ice?", answer: "No. Its built-in chiller cools the water and holds it at the temperature you set, down to 0 °C." },
+      { question: "Can it warm the water too?", answer: "Yes. A 1 kW heater lets you set the water anywhere from 0 °C to 40 °C." },
+      { question: "How big is it?", answer: "113 × 78 cm of floor space and 183 cm tall including the handrails. It weighs 76 kg." },
+      { question: "Can it go beside a pool or outdoors?", answer: "Yes. It is stainless steel, IPX4 rated and anti-UV. Tell us the location and we will plan power, water and drainage." },
+    ],
+    keywords: ["stainless steel cold plunge", "all in one ice bath", "cold plunge with chiller and heater", "pool deck cold plunge", "gym cold plunge India", "Arctic Barrel Steel"],
+    related: ["arctic-barrel-cold-plunge-drum", "arctic-steel-stainless-steel-cold-plunge-tub", "cold-plunge-tub-new-ice-bath"],
   }),
 
   /* ---------------------------------------------------------------- */
@@ -903,7 +1466,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
         ],
       },
     ],
-    included: ["Arctic Cube cryotherapy chamber", "Operator touchscreen controls", "Operator training", "User and safety manual"],
+    included: ["Arctic Cube cryotherapy chamber", "Operator touchscreen controls", "User and safety manual"],
     faqs: [
       {
         question: "How cold does the Arctic Cube cryotherapy chamber get?",
@@ -938,7 +1501,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
       "cryotherapy for wellness centre",
       "Arctic Cube",
     ],
-    related: ["arctic-pod-mini-cryotherapy-chamber", "cold-plunge-tub-new-ice-bath", "arctic-steel-stainless-steel-cold-plunge-tub"],
+    related: ["halo-3-infrared-sauna-3-person-full-spectrum", "cold-plunge-tub-new-ice-bath", "arctic-steel-stainless-steel-cold-plunge-tub"],
   }),
 
   "arctic-pod-mini-cryotherapy-chamber": detail({
@@ -982,7 +1545,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
       { question: "Does the Arctic Pod need a trained operator?", answer: "Yes. Every session is run and monitored by a trained operator, and operator training is part of handover." },
     ],
     keywords: ["mini cryotherapy chamber", "compact cryo chamber", "single person cryotherapy", "cryotherapy machine India", "Arctic Pod"],
-    related: ["arctic-cube-cryotherapy-chamber", "arctic-oval-cold-plunge", "cold-plunge-single-round-yg"],
+    related: ["arctic-cube-cryotherapy-chamber", "arctic-flex-foldable-cold-plunge", "arctic-ring-round-cold-plunge"],
   }),
 
   /* ---------------------------------------------------------------- */
@@ -1018,7 +1581,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
       { question: "Is the Serene Classic good for a waiting area or lounge?", answer: "Yes. Its simple one-touch programmes make it easy for guests and visitors to use." },
     ],
     keywords: ["full body massage chair India", "massage chair for home", "automatic massage chair", "massage chair for lounge", "Serene Classic"],
-    related: ["massage-chair-elite-ms131", "serene-lounge-lite-massage-chair", "serene-360-swivel-massage-chair"],
+    related: ["serene-elite-massage-chair", "serene-lounge-lite-massage-chair", "serene-360-swivel-massage-chair"],
   }),
 
   "serene-lounge-lite-massage-chair": detail({
@@ -1093,7 +1656,7 @@ export const newProductDetails: Record<string, ProductDetail> = {
       "massage chair with heat for home",
       "Serene Lounge Lite",
     ],
-    related: ["serene-360-swivel-massage-chair", "serene-classic-massage-chair", "compression-boots-dj-sets"],
+    related: ["serene-360-swivel-massage-chair", "massage-chair-mid-range-lion", "pulsewave-go-wireless-air-compression-boots"],
   }),
 
   "serene-360-swivel-massage-chair": detail({
@@ -1182,44 +1745,63 @@ export const newProductDetails: Record<string, ProductDetail> = {
       "massage chair for living room",
       "Serene 360 Swivel",
     ],
-    related: ["serene-lounge-lite-massage-chair", "massage-chair-elite-ms131", "serene-classic-massage-chair"],
+    related: ["serene-lounge-lite-massage-chair", "serene-elite-massage-chair", "massage-chair-mid-range-lion"],
   }),
 
   /* ---------------------------------------------------------------- */
-  /* PulseWave Restore                                                 */
+  /* PulseWave Recover                                                 */
   /* ---------------------------------------------------------------- */
-  "pulsewave-restore-air-compression-recovery-system": detail({
-    id: "pulsewave-restore-air-compression-recovery-system",
+  "pulsewave-recover-air-compression-recovery-system": detail({
+    id: "pulsewave-recover-air-compression-recovery-system",
     family: "compression",
-    subtitle: "Air Compression Recovery System with Removable Lining",
-    tagline: "Leg compression recovery that's easy to keep clean between users.",
+    // Model HY1165 (Hightop), from the supplier photos and catalogue page shared Nov 2026. Chamber count and
+    // pressure range not given yet, so specsPending stays on.
+    subtitle: "Air Compression Recovery System with Heat and Removable Lining",
+    tagline: "Heated, cord-free leg compression with a lining you can take out and wash.",
     overview: [
-      "The PulseWave Restore is an air compression recovery system that inflates and releases chambers along the legs in sequence, for a relaxing, massage-like squeeze after training or a long day on your feet.",
-      "Its inner lining can be removed and washed, which makes it a practical choice for gyms, studios and clinics where several people use the same sleeves.",
+      "The PulseWave Recover is an air compression recovery system that inflates and releases chambers along the legs in sequence, for a relaxing, massage-like squeeze after training or a long day on your feet.",
+      "The sleeves wrap 360° around each leg and close with a full-length zip. A high-power DC air pump does the work, a heating function adds gentle warmth, and a 2200 mAh battery lets sessions run without a cable.",
+      "Settings are made on an LCD hand controller with a body diagram on screen. The white inner lining unzips and comes out for washing, which makes the Recover a practical choice for gyms, studios and clinics where several people share the same sleeves. A carry bag is included.",
     ],
-    heading: "Sequential Air Compression",
-    mechanism: "Air chambers in the leg sleeves inflate in sequence from the feet upwards, then release, creating a rhythmic compression massage.",
-    points: ["Chambers inflate in sequence from the feet upwards.", "Adjustable modes and pressure.", "Removable, washable lining for easy cleaning."],
+    heading: "Sequential Air Compression with Warmth",
+    mechanism: "Air chambers in the leg sleeves inflate in sequence from the feet upwards, then release, creating a rhythmic compression massage, with optional warmth from the heating function.",
+    points: ["Chambers inflate in sequence from the feet upwards.", "Heating function for gentle warmth.", "Removable, washable lining for easy cleaning."],
     features: [
-      { title: "Removable Lining", description: "Take out and wash the inner lining between users.", iconName: "Sparkles" },
-      { title: "Sequential Compression", description: "A rhythmic squeeze that moves up the leg.", iconName: "Wind" },
-      { title: "Adjustable Settings", description: "Choose a mode and pressure that feels right.", iconName: "Sliders" },
+      { title: "Removable Lining", description: "Unzip and wash the inner lining between users.", iconName: "Sparkles" },
+      { title: "Heating Function", description: "Gentle warmth during the session.", iconName: "Flame" },
+      { title: "Cord-Free Sessions", description: "Built-in 2200 mAh battery.", iconName: "Zap" },
+      { title: "LCD Hand Controller", description: "Clear screen with a body diagram for easy setup.", iconName: "Sliders" },
+      { title: "360° Wrap", description: "Sleeves wrap fully around the leg and close with a long zip.", iconName: "Wind" },
     ],
     benefits: [
       { title: "Hygienic for Shared Use", description: "Washable lining suits gyms and studios.", metric: "Washable" },
-      { title: "Relaxing Recovery", description: "A comfortable way to unwind tired legs.", metric: "Air Compression" },
+      { title: "Warm & Relaxing", description: "Compression and gentle heat together.", metric: "Heated" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Air compression recovery system" }, { label: "Lining", value: "Removable, washable" }] }],
+    specGroups: [
+      {
+        category: "Key Details",
+        items: [
+          { label: "Type", value: "Air compression leg sleeves" },
+          { label: "Heating", value: "Yes" },
+          { label: "Battery", value: "2200 mAh rechargeable" },
+          { label: "Controller", value: "LCD hand controller" },
+          { label: "Air Pump", value: "High-power DC air pump" },
+          { label: "Fit", value: "360° wrap-around sleeves with full-length zip" },
+          { label: "Lining", value: "Removable, washable" },
+        ],
+      },
+    ],
     specsPending: true,
-    included: ["Control unit", "Leg sleeves with removable lining", "Power or charging cable", "User manual"],
+    included: ["LCD hand controller", "Pair of leg sleeves with removable lining", "Charging cable", "Carry bag", "User manual"],
     faqs: [
       { question: "What do air compression boots do?", answer: "They inflate and release air chambers along the legs in sequence, giving a rhythmic, massage-like squeeze that many people find relaxing after exercise." },
-      { question: "Can the PulseWave Restore lining be washed?", answer: "Yes. The inner lining is removable and washable, which helps keep shared sleeves clean." },
+      { question: "Can the PulseWave Recover lining be washed?", answer: "Yes. The inner lining unzips and comes out for washing, which helps keep shared sleeves clean." },
+      { question: "Does the PulseWave Recover have heat?", answer: "Yes. It has a heating function that adds gentle warmth during the session." },
       { question: "How long is a compression session?", answer: "Typically 20 to 30 minutes, or as advised." },
-      { question: "PulseWave Restore or PulseWave Go: which should I choose?", answer: "The Restore's washable lining suits shared use in gyms and clinics; the PulseWave Go is a wireless set for personal use. We can help you compare." },
+      { question: "PulseWave Recover or PulseWave Go: which should I choose?", answer: "The Recover adds heat and a washable lining, which suits shared use in gyms and clinics; the PulseWave Go has its controllers built into the boots for personal use. We can help you compare." },
     ],
-    keywords: ["air compression boots", "compression recovery system India", "leg compression massager", "recovery boots for gym", "PulseWave Restore"],
-    related: ["pulsewave-max-8-chamber-air-compression-recovery-system", "compression-boots-dj-sets", "pulsewave-pro-8-air-compression-recovery-system-8-chamber"],
+    keywords: ["air compression boots", "heated compression boots", "compression recovery system India", "leg compression massager", "recovery boots for gym", "PulseWave Recover"],
+    related: ["pulsewave-max-8-chamber-air-compression-recovery-system", "pulsewave-go-wireless-air-compression-boots"],
   }),
 
   /* ---------------------------------------------------------------- */
@@ -1228,67 +1810,101 @@ export const newProductDetails: Record<string, ProductDetail> = {
   "thrum-mini-massage-gun": detail({
     id: "thrum-mini-massage-gun",
     family: "gun",
-    subtitle: "Mini Percussion Massage Gun with 5 Attachments",
+    // Pocket massage gun (HealthPal sample), from the client's photos of the boxed unit, Nov 2026.
+    subtitle: "Pocket Percussion Massage Gun with 5 Attachments",
     tagline: "A massage gun small enough to go everywhere you train.",
     overview: [
-      "The Thrum Mini is a small, light percussion massage gun that goes in a gym bag, desk drawer or carry-on. Five interchangeable attachments let you switch between broad and targeted massage.",
-      "It is the most portable model in the Thrum range and a popular choice for gyms, sports teams, retail and corporate gifting.",
+      "The Thrum Mini is a pocket-sized percussion massage gun in a cream and champagne finish that fits in the palm, a gym bag, a desk drawer or a carry-on. It is made for sports recovery, a quick reset at the office, massage at home and travel.",
+      "Five interchangeable heads cover broad and targeted massage: a soft foam ball, a firm round ball, a dual-ball head for either side of the spine and neck, a spiked scalp head and a soft silicone brush head.",
+      "One button turns it on and steps through the levels, shown on five indicator lights, and it charges over USB-C. It comes boxed with all five heads, a charging cable and a user manual, ready for retail and corporate gifting.",
     ],
     heading: "Percussive Massage",
     mechanism: "A motor drives the attachment in rapid, short strokes against the muscle for a vibrating, kneading massage.",
-    points: ["Rapid percussive strokes relax tight muscles.", "Five attachments for different areas.", "Small enough for a pocket or bag."],
+    points: ["Rapid percussive strokes relax tight muscles.", "Five heads for different areas.", "Small enough for a pocket or bag."],
     features: [
-      { title: "5 Attachments", description: "Switch heads for broad or targeted massage.", iconName: "Layers" },
-      { title: "Mini Size", description: "Light and easy to carry.", iconName: "Zap" },
-      { title: "Handheld Control", description: "Simple on-device controls.", iconName: "Sliders" },
+      { title: "5 Attachments", description: "Foam ball, round ball, dual-ball, scalp and silicone brush heads.", iconName: "Layers" },
+      { title: "Pocket Size", description: "Fits in the palm and in any bag.", iconName: "Zap" },
+      { title: "One-Button Control", description: "On, off and level from a single button, with level lights.", iconName: "Sliders" },
+      { title: "USB-C Charging", description: "Charges from the same cable as most phones.", iconName: "Smartphone" },
     ],
     benefits: [
       { title: "Take It Anywhere", description: "Warm up or cool down wherever you train.", metric: "Pocket Size" },
       { title: "Versatile", description: "Five heads for different muscle groups.", metric: "5 Heads" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Mini handheld massage gun" }, { label: "Attachments", value: "5" }] }],
+    specGroups: [
+      {
+        category: "Key Details",
+        items: [
+          { label: "Type", value: "Pocket percussion massage gun" },
+          { label: "Attachments", value: "5: soft foam ball, round ball, dual-ball, scalp head, silicone brush" },
+          { label: "Controls", value: "Single button with 5 level indicator lights" },
+          { label: "Charging", value: "USB-C" },
+          { label: "Finish", value: "Cream and champagne" },
+        ],
+      },
+    ],
     specsPending: true,
-    included: ["Thrum Mini massage gun", "5 attachments", "Charging cable", "User manual"],
+    included: ["Thrum Mini massage gun", "5 attachments", "USB-C charging cable", "User manual", "Gift box"],
     faqs: [
       { question: "What is a mini massage gun?", answer: "A smaller, lighter percussion massager that gives the same rapid-stroke massage as a full-size gun but fits in a pocket or bag." },
-      { question: "How many attachments come with the Thrum Mini?", answer: "Five interchangeable attachments for broad and targeted massage." },
+      { question: "Which attachments come with the Thrum Mini?", answer: "Five: a soft foam ball for general use, a firm round ball for larger muscles, a dual-ball head for either side of the spine and neck, a spiked scalp head and a soft silicone brush head." },
+      { question: "How do I charge the Thrum Mini?", answer: "With the supplied USB-C cable. Don't use it while it is charging." },
       { question: "How long should I use the {name} on one muscle?", answer: "About 1 to 2 minutes per area, starting on the lowest setting." },
-      { question: "Thrum Mini or Thrum Lite: which should I choose?", answer: "The Thrum Mini is the most portable; the Thrum Lite is a full-size compact gun with a hot and cold head. We can help you compare." },
+      { question: "Thrum Mini or Thrum Lite: which should I choose?", answer: "The Thrum Mini is the most portable and comes with five heads; the Thrum Lite is a slim mini gun with four speeds, four heads and up to 8 hours per charge. We can help you compare." },
     ],
-    keywords: ["mini massage gun", "portable massage gun India", "pocket massage gun", "massage gun for gym", "corporate gift massage gun", "Thrum Mini"],
-    related: ["thrum-mini-sonic-massage-gun", "percussion-gun-jm04sa", "percussion-massager-jm003"],
+    keywords: ["mini massage gun", "pocket massage gun", "portable massage gun India", "massage gun for gym", "corporate gift massage gun", "Thrum Mini"],
+    related: ["thrum-mini-sonic-massage-gun", "thrum-lite-massage-gun", "thrum-pro-massage-gun"],
   }),
 
   "thrum-mini-sonic-massage-gun": detail({
     id: "thrum-mini-sonic-massage-gun",
-    family: "gun",
-    subtitle: "Mini Massage Gun with Sonic Head",
-    tagline: "Quick, focused muscle relief that fits in your bag.",
+    family: "sonic",
+    // LunaWave sonic massager (MSTAR sample, model IS0227): box photos plus the client's product notes, Nov 2026.
+    // Battery size not known yet, so it is not stated. Supplier claims about cells, metabolism and lymphatic
+    // drainage are left out (wellness wording only).
+    subtitle: "Sonic Facial Massager for Face, Scalp and Body",
+    tagline: "Gentle sonic pulses for the face, scalp and body, with three modes and four massage heads.",
     overview: [
-      "The Thrum Mini Sonic is a compact handheld massage gun fitted with a sonic head attachment for quick, targeted massage on the go.",
-      "It pairs well with the Thrum Mini and the full-size Thrum guns, giving gyms, teams and retailers a compact option with a different feel.",
+      "The Thrum Mini Sonic is a sleek, lightweight sonic facial massager that uses Korean sonic massage technology. Instead of the hammering strokes of a massage gun, it sends gentle sonic pulses through the head for a relaxing massage of the face, scalp and body.",
+      "Three sonic modes match the area you are working on: facial sonic massage at about 120 pulses a minute, scalp sonic massage at about 240 and body sonic massage at about 480. Mode, intensity and power are set from three buttons with level lights.",
+      "Four massage heads are included: a cone head for precise pressure-point massage, a T-bar head for gliding along the face, neck and shoulders, an octopus head for relaxing scalp massage and a disc head for gentle facial care and cleansing. It has a white body with a rose-gold ring and comes in Cloud, Cherry or Lavender.",
     ],
-    heading: "Percussive Massage",
-    mechanism: "A motor drives the sonic head in rapid, short strokes against the muscle for a vibrating, kneading massage.",
-    points: ["Rapid percussive strokes relax tight muscles.", "Sonic head for focused massage.", "Compact and easy to carry."],
+    heading: "Sonic Pulse Massage",
+    mechanism: "A sonic motor sends gentle pulses through the attached head into the skin and muscle, at a rate set by the chosen mode, for a soft, relaxing massage.",
+    points: ["Facial mode: about 120 pulses a minute.", "Scalp mode: about 240 pulses a minute.", "Body mode: about 480 pulses a minute."],
     features: [
-      { title: "Sonic Head", description: "A dedicated head for focused massage.", iconName: "Zap" },
-      { title: "Compact Size", description: "Light and easy to carry.", iconName: "Layers" },
-      { title: "Handheld Control", description: "Simple on-device controls.", iconName: "Sliders" },
+      { title: "3 Sonic Modes", description: "Facial, scalp and body modes, each with its own pulse rate.", iconName: "Zap" },
+      { title: "4 Massage Heads", description: "Cone, T-bar, octopus and disc heads.", iconName: "Layers" },
+      { title: "Face, Scalp & Body", description: "Made for everyday self-care, not just after training.", iconName: "Sparkles" },
+      { title: "Light & Portable", description: "Sleek and easy to carry.", iconName: "Move" },
     ],
     benefits: [
-      { title: "Quick Relief", description: "Fast, targeted relaxation between sessions.", metric: "Targeted" },
-      { title: "Portable", description: "Fits a gym bag or desk drawer.", metric: "Mini Size" },
+      { title: "Everyday Self-Care", description: "A calm face and scalp massage at home or on the go.", metric: "3 Modes" },
+      { title: "Three Colours", description: "Cloud, Cherry or Lavender.", metric: "3 Colours" },
     ],
-    specGroups: [{ category: "Key Details", items: [{ label: "Type", value: "Mini handheld massage gun" }, { label: "Attachment", value: "Sonic head" }] }],
+    specGroups: [
+      {
+        category: "Key Details",
+        items: [
+          { label: "Type", value: "Handheld sonic facial massager" },
+          { label: "Modes", value: "Facial (~120 pulses/min), scalp (~240 pulses/min), body (~480 pulses/min)" },
+          { label: "Heads", value: "4: cone, T-bar, octopus (scalp), disc (face care and cleansing)" },
+          { label: "Controls", value: "Power, mode and intensity buttons with level lights" },
+          { label: "Rated Input", value: "5 V, 0.8 A" },
+          { label: "Colours", value: "Cloud, Cherry, Lavender" },
+        ],
+      },
+    ],
     specsPending: true,
-    included: ["Thrum Mini Sonic massage gun", "Sonic head attachment", "Charging cable", "User manual"],
+    included: ["Thrum Mini Sonic massager", "4 massage heads (cone, T-bar, octopus, disc)", "Charging cable", "User manual", "Gift box"],
     faqs: [
-      { question: "What is a sonic head on a massage gun?", answer: "A dedicated attachment designed for focused, targeted massage on smaller areas." },
-      { question: "Thrum Mini or Thrum Mini Sonic: what is the difference?", answer: "The Thrum Mini comes with five attachments for versatility; the Mini Sonic uses a single sonic head for focused massage." },
-      { question: "How long should I use the {name} on one muscle?", answer: "About 1 to 2 minutes per area, starting on the lowest setting." },
+      { question: "What is a sonic facial massager?", answer: "A handheld massager that uses gentle sonic pulses instead of the hammering strokes of a percussion gun. It feels soft enough for the face, scalp and neck." },
+      { question: "What are the three modes?", answer: "Facial sonic massage at about 120 pulses a minute, scalp sonic massage at about 240 and body sonic massage at about 480." },
+      { question: "Which heads come with the Thrum Mini Sonic?", answer: "Four: a cone head for precise pressure points, a T-bar head for gliding along the face, neck and shoulders, an octopus head for the scalp and a disc head for gentle facial care and cleansing." },
+      { question: "Thrum Mini or Thrum Mini Sonic: what is the difference?", answer: "The Thrum Mini is a pocket percussion gun for muscles after training; the Mini Sonic is a gentle sonic massager for the face, scalp and body." },
     ],
-    keywords: ["sonic massage gun", "mini massage gun", "handheld massager India", "travel massage gun", "Thrum Mini Sonic"],
-    related: ["thrum-mini-massage-gun", "percussion-gun-jm04sa", "percussion-massager-jm019"],
+    keywords: ["sonic facial massager", "sonic face massager", "scalp massager", "facial massager India", "handheld sonic massager", "Thrum Mini Sonic"],
+    related: ["thrum-mini-massage-gun", "luma-mask-duo-led-face-neck-mask", "thrum-lite-massage-gun"],
   }),
+
 };

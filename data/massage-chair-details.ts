@@ -96,6 +96,7 @@ export const massageChairDetails: Record<string, ProductDetail> = {
           { label: "Automatic Programmes", value: "12" },
           { label: "Heating", value: "Back and hand heating" },
           { label: "Leg", value: "Automatic leg extension; leg & foot roller and compression" },
+          { label: "Extras", value: "Bluetooth speakers, storage box, USB charging port" },
           { label: "Input Voltage", value: "AC 110–240 V" },
           { label: "Dimensions (L × W × H)", value: "133.6 × 89.0 × 124.0 cm" },
         ],
@@ -111,17 +112,17 @@ export const massageChairDetails: Record<string, ProductDetail> = {
       { question: "How many programmes does it have?", answer: "12 automatic programmes." },
       { question: "Does it have audio?", answer: "Yes, Bluetooth speakers, plus a USB charging port and a storage box." },
     ],
-    related: ["massage-chair-elite-ms131", "serene-classic-massage-chair", "serene-lounge-lite-massage-chair"],
+    related: ["serene-elite-massage-chair", "serene-360-swivel-massage-chair", "serene-lounge-lite-massage-chair"],
   }),
 
-  "massage-chair-elite-ms131": chair({
-    id: "massage-chair-elite-ms131",
+  "serene-elite-massage-chair": chair({
+    id: "serene-elite-massage-chair",
     subtitle: "Elite 4D Smart Full-Body Massage Chair",
     tagline: "A 4D mechanism with adjustable depth from 38 to 118 mm, super-long SL track, body scan, heel rocking and a touchscreen controller.",
     overview: [
       "The Serene Elite is a flagship 4D smart massage chair. Its in-and-out depth is adjustable from 38 mm up to 118 mm, with an up-and-down speed of 10 to 50 mm/s, designed to mimic the feel of a therapist's hands.",
       "A super-long continuous SL track covers neck to hamstrings, while full-body airbags with intelligent anti-pinch sensors add compression safely. A high-precision optical body scan tailors the session to the individual's spine.",
-      "Lower-leg care includes triple foot rollers, a heel rocking massage, leg kneading plates and automatic leg extension. Three zero-gravity positions, dual heating zones (back and hands), an ultra-thin touchscreen controller, a wireless phone-charging pad and a sleep-oriented music system with high-fidelity speakers complete the chair.",
+      "Lower-leg care includes triple foot rollers, a heel rocking massage, leg kneading plates and automatic leg extension. Three zero-gravity positions, dual heating zones (back and hands), an ultra-thin touchscreen controller, a USB charging port and sleep-aid music complete the chair.",
     ],
     heading: "4D Depth-Adjusting Mechanism",
     mechanism: "A 4D mechanism varies roller depth and speed along a super-long SL track, while airbags, foot rollers and leg kneading plates work on the limbs, guided by an optical body scan.",
@@ -139,7 +140,7 @@ export const massageChairDetails: Record<string, ProductDetail> = {
       { title: "Advanced Lower-Leg Care", description: "Triple foot rollers, heel rocking, leg kneading and automatic extension.", iconName: "Footprints" },
       { title: "3 Zero-Gravity Positions", description: "Deep-angle zero-gravity recline.", iconName: "Maximize" },
       { title: "Heating", description: "Dual heating zones for back and hands.", iconName: "Flame" },
-      { title: "Smart Controls", description: "Ultra-thin touchscreen, wireless phone charging and hi-fi speakers.", iconName: "Monitor" },
+      { title: "Smart Controls", description: "Ultra-thin touchscreen, USB charging and sleep-aid music.", iconName: "Monitor" },
     ],
     benefits: [
       { title: "Adjustable Depth", description: "38 to 118 mm.", metric: "38–118 mm" },
@@ -155,7 +156,8 @@ export const massageChairDetails: Record<string, ProductDetail> = {
           { label: "Input Voltage", value: "AC 110–240 V" },
           { label: "Zero-Gravity Positions", value: "3" },
           { label: "Heating", value: "Dual zones: back and hands" },
-          { label: "Controller", value: "Ultra-thin touchscreen; wireless smartphone charging pad" },
+          { label: "Controller", value: "Ultra-thin touchscreen" },
+          { label: "Extras", value: "USB charging, sleep-aid music, intelligent anti-pinch" },
         ],
       },
       {
@@ -176,10 +178,10 @@ export const massageChairDetails: Record<string, ProductDetail> = {
     ],
     faqs: [
       { question: "What does 4D mean?", answer: "The mechanism varies depth in and out (38–118 mm) as well as moving along the track." },
-      { question: "Can it charge my phone?", answer: "Yes, it has an integrated wireless smartphone charging pad." },
+      { question: "Can it charge my phone?", answer: "Yes, through its USB charging port." },
       { question: "What power does it use?", answer: "170 W at AC 110–240 V." },
     ],
-    related: ["massage-chair-mid-range-lion", "serene-classic-massage-chair", "serene-lounge-lite-massage-chair"],
+    related: ["massage-chair-mid-range-lion", "serene-360-swivel-massage-chair", "serene-lounge-lite-massage-chair"],
   }),
 
   "lounge-sl-massage-chair": chair({
@@ -353,6 +355,6 @@ export const massageChairDetails: Record<string, ProductDetail> = {
       { question: "Does it have voice control?", answer: "Yes, as well as handrail shortcut controls." },
       { question: "How much space behind the chair?", answer: "About 18 cm of zero-wall clearance." },
     ],
-    related: ["lounge-sl-massage-chair", "lounge-360-massage-chair", "massage-chair-elite-ms131"],
+    related: ["lounge-sl-massage-chair", "lounge-360-massage-chair", "serene-elite-massage-chair"],
   }),
 };

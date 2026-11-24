@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { EnquiryProvider } from "@/components/home/enquiry-context";
 import { EnquiryForm } from "@/components/home/enquiry-form";
 import { EquipmentRail } from "@/components/home/equipment-rail";
@@ -11,6 +12,11 @@ import { LayoutPreloader } from "@/components/ui/layout-preloader";
 import { brand } from "@/data/home";
 import { JsonLd } from "@/components/seo/json-ld";
 import { SITE_URL } from "@/lib/schema";
+
+// Explicit, not the layout's relative "./": on Vercel that can resolve against /index for the root route.
+export const metadata: Metadata = {
+  alternates: { canonical: SITE_URL },
+};
 
 const homeJsonLd = {
   "@context": "https://schema.org",

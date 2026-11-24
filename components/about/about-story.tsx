@@ -77,7 +77,7 @@ export function AboutStory() {
                 <div className="absolute bottom-6 left-6 right-6 space-y-3">
                   <div className="flex items-center justify-between text-xs font-mono border-t border-white/15 pt-3">
                     <span className="text-neutral-400">Founded by</span>
-                    <span className="text-white font-medium">Architect-led team</span>
+                    <span className="text-white font-medium">Arsheen Bukhari, Architect</span>
                   </div>
                   <div className="flex items-center justify-between text-xs font-mono">
                     <span className="text-neutral-400">Built for</span>

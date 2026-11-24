@@ -7,6 +7,7 @@ import {
   type Combo,
   type ComboSegment,
   type ComboTier,
+  comboFitsSegment,
   combos,
   comboSegments,
   comboTiers,
@@ -52,41 +53,32 @@ function Chip({
   );
 }
 
-const acquisitionOptions = (["Buy or lease", "Rent"] as const).filter((a) => combos.some((c) => c.acquisition === a));
+const acquisitionOptions = (["Buy", "Rent"] as const).filter((a) => combos.some((c) => c.acquisition === a));
 
 export function ComboExplorer() {
   const [segment, setSegment] = useState<ComboSegment | "all">("all");
   const [tier, setTier] = useState<ComboTier | "all">("all");
   const [acquisition, setAcquisition] = useState<Acquisition | "all">("all");
 
+  // One grid, laddered Essentials → Elite (a section per space left most sections with a single card)
   const filtered = useMemo(
     () =>
-      combos.filter(
-        (c) =>
-          (segment === "all" || c.segment === segment) &&
-          (tier === "all" || c.tier === tier) &&
-          (acquisition === "all" || c.acquisition === acquisition),
-      ),
+      combos
+        .filter(
+          (c) =>
+            (segment === "all" || comboFitsSegment(c, segment)) &&
+            (tier === "all" || c.tier === tier) &&
+            (acquisition === "all" || c.acquisition === acquisition),
+        )
+        .sort((a, b) => tierRank[a.tier] - tierRank[b.tier] || a.code.localeCompare(b.code)),
     [segment, tier, acquisition],
-  );
-
-  // Group by space, each group laddered Essentials → Elite
-  const groups = useMemo(
-    () =>
-      comboSegments
-        .map((seg) => ({
-          ...seg,
-          items: filtered.filter((c) => c.segment === seg.id).sort((a, b) => tierRank[a.tier] - tierRank[b.tier]),
-        }))
-        .filter((g) => g.items.length > 0),
-    [filtered],
   );
 
   // Chip counts respect the tier and buy/rent filters
   const segmentCount = (id: ComboSegment | "all") =>
     combos.filter(
       (c) =>
-        (id === "all" || c.segment === id) &&
+        (id === "all" || comboFitsSegment(c, id)) &&
         (tier === "all" || c.tier === tier) &&
         (acquisition === "all" || c.acquisition === acquisition),
     ).length;
@@ -172,7 +164,7 @@ export function ComboExplorer() {
                 </button>
               ))}
             </div>
-            {/* Only offered when live combos include both buy/lease and rental options */}
+            {/* Only offered when live combos include both buy and rental options */}
             {acquisitionOptions.length > 1 && (
             <div className="flex rounded-full border border-white/10 bg-white/[0.03] p-1" role="group" aria-label="Buy or rent">
               {(["all", ...acquisitionOptions] as const).map((a) => (
@@ -186,7 +178,7 @@ export function ComboExplorer() {
                     acquisition === a ? "bg-white/15 text-white" : "text-white/55 hover:text-white",
                   )}
                 >
-                  {a === "all" ? "Buy, lease or rent" : a}
+                  {a === "all" ? "Buy or rent" : a}
                 </button>
               ))}
             </div>
@@ -204,9 +196,9 @@ export function ComboExplorer() {
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-        className="space-y-16 pt-10 md:space-y-24 md:pt-14"
+        className="pt-10 md:pt-14"
       >
-        {groups.length === 0 && (
+        {filtered.length === 0 && (
           <div className="rounded-[28px] border border-dashed border-white/15 px-6 py-16 text-center">
             <p className="text-lg font-medium text-white">No combos match those filters.</p>
             <p className="mt-2 text-sm text-white/55">Every combo can be tailored, so tell us what you need.</p>
@@ -220,26 +212,15 @@ export function ComboExplorer() {
           </div>
         )}
 
-        {groups.map((group) => (
-          <section key={group.id} aria-labelledby={`seg-${group.id}`}>
-            <div className="mb-6 flex items-center gap-4">
-              <h2 id={`seg-${group.id}`} className="text-xl font-semibold tracking-[-0.02em] text-white md:text-2xl">
-                {group.label}
-              </h2>
-              <span className="label-mono text-[10px] text-white/40">
-                {group.items.length} {group.items.length === 1 ? "combo" : "combos"}
-              </span>
-              <span className="h-px flex-1 bg-gradient-to-r from-white/15 to-transparent" aria-hidden />
-            </div>
-            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {group.items.map((combo) => (
-                <li key={combo.id} id={combo.id} className="scroll-mt-48">
-                  <ComboCard combo={combo} featured={combo.id === featuredComboId} detailed />
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
+        {filtered.length > 0 && (
+          <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {filtered.map((combo) => (
+              <li key={combo.id} id={combo.id} className="scroll-mt-48">
+                <ComboCard combo={combo} featured={combo.id === featuredComboId} detailed />
+              </li>
+            ))}
+          </ul>
+        )}
       </motion.div>
 
       {/* Floating way back to the filters */}

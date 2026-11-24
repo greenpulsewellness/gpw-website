@@ -38,10 +38,10 @@ export const RECOVERY_POSTS: BlogInput[] = [
         heading: "What to compare",
         content: [
           `• **Chamber count:** more chambers give finer, smoother sequencing. We unpack this in ${L("bootsChambers", "4 vs 6 vs 8 chambers")}.`,
-          `• **Pressure range:** for example, ${P("pulsewaveGo", "PulseWave Go")} runs 50–150 mmHg, while the ${P("pulsewavePro6", "PulseWave Pro 6")} goes 30–260 mmHg.`,
-          `• **Wireless or wired:** wireless boots such as the Go and ${P("pulsewave4", "PulseWave 4")} move with you; wired systems usually offer stronger pumps.`,
-          `• **Control:** app control, hand controller or on-boot LED.`,
-          `• **Extras:** the ${P("pulsewaveGlow", "PulseWave Glow")} adds infrared light emitters, and the ${P("pulsewaveEase", "PulseWave Ease")} is a compact, battery-powered leg massager.`,
+          `• **Pressure range:** the ${P("pulsewaveGo", "PulseWave Go")} and ${P("pulsewaveMax", "PulseWave Max")} run 50–150 mmHg across 11 levels and 40–150 mmHg across 12 levels respectively. A wider range is not automatically better; what matters is a setting that feels comfortable.`,
+          `• **Wireless or with a separate pump:** wireless boots such as the Go carry the controller on the boot and move with you; systems with a separate control unit suit a fixed station.`,
+          `• **Control:** an on-boot LED controller (Go), a hand controller with mixed-chamber combinations (Max) or an LCD hand controller (Recover).`,
+          `• **Extras:** the ${P("pulsewaveRecover", "PulseWave Recover")} has a removable, washable inner lining, which helps when several people share the same sleeves, and the Max adds six modes, 13 chamber combinations, a pressure sensor and a heated version.`,
         ],
       },
       {
@@ -72,8 +72,8 @@ export const RECOVERY_POSTS: BlogInput[] = [
     ],
     relatedEquipment: [
       eq("pulsewaveGo", "Wireless boots with five overlapping chambers and 50–150 mmHg."),
-      eq("pulsewavePro6", "Professional six-chamber system with app control and 30–260 mmHg."),
-      eq("pulsewaveEase", "Compact, rechargeable leg massager for home and travel."),
+      eq("pulsewaveMax", "Rechargeable set in 5, 6 or 8 chambers, with six modes, 13 chamber combinations and a heated option."),
+      eq("pulsewaveRecover", "Compression system with a removable, washable lining for shared use."),
     ],
   },
 
@@ -92,8 +92,8 @@ export const RECOVERY_POSTS: BlogInput[] = [
     relatedSlugs: ["air-compression-boots-guide", "post-workout-recovery-stack", "gym-recovery-zone-membership-pricing"],
     keyTakeaways: [
       "Chambers set how finely the squeeze can travel up the leg; more chambers means a smoother wave.",
-      "Four chambers is a great, portable value choice; six and eight add finer sequencing and often stronger pumps.",
-      "Pressure range and control style (app, hand controller, on-boot) matter as much as the number.",
+      "Four or five chambers is a light, portable choice; eight adds finer sequencing and a smoother wave.",
+      "Pressure range, control style and hygiene (such as a washable lining) matter as much as the number.",
       "Commercial users should weigh durability, hygiene and how many pairs they need at once.",
     ],
     sections: [
@@ -106,46 +106,46 @@ export const RECOVERY_POSTS: BlogInput[] = [
       },
       {
         id: "four-chambers",
-        heading: "Four chambers: light, portable, great value",
+        heading: "Four and five chambers: light, portable, great value",
         content: [
-          `Four-chamber boots are the everyday workhorse. The ${P("pulsewave4", "PulseWave 4")} is wireless with app control and 30–240 mmHg. The ${P("pulsewave4Plus", "PulseWave 4 Plus")} adds direct-docking pump modules and a colour LCD, and the ${P("pulsewave4Direct", "PulseWave 4 Direct")} uses a hand controller with physical buttons and no app.`,
+          `Four- and five-chamber boots are the everyday workhorse: light, quick to put on and easy to store. The ${P("pulsewaveGo", "PulseWave Go")} has five overlapping chambers with no gaps between them, a controller on each boot, Bluetooth sync between the two boots and 11 levels from 50 to 150 mmHg.`,
           `They suit home users, travellers and any studio that wants affordable pairs in bulk.`,
         ],
       },
       {
         id: "five-six",
-        heading: "Five and six chambers: the middle ground",
+        heading: "Six chambers, and sleeves built for sharing",
         content: [
-          `The ${P("pulsewaveGo", "PulseWave Go")} and ${P("pulsewave5", "PulseWave 5")} both have five overlapping chambers, wireless or portable design and preset modes. Step up to the ${P("pulsewavePro6", "PulseWave Pro 6")}: six chambers, an LED touch screen, app control, a quiet brushless pump and pressure up to 260 mmHg, which is a favourite for clinics and serious athletes.`,
+          `Six-chamber systems sit in the middle, adding a little more definition to the wave. In venues where many people use the same sleeves, hygiene can matter more than the number: the ${P("pulsewaveRecover", "PulseWave Recover")} has a removable inner lining that can be washed between users, with adjustable modes and pressure.`,
         ],
       },
       {
         id: "eight-chambers",
         heading: "Eight chambers: the premium feel",
         content: [
-          `The ${P("pulsewavePro8", "PulseWave Pro 8")} is an eight-chamber professional system with a high-flow pump, touch screen, app control and zone selection. The ${P("pulsewaveMax", "PulseWave Max")} is a rechargeable eight-chamber set with six programmes, eleven intensity levels and a 15–60 minute timer.`,
-          `These give the smoothest, most luxurious wave, and they photograph well in a spa or lounge.`,
+          `The ${P("pulsewaveMax", "PulseWave Max")} comes in 5, 6 or 8 chambers, so the same boots can be bought at whichever level suits you. Its eight-chamber version gives the finest wave from foot to thigh, and every version has a hand controller with six massage modes, 13 mixed-chamber combinations, 12 intensity levels, a pressure sensor that adjusts the force automatically and eight timer settings. A heated version adds gentle warmth.`,
+          `Eight chambers give the smoothest, most luxurious wave, and they photograph well in a spa or lounge.`,
         ],
         callout: {
           type: "tip",
-          text: "If you buy for a business, think in 'pairs per hour'. Six or eight chambers with a strong pump may cost more per set, but members notice the difference and it can justify a premium service price.",
+          text: "If you buy for a business, think in 'pairs per hour'. An eight-chamber set may cost more per pair, but members notice the smoother wave and it can justify a premium service price.",
         },
       },
       {
         id: "quick-pick",
         heading: "A quick pick",
         content: [
-          `• **Home, travel, first pair:** PulseWave 4 or Go.`,
-          `• **Serious athlete or small clinic:** PulseWave Pro 6.`,
-          `• **Spa, lounge or premium gym:** PulseWave Pro 8 or Max.`,
+          `• **Home, travel, first pair:** PulseWave Go.`,
+          `• **Shared sleeves in a gym, studio or clinic:** PulseWave Recover.`,
+          `• **Spa, lounge, premium gym or serious athlete:** PulseWave Max.`,
           `Using them in a business? Read ${L("gym", "gym recovery zone pricing")} and ${L("lounge", "how to start a recovery lounge")}. And if you are putting together a whole routine, jump to our ${L("stack", "post-workout recovery stack")}.`,
         ],
       },
     ],
     relatedEquipment: [
-      eq("pulsewave4", "Four-chamber wireless boots with app control."),
-      eq("pulsewavePro6", "Six chambers, LED touch screen and up to 260 mmHg."),
-      eq("pulsewavePro8", "Eight-chamber professional system with zone selection."),
+      eq("pulsewaveGo", "Wireless five-chamber boots with a controller on each boot."),
+      eq("pulsewaveRecover", "Compression system with a removable, washable lining for shared use."),
+      eq("pulsewaveMax", "Rechargeable set in 5, 6 or 8 chambers, with a heated option."),
     ],
   },
 
@@ -255,7 +255,7 @@ export const RECOVERY_POSTS: BlogInput[] = [
         id: "three-models",
         heading: "Three Thrum models compared",
         content: [
-          `The ${P("thrumLite", "Thrum Lite")} is compact and travel-friendly, with four heads, a hot and cold head and USB Type-C charging. The ${P("thrumPro", "Thrum Pro")} is the professional all-rounder, with 30 speeds up to 3,200+ RPM, an LCD display and four interchangeable heads. The ${P("thrumDeep", "Thrum Deep")} is built around a 12 mm stroke and a brushless motor for deep-tissue feel, with three speed settings.`,
+          `The ${P("thrumLite", "Thrum Lite")} is a slim mini gun with four speeds, four heads, up to 8 hours per charge and USB Type-C charging. The ${P("thrumPro", "Thrum Pro")} is the full-size all-rounder, with 30 speed levels, 6 or 8 interchangeable heads and 3 to 4 hours per charge. The ${P("thrumDeep", "Thrum Deep")} adds a heated head, with three speeds, five heads and up to 10 hours per charge.`,
         ],
         callout: {
           type: "tip",
@@ -279,9 +279,9 @@ export const RECOVERY_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("thrumPro", "30 speeds up to 3,200+ RPM and an LCD display."),
-      eq("thrumLite", "Compact gun with a hot and cold head and Type-C charging."),
-      eq("thrumDeep", "Deep-amplitude 12 mm stroke for big muscle groups."),
+      eq("thrumPro", "30 speed levels and 6 or 8 heads."),
+      eq("thrumLite", "Slim mini gun with 4 speeds and up to 8 hours per charge."),
+      eq("thrumDeep", "Massage gun with a heated head and up to 10 hours per charge."),
     ],
   },
 

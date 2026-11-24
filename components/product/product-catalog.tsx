@@ -64,13 +64,6 @@ const MODALITIES: ModalityMeta[] = [
     accent: "text-rose-400",
   },
   {
-    id: "air",
-    label: "Air",
-    icon: Wind,
-    subtitle: "Oxa Chambers: Specs & Enquiry",
-    accent: "text-teal-400",
-  },
-  {
     id: "relax",
     label: "Relax",
     icon: Activity,
@@ -83,6 +76,13 @@ const MODALITIES: ModalityMeta[] = [
     icon: Accessibility,
     subtitle: "Chiropractic Drop Tables & Assisted Rehabilitation",
     accent: "text-emerald-400",
+  },
+  {
+    id: "air",
+    label: "Air",
+    icon: Wind,
+    subtitle: "Oxa Chambers: Specs & Enquiry",
+    accent: "text-teal-400",
   },
 ];
 

@@ -63,8 +63,8 @@ function compression(o: Input): ProductDetail {
 }
 
 export const compressionDetails: Record<string, ProductDetail> = {
-  "compression-boots-dj-sets": compression({
-    id: "compression-boots-dj-sets",
+  "pulsewave-go-wireless-air-compression-boots": compression({
+    id: "pulsewave-go-wireless-air-compression-boots",
     subtitle: "Wireless Air Compression Boots",
     tagline: "Cordless, tubeless boots with an on-boot LED controller, Bluetooth sync and five overlapping chambers.",
     overview: [
@@ -93,13 +93,13 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { label: "Run Time / Charge Time", value: "~2.5 hours / ~3 hours" },
       { label: "Charging", value: "5 V / 3 A, 15 W" },
     ],
-    included: ["PulseWave Go boot set (pair) with on-boot controllers", "Charging cable"],
+    included: ["PulseWave Go boot set (pair) with on-boot controllers", "Charging cable", "Carry bag"],
     duration: "As advised by your wellness professional",
     faqs: [
       { question: "How long does a charge last?", answer: "About 2.5 hours of use, with about 3 hours to charge." },
       { question: "Do the boots connect to each other?", answer: "Yes, Bluetooth synchronises both boots." },
     ],
-    related: ["pulsewave-4-air-compression-boots-wireless-app-control", "pulsewave-restore-air-compression-recovery-system", "pulsewave-pro-8-air-compression-recovery-system-8-chamber"],
+    related: ["pulsewave-max-8-chamber-air-compression-recovery-system", "pulsewave-recover-air-compression-recovery-system"],
   }),
 
   "pulsewave-glow-wireless-compression-boots-with-infrared-light": compression({
@@ -138,7 +138,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "What does the infrared do?", answer: "Built-in infrared emitters provide gentle warmth in the boot sleeves during the compression session." },
       { question: "How long does a charge last?", answer: "About 2 hours of use, with about 3 hours to charge." },
     ],
-    related: ["compression-boots-dj-sets", "pulsewave-charge-rechargeable-air-compression-boots", "compression-system-konbest-9690k"],
+    related: ["pulsewave-go-wireless-air-compression-boots", "pulsewave-charge-rechargeable-air-compression-boots", "compression-system-konbest-9690k"],
   }),
 
   "pulsewave-ease-air-compression-leg-massager": compression({
@@ -176,7 +176,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "Is it noisy?", answer: "No. The pump is designed to be super quiet." },
       { question: "Can I add arm or hip sleeves?", answer: "Yes, optional hip and arm attachments are available." },
     ],
-    related: ["pulsewave-charge-rechargeable-air-compression-boots", "pulsewave-recover-air-compression-recovery-system", "compression-boots-dj-sets"],
+    related: ["pulsewave-charge-rechargeable-air-compression-boots", "pulsewave-recover-dj-m2001-air-compression-recovery-system", "pulsewave-go-wireless-air-compression-boots"],
   }),
 
   "pulsewave-charge-rechargeable-air-compression-boots": compression({
@@ -214,11 +214,11 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "What is the pressure range?", answer: "40 to 150 mmHg across 12 levels." },
       { question: "Is it rechargeable?", answer: "Yes, with a built-in 2500 mAh battery." },
     ],
-    related: ["pulsewave-ease-air-compression-leg-massager", "pulsewave-recover-air-compression-recovery-system", "compression-boots-dj-sets"],
+    related: ["pulsewave-ease-air-compression-leg-massager", "pulsewave-recover-dj-m2001-air-compression-recovery-system", "pulsewave-go-wireless-air-compression-boots"],
   }),
 
-  "pulsewave-recover-air-compression-recovery-system": compression({
-    id: "pulsewave-recover-air-compression-recovery-system",
+  "pulsewave-recover-dj-m2001-air-compression-recovery-system": compression({
+    id: "pulsewave-recover-dj-m2001-air-compression-recovery-system",
     subtitle: "Air Compression Recovery System",
     tagline: "Five superimposed chambers with no gaps between bags, a seamless wave of compression and an LED controller.",
     overview: [
@@ -257,42 +257,49 @@ export const compressionDetails: Record<string, ProductDetail> = {
 
   "pulsewave-max-8-chamber-air-compression-recovery-system": compression({
     id: "pulsewave-max-8-chamber-air-compression-recovery-system",
-    subtitle: "8-Chamber Rechargeable Air Compression Recovery Boots",
-    tagline: "Eight overlapping chambers, six programmes, individual chamber selection and a 15–60 minute timer.",
+    // Model FE-7223 (HealthPal catalogue, Nov 2026). Replaced the earlier S9081L spec. Sold in 5-, 6- and
+    // 8-chamber versions (FE-7223-5C / 6C / 8C), plus a heated 5-chamber version (FE-7223-5H).
+    subtitle: "Rechargeable Air Compression Recovery Boots in 5, 6 or 8 Chambers",
+    tagline: "Choose 5, 6 or 8 chambers: six massage modes, 13 chamber combinations, 12 intensity levels and an optional heated version.",
     overview: [
-      "The PulseWave Max is the elite eight-chamber set, with eight overlapping air chambers distributing pressure from the foot to the upper thigh. A single full-length front zipper removes the need for multiple connection pieces.",
-      "An all-in-one smart touch controller supports individual chamber selection, six massage programmes and 11 intensity levels (50–150 mmHg). A timer from 15 to 60 minutes can be set in 5-minute steps.",
-      "A built-in 11.1 V / 4500 mAh lithium battery gives about 2.5 hours of use.",
+      "The PulseWave Max is a rechargeable compression boot set that comes in three sizes of wave: 5, 6 or 8 air chambers along each leg. More chambers give a finer, smoother wave from the foot to the thigh, so you can match the set to how it will be used.",
+      "A hand controller with a screen offers six airbag massage modes and 13 combination modes that mix different chambers, with 12 intensity levels and eight timer settings. A built-in pressure sensor adjusts the force automatically, the controller remembers your last settings, and a pause button stops the session at any time.",
+      "The boots run quietly (about 45 dB), work from the built-in rechargeable battery or the 12 V adapter, and can be used while they charge. A heated 5-chamber version adds gentle warmth inside the sleeves.",
     ],
-    heading: "Eight-Chamber Programmable Compression",
-    mechanism: "Eight overlapping chambers inflate in programmed sequences, with each chamber selectable from a touch controller.",
-    points: ["8 overlapping chambers.", "6 massage programmes.", "11 levels, 50–150 mmHg.", "15–60 minute timer in 5-minute steps."],
+    heading: "Sequential Multi-Chamber Compression",
+    mechanism: "Air chambers along each leg inflate in programmed sequences and combinations, with a pressure sensor adjusting the force as the session runs.",
+    points: ["5, 6 or 8 chambers per leg.", "6 massage modes and 13 chamber combinations.", "12 intensity levels.", "Built-in pressure sensor adjusts the force automatically."],
     features: [
-      { title: "8 Overlapping Chambers", description: "Granular pressure distribution from foot to upper thigh.", iconName: "Layers" },
-      { title: "Full-Length Zipper", description: "One zipper, no separate connection pieces.", iconName: "Maximize" },
-      { title: "Individual Chamber Selection", description: "Touch controller lets users choose which chambers to run.", iconName: "Sliders" },
-      { title: "Precision Timer", description: "15 to 60 minutes in 5-minute steps.", iconName: "Target" },
+      { title: "Choose Your Chambers", description: "5, 6 or 8 chambers per leg, for a simpler or finer wave.", iconName: "Layers" },
+      { title: "Modes & Combinations", description: "6 airbag modes plus 13 mixed-chamber combinations.", iconName: "Sliders" },
+      { title: "Smart Pressure Sensor", description: "Adjusts the force automatically during the session.", iconName: "Target" },
+      { title: "Heated Option", description: "A 5-chamber version with gentle warmth in the sleeves.", iconName: "Flame" },
+      { title: "Quiet & Rechargeable", description: "About 45 dB, runs on battery and can be used while charging.", iconName: "Zap" },
     ],
     benefits: [
-      { title: "6 Programmes", description: "A range of sequences to choose from.", metric: "6 Modes" },
-      { title: "Fine Control", description: "11 pressure levels, 50–150 mmHg.", metric: "11 Levels" },
+      { title: "Fits the Service", description: "Pick the chamber count for home, gym or spa use.", metric: "5 / 6 / 8" },
+      { title: "Fine Control", description: "12 intensity levels and eight timer settings.", metric: "12 Levels" },
     ],
     specs: [
-      { label: "Chambers", value: "8 overlapped" },
-      { label: "Massage Programmes", value: "6" },
-      { label: "Pressure Range", value: "50–150 mmHg (11 levels)" },
-      { label: "Timer", value: "15–60 minutes (5-minute steps)" },
-      { label: "Battery", value: "Built-in 11.1 V / 4500 mAh lithium" },
-      { label: "Run Time / Charge Time", value: "~2.5 hours / ~2.5 hours" },
-      { label: "Charging", value: "12 V / 3 A, 36 W" },
+      { label: "Chambers", value: "5, 6 or 8 per leg (choose your version)" },
+      { label: "Heated Version", value: "Available (5 chambers)" },
+      { label: "Massage Modes", value: "6 airbag modes + 13 mixed-chamber combinations" },
+      { label: "Intensity", value: "12 levels, 40–150 mmHg (high-pressure version up to 220 mmHg)" },
+      { label: "Timer", value: "8 settings" },
+      { label: "Controls", value: "Hand controller with screen, pause and memory" },
+      { label: "Pressure Sensor", value: "Built-in, adjusts force automatically" },
+      { label: "Noise", value: "About 45 dB" },
+      { label: "Power", value: "Rechargeable battery; DC 12 V / 3 A adapter (can be used while charging)" },
     ],
-    included: ["PulseWave Max boot set (pair) with touch controller", "Charger"],
-    duration: "15 to 60 minutes (set on the timer)",
+    included: ["PulseWave Max boot set (pair)", "Hand controller", "12 V adapter charger"],
+    duration: "Set on the timer, as advised by your wellness professional",
     faqs: [
-      { question: "Can I switch off some chambers?", answer: "Yes, the touch controller supports individual chamber selection." },
-      { question: "How long can a session run?", answer: "The timer is adjustable from 15 to 60 minutes in 5-minute steps." },
+      { question: "How many chambers does the PulseWave Max have?", answer: "You choose: 5, 6 or 8 chambers per leg. More chambers give a finer, smoother wave; we can help you pick the right one for your space." },
+      { question: "Is there a heated PulseWave Max?", answer: "Yes. A heated 5-chamber version adds gentle warmth inside the sleeves during the session." },
+      { question: "Can I use the PulseWave Max while it charges?", answer: "Yes. It runs on its built-in rechargeable battery and can also be used while connected to the 12 V adapter." },
+      { question: "What pressure does the PulseWave Max reach?", answer: "The standard version has 12 levels from 40 to 150 mmHg; a high-pressure version goes up to 220 mmHg. Always start low and increase gradually." },
     ],
-    related: ["pulsewave-pro-8-air-compression-recovery-system-8-chamber", "pulsewave-restore-air-compression-recovery-system", "compression-boots-dj-sets"],
+    related: ["pulsewave-recover-air-compression-recovery-system", "pulsewave-go-wireless-air-compression-boots", "pulsewave-pro-8-air-compression-recovery-system-8-chamber"],
   }),
 
   "compression-system-konbest-9690k": compression({
@@ -376,7 +383,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "How is it different from the Pro 6?", answer: "It has eight chambers instead of six, for finer zone control, with the same 30–260 mmHg range." },
       { question: "How long does the battery last?", answer: "2 to 5 hours." },
     ],
-    related: ["pulsewave-max-8-chamber-air-compression-recovery-system", "pulsewave-restore-air-compression-recovery-system", "pulsewave-4-air-compression-boots-wireless-app-control"],
+    related: ["pulsewave-max-8-chamber-air-compression-recovery-system", "pulsewave-recover-air-compression-recovery-system", "pulsewave-4-air-compression-boots-wireless-app-control"],
   }),
 
   "pulsewave-4-air-compression-boots-wireless-app-control": compression({
@@ -416,7 +423,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "Can each leg be set separately?", answer: "Yes, each leg can have its own pressure and mode." },
       { question: "Does it have an app?", answer: "Yes, for iOS and Android." },
     ],
-    related: ["pulsewave-4-plus-air-compression-boots", "compression-boots-dj-sets", "pulsewave-restore-air-compression-recovery-system"],
+    related: ["pulsewave-4-plus-air-compression-boots", "pulsewave-go-wireless-air-compression-boots", "pulsewave-recover-air-compression-recovery-system"],
   }),
 
   "pulsewave-4-plus-air-compression-boots": compression({
@@ -455,7 +462,7 @@ export const compressionDetails: Record<string, ProductDetail> = {
       { question: "Does it use hoses?", answer: "No. Pump modules dock directly on the boots." },
       { question: "How long does the battery last?", answer: "1 to 3 hours." },
     ],
-    related: ["pulsewave-4-air-compression-boots-wireless-app-control", "compression-boots-dj-sets", "pulsewave-max-8-chamber-air-compression-recovery-system"],
+    related: ["pulsewave-4-air-compression-boots-wireless-app-control", "pulsewave-go-wireless-air-compression-boots", "pulsewave-max-8-chamber-air-compression-recovery-system"],
   }),
 
   "pulsewave-4-direct-air-compression-boots": compression({

@@ -42,7 +42,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
           `• **Cold:** an ${P("arcticRing", "Arctic Ring")} or ${P("arcticTub", "Arctic Tub")} plunge. Read our ${L("coldGuide", "cold plunge buying guide")}.`,
           `• **Compression:** several pairs of ${L("bootsGuide", "compression boots")} cost little and fill a room quickly.`,
           `• **Premium extras:** ${L("lightFormat", "red light")} and a ${L("chair", "massage chair")}.`,
-          `Our ${COMBOS("equipment combos")} package these into ready-made starter labs such as the Revive Contrast Corner and Revive Recovery Lab.`,
+          `Our ${COMBOS("equipment combos")} package these into ready-made starter labs such as the Revive Contrast Starter and Revive Recovery Lounge.`,
         ],
       },
       {
@@ -78,7 +78,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
     relatedEquipment: [
       eq("halo2", "The anchor of most starter lounges: a two-person infrared cabin."),
       eq("arcticRing", "Compact cold plunge that pairs with a sauna."),
-      eq("pulsewavePro6", "Professional compression for fast, repeatable sessions."),
+      eq("pulsewaveRecover", "Compression sleeves with a washable lining, suited to shared lounge use."),
     ],
   },
 
@@ -142,7 +142,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
     relatedEquipment: [
       eq("sereneElite", "Premium 4D massage chair for a quiet lounge."),
       eq("lumaCocoon1", "Full-body red light bed for a signature ritual."),
-      eq("pulsewaveMax", "Eight-chamber rechargeable boots with timer and programmes."),
+      eq("pulsewaveMax", "Rechargeable boots in 5, 6 or 8 chambers, with a timer, programmes and a heated option."),
     ],
   },
 
@@ -189,7 +189,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
         heading: "Do the maths (with your own numbers)",
         content: [
           `Here is the method, using illustration-only figures. If 15% of 400 members take a ₹2,000 monthly recovery tier, that is ₹1,20,000 a month. Subtract the extra power, cleaning, staff time and maintenance, and divide your equipment investment by what is left to see a rough payback period. Change the percentage, price and costs to match your gym.`,
-          `Starter kits keep the investment modest: a few pairs of ${P("pulsewave4", "PulseWave 4 boots")} cost little, a ${P("halo2", "Halo 2 sauna")} anchors the zone, and ${P("lumaStand1", "a red light stand")} adds a premium extra. See our ${COMBOS("combos")} for Revive Athlete Performance Hub and others.`,
+          `Starter kits keep the investment modest: a few pairs of ${P("pulsewaveGo", "PulseWave Go boots")} cost little, a ${P("halo2", "Halo 2 sauna")} anchors the zone, and ${P("lumaStand1", "a red light stand")} adds a premium extra. See our ${COMBOS("combos")} for Revive Recovery Lounge and others.`,
         ],
         callout: {
           type: "tip",
@@ -206,7 +206,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("pulsewave4", "Affordable four-chamber boots that suit many pairs on a floor."),
+      eq("pulsewaveGo", "Wireless five-chamber boots that suit many pairs on a floor."),
       eq("halo2", "Anchor sauna for a gym recovery zone."),
       eq("lumaStand1", "Full-body red light stand as a premium add-on."),
     ],
@@ -243,7 +243,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
         id: "the-core-kit",
         heading: "A sensible core kit",
         content: [
-          `• **Compression:** the ${P("pulsewavePro6", "PulseWave Pro 6")} gives clinics a six-chamber, app-controlled system with a quiet pump. Compare options in ${L("bootsChambers", "4 vs 6 vs 8 chambers")}.`,
+          `• **Compression:** the ${P("pulsewaveRecover", "PulseWave Recover")} has a removable, washable lining that suits sleeves shared between patients, and the ${P("pulsewaveMax", "PulseWave Max")} comes in 5, 6 or 8 chambers with 13 chamber combinations. Compare options in ${L("bootsChambers", "4 vs 6 vs 8 chambers")}.`,
           `• **Light:** a ${P("lumaPanel", "Luma Panel")} or ${P("lumaTower", "Luma Tower")} for broader areas, and handhelds like the ${P("beamQuad", "Luma Beam Quad")} for targeted use. See ${L("handheld", "our handheld guide")} and ${L("lightFormat", "bed vs panel vs stand")}.`,
           `• **Massage:** a ${P("thrumPro", "Thrum Pro")} for quick soft-tissue work between clients, covered in the ${L("gun", "massage gun guide")}.`,
           `• **Cold and heat:** a ${P("frostfirePad", "Frostfire Pad")} offers cold, heat and red light in a wearable pad.`,
@@ -269,7 +269,7 @@ export const BUSINESS_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("pulsewavePro6", "Six chambers, touch screen and app control for clinic use."),
+      eq("pulsewaveRecover", "Compression with a removable, washable lining for shared clinic use."),
       eq("lumaPanel", "Height-adjustable panel with separate red and infrared control."),
       eq("beamQuad", "4-in-1 handheld: TENS, red laser, infrared laser and ultrasound."),
     ],

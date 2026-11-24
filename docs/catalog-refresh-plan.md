@@ -1,11 +1,17 @@
 # Catalogue refresh plan: archive struck products, add new ones, cut combos to 9
 
-**Status (2026-11-20): website build done (steps 1–5), except the Supabase product-copy refresh.** All decisions
+**Status (2026-11-20): website build done (steps 1–5), including the Supabase product-copy refresh.** All decisions
 below are agreed with the owner. The client's sheet is unchanged (step 6 is a message to the client).
 
 ## Source
 
-- Client's sheet: **GreenPulse_Combo_Master.xlsx** on Google Drive (file id `1Wwgb8TM8MBjCVCrjakJXpoi-gcUov-Av`,
+> **Round 2 (2026-11-21):** the working sheet is now **GreenPulse_Combo_Master_Website Update.xlsx (working copy)**
+> (file id `1eVRIRzpd9Cnm37PzsSzyTPTymTqTV7we`), tab **"CORRECTIONS ONLY - PRODUCT "** (trailing space in the
+> tab name). See [Round 2](#round-2-corrections-sheet-2026-11-21) at the end. Same rules: never edit it, read it
+> via the Drive connector + openpyxl. Its column letters differ from the old sheet: final price is now
+> column **W**, notes are columns **J** ("NOTES 19/11/2026") and **K**, photo links are column **G**.
+
+- Client's sheet (round 1): **GreenPulse_Combo_Master.xlsx** on Google Drive (file id `1Wwgb8TM8MBjCVCrjakJXpoi-gcUov-Av`,
   owned by the client's greenpulsew account). It's an uploaded .xlsx, not a native Google Sheet.
 - **Never edit the sheet.** Read it by downloading it through the Google Drive connector
   (`download_file_content`) and parsing it with openpyxl. Strikethrough is cell formatting, so read the file
@@ -185,7 +191,8 @@ photos can be dropped in with a one-line `src` change each.
   (`npm run seed:supabase -- --force`), changelog entries (Removed / Added / Updated, client-friendly wording),
   commit, push to both remotes (origin and gpw).
   **Supabase:** don't use plain `--force` (it would overwrite blog posts, which are now edited in Supabase). Run
-  `npm run seed:supabase -- --force --products-only` instead. Not yet run.
+  `npm run seed:supabase -- --force --products-only` instead. Run 2026-11-20: 79 products (47 published,
+  32 draft), matching `data/`.
 - [ ] 6. Send the client a short list of sheet changes (we don't edit it): "Archived" status column instead of
   strikethrough for products and the 21 combos, new names and codes from the table above, point the Combos tab
   at column T, add the two e-com columns.
@@ -199,3 +206,155 @@ photos can be dropped in with a one-line `src` change each.
 4. **PulseWave Pro 8**: confirm it's the 8-chamber model (sheet open item). It's now in many combos.
 5. **Serene Lounge Lite at 23,716**: very cheap next to the old Lounge (98,800). Is it a full massage chair?
 6. **Arctic Oval / Octa**: which of 36,456 / 56,595 is which shape.
+
+---
+
+## Round 2: final corrections sheet (2026-11-21)
+
+**Source:** tab "CORRECTIONS ONLY - PRODUCT " (rows 5–84) in GreenPulse_Combo_Master_Website Update.xlsx (working copy).
+The owner confirmed this tab is the final list. Status: **plan agreed, nothing built yet.**
+
+**Archive rule:** a product is archived if it is struck out in this tab *or* in `Product_Names`, or if its row
+is no longer in this tab. Every other row must be live on the site. The "HOLD" / "REMOVE" marker in column R
+(supplier cost) lines up with the struck rows, with three exceptions noted below.
+
+### Final list in sheet order
+
+| Row | Code | Product | Final status | Site now | Work |
+|---|---|---|---|---|---|
+| 5 | HT-01 | Halo 1 | Live | Live | None (keep original) |
+| 6 | HT-06 | Halo 1A (YG) | Live | Live | Photos from the site visit; specs per FBG-1T11A catalogue image |
+| 7–8 | HT-02 | Halo 2 (existing) | Live | Live | **None.** Owner (2026-11-21): leave old products as they are |
+| 9 | HT-03 | Halo 3 | Live | Live | None |
+| 10 | HT-04 | Halo Hybrid 2 | Live | Live | None |
+| 11 | HT-05 | Halo Hybrid 3 | Live | Live | None |
+| 12 | HT-07 | **Halo 2A** (YG FBG-281, 2-person cabin) | Live | **Missing** | **Add**. No price in sheet; specs from image |
+| – | HT-08 | **Halo 2B** (MSTAR 2-seater) | Live | **Missing** | **Add** as a new product (not a change to Halo 2). Photo: MSTAR 2-seater actual photo; specs per price-sheet image (catalogue pg 5); price 1,69,785 |
+| 13 | HT-09 | **Halo 4A** (MSTAR FRB-4T3, 4-person, black) | Live | **Missing** | **Add**. No price in sheet; specs from image |
+| 14 | CD-01 | Arctic Ring | Live | Live | None |
+| 15 | NEW | AIRCORE S, rectangle, single, foldable | Live | Live as "Arctic Oval (Single Person)" | **Rename** (new rectangle name; can't reuse "Arctic Fold"), say foldable, photos |
+| 16 | NEW | AIRCORE D, octagon, group, foldable | Live | Live as "Arctic Octa (2 Person)" | Change "2 Person" to group, say foldable, photos |
+| 17 | NEW | SS oval tub (ARMOS-O) | Live | Live as "Arctic Steel" | ARMOS-O photo only. Keep "Arctic Steel" (sheet's "Arctic Tub" name is taken) |
+| 18 | CD-02 | Arctic Tub | Live | Live | None |
+| 19 | CD-03 | Arctic Fold | Archived | Archived | None |
+| 20–21 | NEW | Drum (steel) / Drum (wood) | Live | Live as one "Arctic Barrel (Steel or Wood)" | Photos for both finishes (keep one product unless the client wants two) |
+| 22 | CD-04 | Arctic Zero | **Archived** (struck in Product_Names, HOLD) | Archived | None |
+| 23–25 | CD-05–07 | Arctic Chill / One / Ultra | Archived | Archived | None |
+| 26 | NEW | Arctic Cube (GUO, curved) | Live | Live | Photos (specs in folder) |
+| – | – | Arctic Pod (GUO cryo mini) | **Archived** (row removed) | **Live** | **Archive**, 301 → Arctic Cube |
+| 27 | LT-01 | Luma Stand | Archived | Archived | None |
+| 28 | LT-02 | Luma Stand Pro | Live | Live | Images and specs from folder |
+| 29–30 | LT-03–04 | Luma Cocoon / Cocoon Pro | Live | Live | None |
+| 31 | LT-05 | Luma Dome | Archived | Archived | None |
+| 32–33 | AR-01–02 | Oxa Cube Solo / Duo | Live | Live | Fix distorted images (our fix) |
+| 34–35 | AR-04–05 | Oxy 1 / Oxy 2 | Archived | Archived | None |
+| 36 | RX-01 | Serene Mid | Live | Live | None (₹3,07,230 still looks odd, not shown on site) |
+| 37 | RX-02 | Serene Elite | Live | Live | Remove 2nd image; replace images from folder |
+| – | – | Serene Classic (old row 33) | **Archived** (row removed) | **Live**, in live combos C05, C21 | **Archive**, 301 → Serene 360 Swivel; swap in combos |
+| 38 | NEW | Serene Lounge Lite | Live | Live | Photo + spec sheet from folder |
+| 39–40 | RX-03–04 | Serene Lounge / Serene 360 | Archived | Archived | None |
+| 41 | NEW | Serene 360 Swivel | Live | Live | Photos |
+| 42 | RX-05 | Serene Comfort | Archived | Archived | Redirect now points at Serene Classic: repoint → Serene Lounge Lite |
+| 43 | CP-01 | PulseWave Go | Live | Live | None |
+| 44 | CP-02 | PulseWave Pro 6 | Archived | Archived | None |
+| 45 | CP-03 | PulseWave Pro 8 | Live | Live | None |
+| 46–49 | CP-04–07 | PulseWave Glow / Ease / Charge / Recover | Archived | Archived | None |
+| 50 | NEW | HIGHTOP recovery system | Live | Live as "PulseWave Restore" | Sheet calls it "PulseWave Recover": **ask** (Q2) |
+| 51 | CP-08 | PulseWave Max | Live (not struck) | Live | Column R says HOLD and there's no price: **ask** (Q3) |
+| 52–53 | CP-09–10 | PulseWave 4 / 4 Plus | Live | Live | None |
+| 54–55 | CP-11–12 | PulseWave 4 Direct / 5 | Archived | Archived | None |
+| 56–58 | TH-01–03 | Thrum Lite / Pro / Deep | Live | Live | None |
+| 59–60 | NEW | Thrum Mini / Mini Sonic | Live | Live | Photos (folder link not given yet) |
+| 61–62 | BL-01–02 | Ember Wrap / Aurora Wrap | Live | Live | None |
+| 63 | TP-01 | Frostfire Pad | Live | Live | None |
+| 64 | TP-02 | Frostfire Joint Wrap | Archived | Archived | None |
+| 65–67 | LS-01–03 | Luma Go 500 / 1000 / 1500 | Live | Live | None |
+| 68–70 | LS-04–06 | Luma Tower / Spot / Panel | Archived | Archived | None |
+| 71–72 | LS-07–08 | Luma Beam Quad / Wand | Live | Live | None |
+| 73 | LS-09 | Luma Beam Crown | Live | Live | New images (no link yet) |
+| 74 | LS-10 | Luma Mask Duo | Live | Live | Images from folder (specs already match: 105 + 114 LEDs) |
+| 75 | LS-11 | Luma Shell | **Archived** (struck; still has a price) | **Live**, in live combo C18 | **Archive**, 301 → Luma Mask Duo; swap in C18 |
+| 76 | LS-12 | Luma Shell 2 | **Archived** (struck, HOLD) | **Live** | **Archive**, 301 → Luma Mask Duo |
+| 77–84 | MB-01–08 | Glide and Rise wheelchairs | Archived | Archived | None |
+
+Oxa Mini isn't in the sheet and stays archived.
+
+### Combo knock-on
+
+| Live combo | Has | Proposed swap |
+|---|---|---|
+| C05 Spa Serenity Suite | Serene Classic | Serene 360 Swivel (closest price, 66k vs 57k) |
+| C21 Evergreen Care | Serene Classic | Serene 360 Swivel (swivel suits senior living) |
+| C18 Glow Bar Starter | Luma Shell | 2× Luma Mask Duo (no new device type; Luma Beam Crown is the alternative but is a laser device) |
+
+Archived combos using archived products (C09, C26 Arctic Pod; C19 Luma Shell 2; C20, C23 Serene Classic): swap
+too, so they stay valid if revived. Update the `P` map in `data/combos.ts`.
+
+### Scope agreed with the owner (2026-11-21)
+
+**This round is the new products only. Old products stay as they are** (no photo or spec changes to Halo 2,
+Luma Stand Pro, Serene Elite, Oxa Cube, Luma Beam Crown; those notes are parked for a later round). The only
+change to old products is archiving the struck ones (Luma Shell, Luma Shell 2).
+
+**New-product list (final):**
+
+| Code | Sheet row | Site product | Action |
+|---|---|---|---|
+| HT-06 | HALO 1.A, YG FBG-1T11A | Halo 1A (live) | Photos (Drive link; visit photos later), specs per catalogue image |
+| HT-07 | HALO 2.A, YG FBG-281 2-person cabin | **Halo 2A** (new) | Add: name, copy, specs from image, photo |
+| HT-08 | HALO 2.B, MSTAR 2-seater | **Halo 2B** (new) | Add: MSTAR actual photo, specs per price-sheet image (catalogue pg 5) |
+| HT-09 | HALO 4.A, MSTAR FRB-4T3 black, 4-person | **Halo 4A** (new) | Add: specs from image, photo |
+| NEW | AIRCORE S, rectangle, single, foldable | Arctic Oval (live) | Rename to a rectangle name, foldable, photo |
+| NEW | AIRCORE D, octagon, group, foldable | Arctic Octa (live) | "2 Person" → group, foldable, photo |
+| NEW | SS oval tub, ARMOS-O | Arctic Steel (live) | ARMOS-O photo; keep name (sheet's "Arctic Tub" is taken) |
+| NEW | Drum (steel) + Drum (wood) | Arctic Barrel (live) | Photos for both finishes (assumed: the two "NEW" lines the owner listed above Cryo Cube) |
+| CD-04 NEW | Cryo Cube, GUO, curved | Arctic Cube (live) | Photos, specs from folder. Sheet gives it code CD-04 (Arctic Zero's old code); codes aren't shown on the site |
+| NEW | Lounge SL, Hightop "cute" chair | Serene Lounge Lite (live) | Photo + spec sheet |
+| NEW | Lounge 360, Medior | Serene 360 Swivel (live) | Photos |
+| NEW | HIGHTOP compression, removable lining | PulseWave Restore (live) | Name question (Q1); mention removable lining |
+| NEW | Thrum mini, 5 attachments (Healthpal) | Thrum Mini (live) | Photos when folder arrives |
+| NEW | Thrum mini sonic (MSTAR) | Thrum Mini Sonic (live) | Photos when folder arrives |
+| LS-10-NEW | Luma Mask Duo | Luma Mask Duo (live) | New images and specs from folder |
+
+New products from round 1 that are **not** in this list, so they get archived: Arctic Pod, Serene Classic.
+
+**Owner answers (2026-11-21):** HIGHTOP unit is named **PulseWave Recover**; PulseWave Max stays live; AIRCORE D
+(octagon) = 56,595, so AIRCORE S (rectangle) = 36,456; no prices for Halo 2A/2B/4A; Halo specs come from the
+downloaded catalogue images (`~/Downloads/PRODUCT IMAGES/SAUNA`); cold plunge specs later.
+
+### Open questions for the client (answered above, kept for reference)
+
+1. **HIGHTOP recovery system:** keep our name "PulseWave Restore", or use "PulseWave Recover"?
+2. **PulseWave Max:** column R says HOLD and there's no price, but the row isn't struck. Keep live? (Kept for now.)
+3. **AIRCORE:** both notes say "white oval tub in folder", and both rows list 36,456 / 56,595. Which photos and
+   which price go with the rectangle and the octagon?
+4. **Halo 2A / 2B / 4A:** spec sheets instead of reading specs off images? Prices for 2A and 4A?
+5. Combo swaps above OK?
+
+### Build steps (round 2)
+
+- [x] 1. Status: archive Arctic Pod, Serene Classic, Luma Shell, Luma Shell 2 (`hiddenProductIds`); redirects
+  in `next.config.ts` (new four, plus repoint `cryo-mini-cryome` → Arctic Cube and `comfort-sl-massage-chair`
+  → Serene Lounge Lite so no redirect points at an archived page); combo swaps and `P` map; knock-on clean-up
+  (spotlight, details related-lists, solutions/industries, MEDIA_NEEDED); grep for the four ids.
+- [x] 2. Copy: Arctic Oval renamed **Arctic Flex** (`arctic-flex-foldable-cold-plunge`, rectangle, foldable), Octa
+  is group + foldable, Barrel copy already covered both finishes. HIGHTOP unit renamed **PulseWave Recover** and moved
+  to `/products/pulsewave-recover-air-compression-recovery-system`; the archived DJ M2001 model's id became
+  `pulsewave-recover-dj-m2001-air-compression-recovery-system`. Old addresses 301 to the new ones.
+- [x] 3. Added Halo 2A (FBG-281), Halo 2B (MSTAR 2-seater, real photos) and Halo 4A (FRB-4T3); 2A and 4A on the
+  placeholder frame. Specs from the catalogue pages and price sheet.
+- [ ] 4. Photos for the new-product list: download Drive links into an untrusted-files folder, check for other
+  brands' logos, 4:3 WebP, wire in.
+- [x] 5. Specs from folders/images: Halo 2A/2B/4A added; Halo 1A, Arctic Cube and Serene Lounge Lite already match
+  their folders; Luma Mask Duo rewritten to the new 3D copper mask set (540 LEDs, 4 wavelengths, rechargeable), same
+  web address. Cold plunge specs: later, per the owner. Its photos still show the old model, so they wait for step 4.
+- [ ] 6. Build passes; Supabase re-seeded (`--force --products-only`, 82 rows) and the orphan rows
+  `arctic-oval-cold-plunge` and `pulsewave-restore-…` set to draft (2026-11-21); changelog entries written.
+  **Commit and push wait for the photos (owner, 2026-11-21).** Re-seed again after the photos go in.
+- [x] 7. Blog (2026-11-21): four light posts rewritten in Supabase and in `data/blog-posts` (Mask Duo specs, archived
+  Luma Stand/Tower/Spot/Panel/Dome/Shell/Shell 2 swapped for live products). Pre-edit copies in the session scratchpad.
+  Live pages hadn't refreshed: the local `REVALIDATE_SECRET` doesn't match production, and the webhook may not be set up.
+- [ ] 8. Thirteen other posts still mention products archived in round 1 (wheelchairs, Oxy 1/2, Oxa Mini, PulseWave
+  Pro 6/Glow/Ease/5/4 Direct, Serene Lounge/360/Comfort, Arctic Zero, Arctic Fold, Luma Tower/Panel/Spot/Stand).
+
+Steps 1–3 can go now; 4–5 need the Drive files (I can download them through the Drive connector).

@@ -38,9 +38,9 @@ export const LIGHT_POSTS: BlogInput[] = [
         heading: "The main formats at a glance",
         content: [
           `• **Face and neck masks:** wearable and personal. See ${L("masks", "our LED face mask guide")}.`,
-          `• **Panels and lamps:** target an area or the whole body from a stand or wall. The ${P("lumaPanel", "Luma Panel")} and ${P("lumaSpot", "Luma Spot")} are examples.`,
-          `• **Stands:** taller devices that cover more of the body, like the ${P("lumaStand1", "Luma Stand")} (12,312 LEDs, four wavelengths) and ${P("lumaTower", "Luma Tower")} (320 LEDs on wheels).`,
-          `• **Beds and chambers:** full-body formats for studios and clinics, such as the ${P("lumaCocoon1", "Luma Cocoon")} bed and ${P("lumaDome", "Luma Dome")} chamber.`,
+          `• **Panels and portable stands:** target an area or the whole body from a small stand. The ${P("lumaGo500", "Luma Go")} range is an example, in three sizes from 100 to 300 LEDs.`,
+          `• **Stands:** taller devices that cover more of the body, like the ${P("lumaStand2", "Luma Stand Pro")} (9,600 LEDs, five wavelengths).`,
+          `• **Beds:** full-body formats for studios and clinics, such as the ${P("lumaCocoon1", "Luma Cocoon")} and ${P("lumaCocoon2", "Luma Cocoon Pro")} beds.`,
           `• **Handhelds:** targeted devices for specific areas. See ${L("handheld", "handheld red light and laser devices")}.`,
           `We compare the large formats head-to-head in ${L("lightFormat", "red light bed vs panel vs stand")}.`,
         ],
@@ -75,9 +75,9 @@ export const LIGHT_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("lumaStand1", "Full-body stand with four wavelengths and 12,312 LEDs."),
-      eq("lumaPanel", "Height-adjustable panel with separate red and infrared control."),
-      eq("maskDuo", "Wearable face and neck mask with seven colour modes."),
+      eq("lumaStand2", "Full-body stand with five wavelengths, 9,600 LEDs and independent wavelength control."),
+      eq("lumaGo500", "Portable stand with 100 LEDs at 660 nm and 850 nm."),
+      eq("maskDuo", "Rechargeable face and neck mask set with 540 LEDs and four wavelengths."),
     ],
   },
 
@@ -113,8 +113,8 @@ export const LIGHT_POSTS: BlogInput[] = [
         id: "silicone-or-hard-shell",
         heading: "Silicone or hard shell?",
         content: [
-          `**Silicone masks** flex to the contours of your face and feel comfortable against the skin. The ${P("maskDuo", "Luma Mask Duo")} is a silicone mask with a matching neck piece: 105 LEDs for the face and 114 for the neck, across seven colour modes.`,
-          `**Hard-shell masks** hold their shape and wipe clean easily, with a more structured fit. The ${P("shell", "Luma Shell")} has 50 high-output LEDs and seven modes in an ABS shell. The ${P("shell2", "Luma Shell 2")} steps up to 78 LEDs and seven modes, with wavelengths from 390 to 630 nm plus white light and a rechargeable 800 mAh battery.`,
+          `**Silicone masks** flex to the contours of your face and feel soft against the skin, which suits people who want the gentlest possible fit.`,
+          `**Hard-shell and sculpted masks** hold their shape, so the LEDs stay at an even distance from the skin, and they wipe clean easily. The ${P("maskDuo", "Luma Mask Duo")} is a sculpted 3D face mask with an open eye window and an adjustable strap, plus a matching neck panel: 328 LEDs on the face and 212 on the neck, 540 in total.`,
         ],
         callout: {
           type: "tip",
@@ -123,9 +123,9 @@ export const LIGHT_POSTS: BlogInput[] = [
       },
       {
         id: "modes-and-colours",
-        heading: "Do you need seven colours?",
+        heading: "Do you need lots of colours?",
         content: [
-          `Probably not on day one. Red is the one most people start with, and near-infrared adds a different type of warmth. Other colours are a bonus to explore. What matters more is a clear timer, a comfortable fit and a mask that stays cool.`,
+          `Probably not on day one. Red is the one most people start with, and near-infrared adds a different type of warmth. Other colours are a bonus to explore. The Luma Mask Duo, for example, keeps to four: green 525 nm, yellow 590 nm, red 660 nm and near-infrared 850 nm. What matters more is a clear timer, a comfortable fit and a mask that stays cool.`,
           `For the science of what different wavelengths do, our ${L("wavelengths", "wavelengths explainer")} will help you read the spec sheet with confidence.`,
         ],
       },
@@ -146,9 +146,9 @@ export const LIGHT_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("maskDuo", "Silicone face and neck mask with 219 LEDs and seven colour modes."),
-      eq("shell2", "Hard-shell mask with 78 LEDs, 390–630 nm plus white light, rechargeable."),
-      eq("shell", "Hard-shell mask with 50 high-output LEDs and seven modes."),
+      eq("maskDuo", "Sculpted 3D face mask and neck panel: 540 LEDs, four wavelengths, rechargeable."),
+      eq("beamCrown", "Wearable laser cap with 200 laser diodes at 650 nm."),
+      eq("lumaGo500", "Portable stand with 100 LEDs at 660 nm and 850 nm, for face and body."),
     ],
   },
 
@@ -181,9 +181,9 @@ export const LIGHT_POSTS: BlogInput[] = [
       },
       {
         id: "beds",
-        heading: "Beds and chambers: the full experience",
+        heading: "Beds: the full experience",
         content: [
-          `Lying down in a full-body bed wraps you in light from above (and sometimes below), so you get a complete session in one go. The ${P("lumaCocoon1", "Luma Cocoon")} is a clamshell bed with 21,600 LEDs, a control tablet and Bluetooth music. The ${P("lumaCocoon2", "Luma Cocoon Pro")} adds PEMF with 41,600 LEDs, while the ${P("lumaDome", "Luma Dome")} is a walk-in chamber.`,
+          `Lying down in a full-body bed wraps you in light from above (and sometimes below), so you get a complete session in one go. The ${P("lumaCocoon1", "Luma Cocoon")} is a clamshell bed with 21,600 LEDs, a control tablet and Bluetooth music, and the ${P("lumaCocoon2", "Luma Cocoon Pro")} adds PEMF with 41,600 LEDs.`,
           `These are the premium choice for studios, spas and clinics: a signature service that feels special and runs on a timer. The trade-offs are price, footprint and power. Plan the room accordingly using lessons from ${L("lounge", "our recovery lounge guide")}.`,
         ],
       },
@@ -191,7 +191,7 @@ export const LIGHT_POSTS: BlogInput[] = [
         id: "stands",
         heading: "Stands: tall, mobile and flexible",
         content: [
-          `A stand puts a tall panel in front of you and covers most of the body. The ${P("lumaStand1", "Luma Stand")} has 12,312 LEDs across four wavelengths, and the ${P("lumaStand2", "Luma Stand Pro")} adds the 810 nm band with independent wavelength control. The ${P("lumaTower", "Luma Tower")} is a tall, mobile stand with 320 LEDs.`,
+          `A stand puts a tall panel in front of you and covers most of the body. The ${P("lumaStand2", "Luma Stand Pro")} has 9,600 LEDs across five wavelengths, with independent wavelength control and preset protocols. For something you can move between rooms, the ${P("lumaGo1500", "Luma Go 1500")} is a portable stand with 300 LEDs.`,
           `Stands suit venues that do not have room for a bed, or those who want to move the device between treatment rooms.`,
         ],
         callout: {
@@ -203,7 +203,7 @@ export const LIGHT_POSTS: BlogInput[] = [
         id: "panels",
         heading: "Panels: affordable and targeted",
         content: [
-          `Panels are the entry point. The ${P("lumaPanel", "Luma Panel")} has 75 dual-chip LEDs with separate red and infrared control and 10 Hz and 40 Hz pulse modes, on a height-adjustable stand. Smaller options like the ${P("lumaSpot", "Luma Spot")} and the ${P("lumaGo500", "Luma Go")} range suit specific areas and home use.`,
+          `Panels and small stands are the entry point. The ${P("lumaGo500", "Luma Go")} range comes in three sizes, with 100, 200 or 300 LEDs at 660 nm red and 850 nm near-infrared and sessions of 1 to 20 minutes. For a flexible format that wraps around the body, the ${P("auroraWrap", "Aurora Wrap")} blanket has 2,240 LEDs.`,
           `A panel covers less area, so sessions focus on one part of the body at a time, but the cost and space savings are significant.`,
         ],
       },
@@ -221,7 +221,7 @@ export const LIGHT_POSTS: BlogInput[] = [
     relatedEquipment: [
       eq("lumaCocoon1", "Clamshell bed with 21,600 LEDs, a control tablet and Bluetooth music."),
       eq("lumaStand2", "Full-body stand with independent wavelength control and presets."),
-      eq("lumaPanel", "Affordable, height-adjustable panel for targeted use."),
+      eq("lumaGo1000", "Portable stand with 200 LEDs at 660 nm and 850 nm, for targeted use."),
     ],
   },
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { brand } from "@/data/home";
 import { AboutHero } from "@/components/about/about-hero";
 import { AboutStory } from "@/components/about/about-story";
+import { AboutFounder } from "@/components/about/about-founder";
 import { AboutPillars } from "@/components/about/about-pillars";
 import { AboutEcosystem } from "@/components/about/about-ecosystem";
 import { AboutMethodology } from "@/components/about/about-methodology";
@@ -45,6 +46,11 @@ const aboutJsonLd = {
         name: brand.name,
         url: SITE_URL,
         logo: `${SITE_URL}/logo-horizontal.png`,
+        founder: {
+          "@type": "Person",
+          name: aboutData.founder.name,
+          jobTitle: "Founder & CEO",
+        },
       },
     },
     {
@@ -66,6 +72,7 @@ export default function AboutPage() {
         <AmbientBackground className="-z-10" />
         <AboutHero />
         <AboutStory />
+        <AboutFounder />
         <AboutPillars />
         <AboutEcosystem />
         <AboutMethodology />

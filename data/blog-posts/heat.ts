@@ -39,7 +39,7 @@ export const HEAT_POSTS: BlogInput[] = [
         id: "pick-a-size",
         heading: "Pick a size you will actually use",
         content: [
-          `Our ${CATALOGUE("infrared sauna range")} comes in one-, two- and three-person cabins. The ${P("halo1", "Halo 1")} is a compact 90 × 90 cm cabin that suits a single user in a bedroom, a home gym or a physio room. The ${P("halo2", "Halo 2")} (120 × 105 cm) is the sweet spot for couples and small studios. The ${P("halo3", "Halo 3")} (150 × 120 cm) is built for groups and busy commercial rooms.`,
+          `Our ${CATALOGUE("infrared sauna range")} comes in one-, two- and three-person cabins. The ${P("halo1", "Halo 1")} is a compact 90 × 90 cm cabin that suits a single user in a bedroom, a home gym or a physio room. The ${P("halo2", "Halo 2")} (120 × 90 cm) is the sweet spot for couples and small studios. The ${P("halo3", "Halo 3")} (150 × 120 cm) is built for groups and busy commercial rooms.`,
           `Buyers tend to under-buy on size and regret it. If two people might ever want to sit together, go for the two-person cabin. It also gives a solo user room to stretch out and sit comfortably, which affects how often the sauna gets used. We go through the numbers in more detail in ${L("saunaInstall", "our sizing, power and installation guide")}.`,
         ],
         callout: {
@@ -52,7 +52,7 @@ export const HEAT_POSTS: BlogInput[] = [
         heading: "Heater type: the choice brochures skip over",
         content: [
           `Infrared saunas are not all the same inside. Carbon panels give a broad, even, gentle warmth. Ceramic tubes heat faster and feel more intense. Full-spectrum setups add near-infrared on top of far-infrared. Each suits a different person.`,
-          `The ${P("haloHybrid2", "Halo Hybrid 2")} and ${P("haloHybrid3", "Halo Hybrid 3")} combine carbon panels with ceramic heaters for people who like a stronger, faster heat. The standard Halo range leans into full-spectrum. We unpack this properly in ${L("saunaHeaters", "full-spectrum vs carbon vs ceramic heaters")}, and if you want the physics behind it, read ${L("saunaWorks", "how infrared saunas actually work")}.`,
+          `The ${P("haloHybrid2", "Halo Hybrid 2")} combines carbon panels with ceramic heaters for people who like a stronger, faster heat. The standard Halo range leans into full-spectrum. We unpack this properly in ${L("saunaHeaters", "full-spectrum vs carbon vs ceramic heaters")}, and if you want the physics behind it, read ${L("saunaWorks", "how infrared saunas actually work")}.`,
         ],
       },
       {
@@ -87,7 +87,7 @@ export const HEAT_POSTS: BlogInput[] = [
     relatedEquipment: [
       eq("halo2", "Our best all-rounder: two-person full-spectrum cabin for couples, small studios and home spas."),
       eq("halo1", "A compact single-person cabin when floor space is tight."),
-      eq("haloHybrid3", "Carbon plus ceramic heating in a roomy three-person cabin for groups."),
+      eq("halo3", "Full-spectrum heating in a roomy three-person cabin for groups."),
     ],
   },
 
@@ -152,7 +152,7 @@ export const HEAT_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("halo2", "Full-spectrum heating for two people, with tourmaline floor and oxygen ionizer."),
+      eq("halo2", "Infrared heating panels, a red light heating tube and a red light therapy panel, for two people."),
       eq("halo1", "The same full-spectrum approach in a compact single-person footprint."),
     ],
   },
@@ -205,8 +205,8 @@ export const HEAT_POSTS: BlogInput[] = [
         id: "full-spectrum-and-hybrid",
         heading: "Full-spectrum and hybrid: the best of both?",
         content: [
-          `Full-spectrum cabins use quartz-style heaters to add near-infrared alongside the far-infrared. Our ${P("halo2", "Halo 2")} and ${P("halo3", "Halo 3")} take this approach, which many users describe as a brighter, more enveloping warmth.`,
-          `Hybrid cabins take a different route: carbon panels for wide, gentle coverage plus ceramic heaters for faster, stronger heat. The ${P("haloHybrid2", "Halo Hybrid 2")} (two people) and ${P("haloHybrid3", "Halo Hybrid 3")} (three people) are built this way, which is handy when users have different heat preferences.`,
+          `Full-spectrum cabins use quartz-style heaters to add near-infrared alongside the far-infrared. Our ${P("halo1", "Halo 1")} and ${P("halo3", "Halo 3")} take this approach, which many users describe as a brighter, more enveloping warmth.`,
+          `Hybrid cabins take a different route: carbon panels for wide, gentle coverage plus ceramic heaters for faster, stronger heat. The two-person ${P("haloHybrid2", "Halo Hybrid 2")} is built this way, which is handy when users have different heat preferences.`,
         ],
         callout: {
           type: "tip",
@@ -257,7 +257,7 @@ export const HEAT_POSTS: BlogInput[] = [
         content: [
           `Here is what our cabins ask of your room, taken from the catalogue.`,
           `• ${P("halo1", "Halo 1")}: 90 × 90 × 190 cm, around 1,350 W, one person`,
-          `• ${P("halo2", "Halo 2")}: 120 × 105 × 190 cm, around 1,750 W, two people`,
+          `• ${P("halo2", "Halo 2")}: 120 × 90 × 190 cm, around 1,890 W, two people`,
           `• ${P("halo3", "Halo 3")}: 150 × 120 × 190 cm, around 2,100 W, three people`,
           `Add roughly 60 cm in front for opening the door and getting in and out comfortably. If you plan to place a cold plunge nearby for ${L("contrast", "contrast therapy")}, sketch both on the same plan.`,
         ],
@@ -336,7 +336,7 @@ export const HEAT_POSTS: BlogInput[] = [
           `• **Space:** a blanket folds away. Perfect for a flat or a shared home.`,
           `• **Price:** a blanket costs a fraction of a cabin.`,
           `• **Warm-up:** heat arrives quickly, and you can lie down and switch off.`,
-          `• **Features:** the ${P("emberWrap", "Ember Wrap")} is a 5-in-1 far-infrared dome blanket with three heat zones, red light, PEMF, terahertz and negative-ion stones, with temperatures up to 90 °C. The ${P("auroraWrap", "Aurora Wrap")} focuses on red light: 2,240 LEDs at 660 nm and 850 nm over a 180 × 180 cm surface.`,
+          `• **Features:** the ${P("emberWrap", "Ember Wrap")} is a zip-up far-infrared sauna blanket with low-EMF carbon-fibre heating, 25–80 °C and a 5–60 minute timer. The ${P("auroraWrap", "Aurora Wrap")} focuses on red light: 2,240 LEDs at 660 nm and 850 nm over a 180 × 180 cm surface.`,
         ],
       },
       {
@@ -361,7 +361,7 @@ export const HEAT_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("emberWrap", "5-in-1 far-infrared blanket with three heat zones and negative-ion stones."),
+      eq("emberWrap", "Zip-up far-infrared sauna blanket, 25–80 °C."),
       eq("auroraWrap", "Full-body flexible red light blanket, 660 nm and 850 nm."),
       eq("halo2", "The cabin upgrade when you are ready for the full ritual."),
     ],
@@ -433,7 +433,7 @@ export const HEAT_POSTS: BlogInput[] = [
       },
     ],
     relatedEquipment: [
-      eq("halo2", "Two-person cabin with Bluetooth sound and chromotherapy lighting for a shared routine."),
+      eq("halo2", "Two-person cabin with Bluetooth sound and a red light therapy panel for a shared routine."),
     ],
   },
 ];

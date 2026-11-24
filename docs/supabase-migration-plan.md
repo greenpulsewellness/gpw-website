@@ -38,7 +38,7 @@ steps are in [Cutover runbook](#cutover-runbook).
 - Remaining: dashboard steps in the [go-live checklist](#cutover-runbook).
 
 Why now: the GreenPulse Blog Programme (about 30 articles a month, scheduled one per day) writes drafts
-straight into `content.blog_posts` with a future `published_at`, the same pattern as the ZaneProEd pipeline.
+straight into `content.blog_posts` with a future `published_at`, so each article goes live on its scheduled day.
 
 ## 1. Decisions so far
 

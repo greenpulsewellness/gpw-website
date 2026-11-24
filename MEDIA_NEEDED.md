@@ -96,7 +96,7 @@ All: **4:5 image**, real interiors fitted with equipment (no people required).
 
 ## 10. Catalogue refresh (Nov 2026): product photos needed
 
-These products are live on the site. Nine still show the placeholder frame; four use interim supplier photos (marked below). Photos come from Arsheen. Supplier photos showing other brands' logos (ICEWOLF, V7-Asia-Pacific, Medior posters, Sawaking towel) must not be used.
+These products are live on the site. Nine still show the placeholder frame; five use interim supplier photos (marked below). Photos come from Arsheen. Supplier photos showing other brands' logos (ICEWOLF, V7-Asia-Pacific, Medior posters, Sawaking towel) must not be used.
 
 **Format:** WebP, **4:3**, long edge 2048px, product on a neutral backdrop. For each product, save three
 shots in `/public/GreenPulse/<folder>/` named `<folder>-1-front.webp`, `<folder>-2-side.webp` and
@@ -107,30 +107,41 @@ Run `npm run optimize:images` before committing.
 
 | Slot id | Folder | Product |
 |---|---|---|
-| `product-halo-1a-infrared-sauna-single-full-spectrum` | `/public/GreenPulse/halo-1a/` | Halo 1A Infrared Sauna (Single Person) — **interim supplier photo live (Nov 2026); studio shots still wanted** |
-| `product-arctic-oval-cold-plunge` | `/public/GreenPulse/arctic-oval/` | Arctic Oval Cold Plunge |
-| `product-arctic-octa-cold-plunge` | `/public/GreenPulse/arctic-octa/` | Arctic Octa Cold Plunge |
-| `product-arctic-steel-stainless-steel-cold-plunge-tub` | `/public/GreenPulse/arctic-steel/` | Arctic Steel Stainless Steel Cold Plunge Tub |
-| `product-arctic-barrel-cold-plunge-drum` | `/public/GreenPulse/arctic-barrel/` | Arctic Barrel Cold Plunge Drum |
+| `product-halo-1a-infrared-sauna-single-full-spectrum` | `/public/GreenPulse/halo-1a/` | Halo 1A Infrared Sauna (Single Person) — **room photo from client + supplier interior live (Nov 2026); studio shots still wanted** |
+| `product-halo-2a-infrared-sauna-2-person-full-spectrum` | `/public/GreenPulse/halo-2a/` | Halo 2A Infrared Sauna (2 Person, FBG-281) — **room photo from client live (Nov 2026); studio shots still wanted** |
+| `product-halo-2b-infrared-sauna-2-person-black` | `/public/GreenPulse/halo-2b/` | Halo 2B Infrared Sauna (2 Person, black) — **interim supplier photos live (Nov 2026, front/side/interior); studio shots still wanted** |
+| `product-halo-4a-infrared-sauna-4-person-black` | `/public/GreenPulse/halo-4a/` | Halo 4A Infrared Sauna (4 Person, FRB-4T3, black) — **room photo from client live (Nov 2026); studio shots still wanted** |
+| `product-arctic-flex-foldable-cold-plunge` | `/public/GreenPulse/arctic-flex/` | Arctic Flex Foldable Cold Plunge (rectangular, single) — **photo from client live (Nov 2026); studio shots still wanted** |
+| `product-arctic-octa-cold-plunge` | `/public/GreenPulse/arctic-octa/` | Arctic Octa Foldable Cold Plunge (octagonal, group) — **photo from client live (Nov 2026); studio shots still wanted** |
+| `product-arctic-steel-stainless-steel-cold-plunge-tub` | `/public/GreenPulse/arctic-steel/` | Arctic Steel Stainless Steel Cold Plunge Tub (Oval) — **photo from client live (Nov 2026); studio shots still wanted** |
+| `product-arctic-barrel-cold-plunge-drum` | `/public/GreenPulse/arctic-barrel/` | Arctic Barrel Wooden Cold Plunge Drum — **four supplier renders live (Nov 2026: front, side, top-angle, overhead; room photo removed at client request); real-use photo still wanted** |
+| `product-arctic-barrel-steel-cold-plunge-drum` | `/public/GreenPulse/arctic-barrel-steel/` | Arctic Barrel Steel Stainless Steel Cold Plunge Drum — **photo collage live (Nov 2026); studio shots still wanted** |
 | `product-arctic-cube-cryotherapy-chamber` | `/public/GreenPulse/arctic-cube/` | Arctic Cube Cryotherapy Chamber — **interim supplier photo live (Nov 2026); studio shots still wanted** |
-| `product-arctic-pod-mini-cryotherapy-chamber` | `/public/GreenPulse/arctic-pod/` | Arctic Pod Mini Cryotherapy Chamber |
-| `product-serene-classic-massage-chair` | `/public/GreenPulse/serene-classic/` | Serene Classic Massage Chair |
 | `product-serene-lounge-lite-massage-chair` | `/public/GreenPulse/serene-lounge-lite/` | Serene Lounge Lite Massage Chair — **interim supplier photo live (Nov 2026); studio shots still wanted** |
 | `product-serene-360-swivel-massage-chair` | `/public/GreenPulse/serene-360-swivel/` | Serene 360 Swivel Massage Chair — **interim supplier photo live (Nov 2026); studio shots still wanted** |
-| `product-pulsewave-restore-air-compression-recovery-system` | `/public/GreenPulse/pulsewave-restore/` | PulseWave Restore Compression System |
-| `product-thrum-mini-massage-gun` | `/public/GreenPulse/thrum-mini/` | Thrum Mini Massage Gun |
-| `product-thrum-mini-sonic-massage-gun` | `/public/GreenPulse/thrum-mini-sonic/` | Thrum Mini Sonic Massage Gun |
+| `product-pulsewave-recover-air-compression-recovery-system` | `/public/GreenPulse/pulsewave-recover-hightop/` | PulseWave Recover Compression System (HIGHTOP, removable lining) — **photo from client live (Nov 2026); studio shots still wanted** |
+| `product-thrum-mini-massage-gun` | `/public/GreenPulse/thrum-mini/` | Thrum Mini Massage Gun — **styled photo from client live (Nov 2026); studio shots still wanted** |
+| `product-thrum-mini-sonic-massage-gun` | `/public/GreenPulse/thrum-mini-sonic/` | Thrum Mini Sonic Facial Massager — **four supplier photos live (Nov 2026; supplier's logo removed); studio shots still wanted** |
+
+Archived in round 2 (21 Nov 2026), no photos needed: Arctic Pod, Serene Classic, Luma Shell, Luma Shell 2.
 
 **Replacement images** (the client's sheet says "change image from SGCROW"). Give the new files new names
 (e.g. `-v2`) so the old cached copies aren't served, then update the folder/slug in `data/home.ts`:
 
 | Slot id | Current folder | Product |
 |---|---|---|
-| `product-led-mask-gy-009` | `/public/GreenPulse/luma-mask-duo/` | Luma Mask Duo LED Face & Neck Mask |
-| `product-led-mask-gy-bmh` | `/public/GreenPulse/luma-shell/` | Luma Shell LED Face Mask (Hard Shell) |
+| `product-luma-mask-duo-led-face-neck-mask` | `/public/GreenPulse/luma-mask-duo/` | Luma Mask Duo 3D LED Face & Neck Mask Set — **interim supplier photos of the copper 3D set live (Nov 2026); studio shots and new banners (0, 4, 5 still show the old silicone model) wanted** |
 
 ---
 
 **Total:** 1 logo · 1 hero video · 4 solution stills + 4 hover loops · 8 product shots ·
 3 spotlight videos · 6 audience images · 1 experience video = **27 assets**
 (+ 9 video posters), plus the catalogue-refresh product photos in section 10.
+
+---
+
+# Media needed — About page
+
+| Slot | File | Notes |
+|---|---|---|
+| Founder portrait | `/public/media/about/arsheen-bukhari-portrait.jpg` | ✅ Supplied 2026-11-24 and live (1017×1280 black-and-white headshot). A higher-resolution copy (≥ 1600px long edge) would look sharper on large screens. |

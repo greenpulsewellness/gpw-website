@@ -17,7 +17,7 @@ Scope: read-only. No source code was modified. No secret values are printed; env
 
 | # | Finding | Detail |
 |---|---|---|
-| 1 | **Telegram bot token is committed to git** | `.env.example` is tracked and contains a populated `TELEGRAM_BOT_TOKEN` (token-shaped, 46 chars) and `TELEGRAM_CHAT_ID`. It is in commits `0796dee` and `cd281e9` (HEAD), and is identical to the value in `.env.local`. Remote `origin` is `github.com/anasaran05/gpw-website` (repo visibility not checked). The token was not tested. Treat it as exposed: revoke/regenerate it via BotFather, then replace the `.env.example` values with blanks. |
+| 1 | **Telegram bot token is committed to git** | `.env.example` is tracked and contains a populated `TELEGRAM_BOT_TOKEN` (token-shaped, 46 chars) and `TELEGRAM_CHAT_ID`. It is in commits `0796dee` and `cd281e9` (HEAD), and is identical to the value in `.env.local`. The GitHub repository it was pushed to was not checked for visibility. The token was not tested. Treat it as exposed: revoke/regenerate it via BotFather, then replace the `.env.example` values with blanks. |
 | 2 | **Supplier documents are served publicly** | `public/LIBRARY/` (177 MB, tracked in git) holds supplier email attachments, catalogues and a "BUSINESS DOCUMENTS" PDF: 13 PDF, 2 `.pages`, 2 MP4, 29 images. Anything under `public/` is reachable by URL. Also public: `public/GREENPULSE_MASTER_CONTEXT.md` and `GreenPulse_Combo_Master - Product_Names.csv`. |
 | 3 | **`/robots.txt` and `/llms.txt` return HTTP 500 in dev** | Both exist as a `public/` file and as an app route (`app/robots.ts`, `app/llms.txt/route.ts`). Next throws "conflicting public file and page file". `/llms-full.txt` has the same pairing. Production behaviour not verified (no build run). |
 | 4 | **Enquiry forms report success when delivery fails** | `solution-enquiry-modal.tsx` and `product-enquiry-drawer.tsx` call `setSubmitted(true)` before the fetch and never check `res.ok`. A 422/502 from the API still shows "submitted". |
@@ -298,7 +298,7 @@ Server-side flow in `app/api/enquiry/route.ts`:
 | Caching | Sanity fetches: `next.revalidate = 60` with tags `products` and `blog`, plus `useCdn: true`. On-demand invalidation through the webhook. `llms.txt` route sends `Cache-Control: public, max-age=3600, s-maxage=86400`. |
 | Cloudflare | No Cloudflare config in the repo. |
 | Domain | `https://greenpulsewellness.com` is hardcoded in `layout.tsx`, `sitemap.ts`, `robots.ts`, `llms*.txt` and the `next.config` image patterns. No domain notes in the repo. |
-| Git remote | `github.com/anasaran05/gpw-website`. |
+| Git remote | The GreenPulse Wellness GitHub repository. |
 
 ---
 
@@ -374,7 +374,7 @@ At audit time, 13 tracked files had uncommitted changes and `components/ui/loop-
 
 | Item | Value |
 |---|---|
-| Commits | **8**, one author (`zaneproed`) |
+| Commits | **8**, one author |
 | Date range | 2026-09-27 to 2026-10-18 (commits on 09-27 ×2, 09-28 ×2, 10-17 ×3, 10-18 ×1) |
 | Largest commit | `0796dee` (10-17): 322 files, +271,823 lines (bulk asset import) |
 | Commit messages | Mostly "updated files" (5 of 8) |

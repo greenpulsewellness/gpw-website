@@ -75,962 +75,275 @@ export const productDetails: Record<ProductId, ProductDetail> = {
   ...massageChairDetails,
   ...hbotDetails,
   ...newProductDetails,
-  "infrared-sauna-single-full-spectrum-mstar": {
-    id: "infrared-sauna-single-full-spectrum-mstar",
-    subtitle: "Single-Person Full Spectrum Far Infrared Sauna",
-    tagline: "Compact 90 × 90 cm personal recovery chamber built with hemlock, tourmaline-embedded carbon floor heat, and fresh-air oxygen ionization.",
+  "halo-1-infrared-sauna-single-full-spectrum": {
+    id: "halo-1-infrared-sauna-single-full-spectrum",
+    // Rewritten from the MSTAR catalogue p.4 (MS-011FS), Nov 2026. Earlier unsourced figures (EMF, warm-up time,
+    // amps, net weight, interior size, assembly time) and health claims were removed.
+    subtitle: "Single-Person Full Spectrum Infrared Sauna",
+    tagline: "A 90 × 90 cm hemlock cabin with full-spectrum and carbon heaters, a heated tourmaline floor and 7-colour star lights.",
     overview: [
-      "The Halo 1 is engineered for apartments, master bedroom corners, and dedicated treatment rooms where space is at a premium but you still want a proper commercial-grade sweat. Taking up just 90 × 90 cm of floor area and standing 190 cm tall, it gives you a complete personal thermal cabin without needing a dedicated sauna room or renovations.",
-      "The cabin is built from 100% natural kiln-dried Hemlock. Hemlock is a dense, straight-grained softwood that resists warping and splitting from humidity changes, stays cool to the touch on the outside, and has zero synthetic resins or chemical odors when warmed up. An 8 mm thick tempered safety glass door seals with a magnetic strip, keeping the interior warm while giving you a clean, clear view of your room.",
-      "Heating is delivered through a balanced combination of full-spectrum quartz heaters and carbon fiber wall panels, backed by a heated floor embedded with natural tourmaline stones. The quartz emitters provide fast surface warmth while the carbon panels surround your torso in long-wave far infrared heat. The tourmaline floor plates conduct soothing warmth directly into the soles of your bare feet, improving circulation from the ground up.",
-      "Drawing only 1350 Watts, the Halo 1 runs smoothly on any standard single-phase 220V–240V domestic wall socket. Inside, you get a clean digital LCD control panel, an oxygen ionizer that keeps the air fresh during heavy sweat sessions, dual stereo Bluetooth speakers, a reading light, and a 7-color ceiling starlight chromotherapy system."
+      "The Halo 1 is a one-person full-spectrum infrared sauna that fits in a 90 × 90 cm footprint and stands 190 cm tall, so it slips into a bedroom corner, home gym or small treatment room without building work.",
+      "The cabin is built from Canadian hemlock with an 8 mm tempered glass front. Warmth comes from full-spectrum heaters and carbon heaters with tourmaline stones, and the floor has its own carbon heaters with tourmaline stones to warm your feet.",
+      "An LCD control panel with USB and Bluetooth sets the session and plays music through double speakers. An oxygen ionizer, a reading lamp and 7-colour star lights complete the cabin. It draws 1350 W.",
     ],
     mechanismOfAction: {
-      heading: "Direct Cellular Hyperthermia & Tourmaline Mineral Ionization",
-      description: "Traditional saunas heat room air to 80°C–100°C, which can make breathing feel stifling. The Halo 1 works by emitting gentle radiant infrared wavelengths (7 to 14 microns) that travel straight into your body tissue up to 4 to 5 cm deep, inducing a heavy sweat at a comfortable 45°C to 65°C.",
+      heading: "Full-Spectrum Infrared Warmth",
+      description: "Full-spectrum and carbon heaters give off infrared warmth that the body absorbs directly, so you sweat at a lower, more comfortable air temperature than in a traditional sauna.",
       points: [
-        "Direct Radiant Heating: Far infrared rays vibrate water molecules inside your cells, raising your core temperature directly without requiring suffocating hot air.",
-        "Capillary Dilation: Gentle heat triggers immediate peripheral vasodilation, increasing blood flow to tight muscles, easing joint stiffness, and helping flush metabolic waste.",
-        "Cardiovascular Output: As blood vessels widen, your heart rate rises to between 100 and 120 bpm, giving you a mild, passive cardiovascular workout while you rest.",
-        "Plantar Tourmaline Stimulation: Warm tourmaline mineral stones set into the floor emit natural negative ions and gentle heat into the reflex points on the soles of your feet.",
-        "Continuous Oxygen Ionization: The onboard ionizer continuously removes airborne particles and stale odors, keeping the cabin air crisp, light, and easy to inhale."
-      ]
+        "Full-spectrum heaters and carbon heaters with tourmaline stones.",
+        "Heated floor with carbon heaters and tourmaline stones.",
+        "Oxygen ionizer for fresher cabin air.",
+      ],
     },
     features: [
-      {
-        title: "Full Spectrum & Carbon Heaters",
-        description: "Strategic combination of fast-acting quartz emitters and wide-surface carbon panels provides balanced 360° warmth with zero cold corners.",
-        iconName: "Flame"
-      },
-      {
-        title: "Heated Tourmaline Stone Floor",
-        description: "Embedded natural tourmaline stones warm your bare feet, stimulating foot reflex points and generating soothing negative ions.",
-        iconName: "Sparkles"
-      },
-      {
-        title: "8 mm Tempered Architectural Glass",
-        description: "Heavy-duty 8 mm tempered safety glass door with magnetic latch holds heat inside while giving the cabin an open, airy feel.",
-        iconName: "ShieldCheck"
-      },
-      {
-        title: "Fresh Air Oxygen Ionizer",
-        description: "Continuously purifies interior air with negative ions so the cabin stays breathable and fresh, even during intense 40-minute sessions.",
-        iconName: "Zap"
-      },
-      {
-        title: "7-Color Starlight Chromotherapy",
-        description: "Ceiling-mounted multi-color starlights let you choose soothing hues to match your mood, from calming blue to energizing amber.",
-        iconName: "Sun"
-      },
-      {
-        title: "Dual Speakers with Bluetooth & USB",
-        description: "Two built-in ceiling speakers connect directly to your phone via Bluetooth or USB for listening to podcasts, music, or guided audio.",
-        iconName: "Speaker"
-      },
-      {
-        title: "Solid Hemlock",
-        description: "Solid kiln-dried hemlock with tongue-and-groove joinery that resists splitting and releases no harsh chemical fumes when hot.",
-        iconName: "Trees"
-      },
-      {
-        title: "Digital LCD Control Console",
-        description: "Intuitive interior digital keypad lets you dial in your exact temperature (up to 65°C) and session timer without getting up.",
-        iconName: "Sliders"
-      }
+      { title: "Full Spectrum + Carbon Heaters", description: "Full-spectrum and carbon heaters with tourmaline stones.", iconName: "Flame" },
+      { title: "Heated Tourmaline Floor", description: "Floor carbon heaters with tourmaline stones.", iconName: "Sparkles" },
+      { title: "8 mm Tempered Glass", description: "A clear 8 mm tempered glass front.", iconName: "ShieldCheck" },
+      { title: "Oxygen Ionizer", description: "Keeps the cabin air feeling fresh.", iconName: "Zap" },
+      { title: "7-Colour Star Lights", description: "Ceiling star lights in seven colours, plus a reading lamp.", iconName: "Sun" },
+      { title: "LCD Control with Bluetooth", description: "LCD panel with USB and Bluetooth, double speakers.", iconName: "Sliders" },
     ],
     benefits: [
-      {
-        title: "Eases Tension & Mental Fatigue",
-        description: "Loosens tight shoulder and neck muscles while lowering stress hormone levels, helping your body shift into deep mental calm.",
-        metric: "Stress Relief"
-      },
-      {
-        title: "Deep, Restorative Sleep",
-        description: "A late-afternoon or evening sauna session raises your core temperature; the subsequent cooldown naturally triggers deeper sleep stages.",
-        metric: "Deeper REM"
-      },
-      {
-        title: "Sweat Detoxification",
-        description: "Heavy sweating opens pores and helps your body push out accumulated surface impurities, cosmetic residues, and environmental grime.",
-        metric: "Deep Pore Clean"
-      },
-      {
-        title: "Circulation & Blood Pressure Support",
-        description: "Expands blood vessels and promotes steady arterial blood flow throughout your limbs, supporting healthy resting blood pressure.",
-        metric: "Healthy Flow"
-      },
-      {
-        title: "Passive Cardiovascular Workout",
-        description: "Elevates heart rate and cardiac output to levels similar to a brisk walk, providing heart conditioning without joint strain.",
-        metric: "100–120 bpm HR"
-      },
-      {
-        title: "Immune Support & Congestion Relief",
-        description: "Mild core warming simulates your body's natural defense against seasonal bugs, while warm ionized air helps clear congested nasal passages.",
-        metric: "Immune Active"
-      },
-      {
-        title: "Healthy Skin & Sunburn Relief",
-        description: "Boosts blood circulation to the dermal layers, delivering nutrients that support skin tone, cellular repair, and soothe mild sunburn.",
-        metric: "Skin Radiance"
-      },
-      {
-        title: "Burns Calories While Seated",
-        description: "Your body uses significant metabolic energy sweating and regulating its temperature, burning between 200 and 400 calories in 35 minutes.",
-        metric: "Up to 400 kcal"
-      }
+      { title: "Fits a Small Room", description: "A full sauna in a 90 × 90 cm footprint.", metric: "90 × 90 cm" },
+      { title: "Relax & Unwind", description: "A calm, warm space with music and coloured light.", metric: "1 Person" },
     ],
     specGroups: [
       {
-        category: "Physical Dimensions & Build",
+        category: "Cabin",
         items: [
-          { label: "Capacity", value: "1 Person (Comfortable contoured hemlock bench)" },
-          { label: "Exterior Dimensions", value: "90 cm (L) × 90 cm (W) × 190 cm (H) / 35.4″ × 35.4″ × 74.8″" },
-          { label: "Interior Footprint", value: "82 cm (L) × 82 cm (W) × 178 cm (H)" },
-          { label: "Gross Weight (G.W)", value: "100 kg (Crated) / Net Weight: ~88 kg" },
-          { label: "Glass Construction", value: "8 mm Heavy Tempered Safety Glass with magnetic latch" },
-        ]
+          { label: "Capacity", value: "1 person" },
+          { label: "Dimensions (L × W × H)", value: "90 × 90 × 190 cm" },
+          { label: "Gross Weight", value: "100 kg" },
+          { label: "Wood", value: "Canadian hemlock" },
+          { label: "Glass", value: "8 mm tempered glass" },
+        ],
       },
       {
-        category: "Electrical & Heating System",
+        category: "Heating & Power",
         items: [
-          { label: "Catalog Model", value: "MS-011FS (Full Spectrum Infrared Sauna Room)" },
-          { label: "Power Consumption", value: "1350 Watts" },
-          { label: "Operating Voltage", value: "220–240 V AC / 50–60 Hz (~6.1 Amps)" },
-          { label: "Plug Requirement", value: "Standard domestic 10A / 16A 3-pin earthed wall socket" },
-          { label: "Heating Array", value: "Full-spectrum quartz heaters + carbon fiber wall panels" },
-          { label: "Floor System", value: "Under-floor carbon heaters with natural tourmaline stones" },
-          { label: "Operating Temperature", value: "20°C to 65°C (68°F to 149°F)" },
-          { label: "Warm-Up Time", value: "15 to 20 minutes to reach 50°C" },
-          { label: "EMF Rating", value: "Shielded low EMF (< 2.0 mG at seated position)" }
-        ]
+          { label: "Heaters", value: "Full-spectrum heaters and carbon heaters with tourmaline stones" },
+          { label: "Floor", value: "Carbon heaters with tourmaline stones" },
+          { label: "Power", value: "1350 W" },
+        ],
       },
       {
-        category: "Lighting, Controls & Audio",
+        category: "Controls & Comfort",
         items: [
-          { label: "Control Console", value: "Digital LCD panel with timer, temperature, and power settings" },
-          { label: "Air System", value: "Built-in negative ion oxygen ionizer" },
-          { label: "Chromotherapy", value: "7-color LED ceiling starlight system" },
-          { label: "Reading Light", value: "Warm interior reading lamp" },
-          { label: "Audio System", value: "Dual ceiling speakers with Bluetooth, USB, MP3, and FM radio" }
-        ]
+          { label: "Control", value: "LCD control panel with USB and Bluetooth" },
+          { label: "Audio", value: "Double speakers" },
+          { label: "Lighting", value: "Reading lamp, 7-colour star lights" },
+          { label: "Air", value: "Oxygen ionizer" },
+        ],
       },
-      {
-        category: "Assembly",
-        items: [
-          { label: "Assembly Type", value: "Modular tongue-and-groove buckle-latch system (approx. 45 min setup)" },
-        ]
-      }
     ],
-    whatsIncluded: [
-      "Prefabricated modular hemlock wall, floor, and roof panels with built-in heaters",
-      "8 mm heavy tempered safety glass door with pre-hung hardware and wooden handle",
-      "Floor heating panel embedded with natural tourmaline mineral stones",
-      "Full spectrum quartz and carbon heating elements with pre-wired harnesses",
-      "Internal digital LCD control console",
-      "Fresh air negative ion oxygen ionizer module",
-      "7-color ceiling starlight chromotherapy lighting package",
-      "Twin ceiling-mounted audio speakers with Bluetooth and USB receiver",
-      "Warm soft-white interior reading light",
-      "Assembly hardware pack, grounded power lead, and illustrated step-by-step setup guide"
-    ],
+    whatsIncluded: ["Halo 1 infrared sauna cabin", "LCD control panel", "User manual", "Assembly and testing by our team"],
     protocol: {
-      recommendedDuration: "25 to 40 minutes",
-      frequency: "3 to 5 sessions per week",
+      recommendedDuration: "15 to 30 minutes, or as advised",
+      frequency: "As advised by your wellness professional",
       preparation: [
-        "Drink 400 to 500 ml of fresh water or an electrolyte drink about 20 to 30 minutes before entering.",
-        "Turn the sauna on 15 minutes before use, setting the temperature to 45°C–50°C to let the cabin pre-heat.",
-        "Take a quick warm shower and dry off thoroughly; clean, dry skin sweats faster and more evenly.",
-        "Place a clean cotton towel over the bench and one under your feet to absorb perspiration."
+        "Preheat the cabin and drink water before your session.",
+        "Shower, dry off and place a towel on the bench.",
       ],
       protocolSteps: [
-        {
-          step: "Phase 1: Settle In (Minutes 0–10)",
-          instruction: "Step inside at 45°C. Sit back, rest your bare feet on the tourmaline floor stones, and breathe steadily as the radiant heat begins warming your tissues."
-        },
-        {
-          step: "Phase 2: Heavy Sweat (Minutes 10–30)",
-          instruction: "As your core temperature climbs, you will start sweating heavily. Adjust the LCD controller to 55°C–60°C if you prefer a deeper sweat. Keep the oxygen ionizer on for crisp air."
-        },
-        {
-          step: "Phase 3: Exit & Cool Down (Minutes 30–40)",
-          instruction: "Step out into a cool room, wrap yourself in a cotton robe or towel, and sit quietly for 10 minutes. Follow with a lukewarm shower and drink another 500 ml of water."
-        }
+        { step: "Settle", instruction: "Sit back and let the infrared warmth build gradually." },
+        { step: "Adjust", instruction: "Set the temperature and timer to a level that feels comfortable." },
+        { step: "Cool down", instruction: "Step out slowly, rest, rehydrate and shower." },
       ],
       contraindications: [
-        "Uncontrolled high blood pressure or serious heart conditions without your doctor's approval.",
-        "Pregnancy (thermal therapy should always be cleared by an obstetrician first).",
-        "Active fevers, viral infections, or acute joint inflammation (ice active sprains for the first 48 hours).",
-        "Alcohol consumption within 6 hours of use."
-      ]
+        "Infrared saunas are not suitable for everyone. Consult a medical professional first if you are pregnant, have a heart or blood-pressure condition, or take medication that affects heat tolerance, and avoid alcohol before use.",
+      ],
     },
     suitableEnvironments: [
-      {
-        type: "Apartments & Master Bedrooms",
-        description: "Compact 90 × 90 cm footprint fits into tight corners, walk-in closets, or bedroom alcoves without crowding."
-      },
-      {
-        type: "Home Gyms & Recovery Rooms",
-        description: "Provides a private daily post-workout heat session that plugs straight into a wall socket."
-      },
-      {
-        type: "Physiotherapy & Chiropractic Rooms",
-        description: "Warms and relaxes tight spinal muscles before hands-on physical therapy or adjustments."
-      },
-      {
-        type: "Boutique Fitness Studios",
-        description: "Individual post-workout thermal recovery add-on for personal training clients."
-      }
+      { type: "Apartments & Bedrooms", description: "A compact 90 × 90 cm cabin for a corner or alcove." },
+      { type: "Home Gyms & Recovery Rooms", description: "A private heat session after training." },
+      { type: "Physio & Wellness Studios", description: "A single-person warm-up or relaxation cabin." },
     ],
     faqs: [
-      {
-        question: "Can I run the Halo 1 on a standard household plug socket?",
-        answer: "Yes. The Halo 1 draws 1350 Watts, which equals roughly 6 Amps at 230V. It plugs directly into any standard domestic wall socket without needing three-phase power or a specialized electrician visit."
-      },
-      {
-        question: "What do the tourmaline stones on the floor do?",
-        answer: "Tourmaline is a natural crystalline mineral that produces negative ions and gentle radiant heat when warmed from below. Having them underfoot warms the soles of your feet directly, relaxes foot tendons, and keeps the cabin feeling refreshing."
-      },
-      {
-        question: "How does the heat feel compared to a traditional sauna?",
-        answer: "In a traditional Finnish sauna, the air is baked to 80°C–100°C with hot stones, which can feel scorching to breathe. The Halo 1 heats your body directly with infrared light at 45°C to 65°C, giving you a deep, heavy sweat in air that remains comfortable and easy to breathe."
-      },
-      {
-        question: "How do I clean and maintain the hemlock wood?",
-        answer: "Always place a dry cotton towel on the bench and floor to catch perspiration. After your session, wipe away any stray sweat drops with a dry cloth and leave the glass door open for 15 minutes. Wipe down once a month with a damp cloth and mild organic soap; never use bleach, varnish, or harsh chemicals on sauna wood."
-      },
-      {
-        question: "What is the function of the oxygen ionizer?",
-        answer: "Enclosed saunas can start to smell humid when you sweat heavily. The oxygen ionizer continuously emits negative ions that clear out dust, allergens, and odors, keeping the air inside feeling light, clean, and easy to inhale."
-      },
-      {
-        question: "How long does it take to assemble?",
-        answer: "The Halo 1 comes flat-packed in heavy protective crates. The pre-built walls, floor, and roof click together with a built-in buckle system. Two people can assemble the complete unit with a basic screwdriver in around 40 to 60 minutes."
-      }
+      { question: "How big is the Halo 1?", answer: "90 × 90 cm and 190 cm tall, with room for one person." },
+      { question: "How much power does the Halo 1 use?", answer: "It is rated at 1350 W. GreenPulse Wellness confirms the power point with you before delivery." },
+      { question: "Does the Halo 1 have a heated floor?", answer: "Yes. The floor has carbon heaters with tourmaline stones." },
+      { question: "How do I clean the hemlock wood?", answer: "Sit on a towel, wipe away sweat with a dry cloth after each session and leave the door open to air the cabin. Avoid bleach or harsh chemicals on the wood." },
     ],
-    relatedProductIds: ["infrared-sauna-double-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber", "pulsewave-pro-8-air-compression-recovery-system-8-chamber"]
+    relatedProductIds: ["halo-2-infrared-sauna-2-person-full-spectrum", "arctic-ring-round-cold-plunge", "arctic-cube-cryotherapy-chamber", "pulsewave-max-8-chamber-air-compression-recovery-system"]
   },
 
-  "infrared-sauna-double-full-spectrum-mstar": {
-    id: "infrared-sauna-double-full-spectrum-mstar",
-    subtitle: "Two-Person American Full Spectrum Infrared Sauna",
-    tagline: "Spacious 120 × 105 cm two-person cabin with American full-spectrum heating, tourmaline floor integration, and optional hemlock or red cedar.",
+  "halo-hybrid-2-infrared-sauna-2-person": {
+    id: "halo-hybrid-2-infrared-sauna-2-person",
+    // Rewritten from the MSTAR catalogue p.7 (MS-021L, red cedar ceramic with carbon panel heaters), Nov 2026.
+    // Earlier unsourced figures and health claims were removed; tourmaline and LED screen are optional per catalogue.
+    subtitle: "Two-Person Red Cedar Sauna with Ceramic & Carbon Heaters",
+    tagline: "A 120 × 105 cm red cedar cabin that combines ceramic heaters with carbon panels, with Bluetooth audio and an oxygen ionizer.",
     overview: [
-      "The Halo 2 is our most popular two-person far infrared sauna, engineered for private homes, wellness retreats, and commercial spa suites. With exterior dimensions of 120 cm wide, 105 cm deep, and 190 cm high, it provides generous, comfortable bench seating for two adults to sit side by side without feeling cramped.",
-      "Powered by an advanced 1750 W American full-spectrum heating system, the Halo 2 distributes near-, mid-, and far-infrared wavelengths evenly across your entire body. The radiant panels are placed along the backrest, front columns, side walls, and under the bench, ensuring complete 360-degree thermal coverage with minimal cold spots. It can be ordered in Hemlock or fragrant Western Red Cedar, both finished with a full-height 8 mm tempered glass front that maximizes natural light and spaciousness.",
-      "The floor is equipped with low-EMF carbon heating panels embedded with natural tourmaline stones. As the floor warms, the tourmaline crystals emit far-infrared energy directly into your feet, promoting healthy blood flow up through your lower limbs while generating negative ions that keep the cabin fresh.",
-      "Equipped with an interior digital control panel, integrated stereo sound system (Bluetooth, USB, MP3, and FM radio), oxygen ionizer, reading lamp, and a multi-color chromotherapy starlight ceiling, the Halo 2 delivers a completely self-contained recovery suite that runs reliably off a single standard 220V–240V power connection."
+      "The Halo Hybrid 2 is a two-person infrared sauna in red cedar that combines two heater types: ceramic heaters for focused warmth and carbon panels for broad, even warmth around the cabin.",
+      "It measures 120 × 105 cm and stands 190 cm tall, with an 8 mm tempered glass front. Inside are an oxygen ionizer, a reading lamp and a sound system with USB, MP3, FM radio and Bluetooth. It draws 1750 W.",
+      "Options include Canadian hemlock instead of red cedar, a digital or LED-screen control, tourmaline stones, and full-spectrum or magnesium-oxide heaters.",
     ],
     mechanismOfAction: {
-      heading: "Tri-Band Infrared Photobiomodulation & Whole-Body Thermal Shock",
-      description: "The American full-spectrum heating architecture emits across near-infrared (NIR: 0.8–1.5 µm), mid-infrared (MIR: 1.5–5.6 µm), and far-infrared (FIR: 5.6–14 µm) bands to target different depths of human tissue simultaneously.",
-      points: [
-        "Near-Infrared (NIR) Dermal Rejuvenation: The shortest wavelengths penetrate the epidermal and dermal layers, stimulating mitochondrial cytochrome c oxidase and supporting natural collagen production.",
-        "Mid-Infrared (MIR) Soft Tissue Relief: Mid-range waves penetrate vascular and muscular tissues, promoting vasodilation, easing tension, and encouraging temporary relief from chronic joint stiffness.",
-        "Far-Infrared (FIR) Core Hyperthermia: Long-wave far infrared vibrates cellular water molecules, driving deep core heat elevation and inducing a cleansing, toxin-clearing sweat at comfortable cabin temperatures.",
-        "Plantar Tourmaline Stone Conduction: Heated tourmaline stones underfoot transmit continuous warmth into the soles, relaxing tight plantar fascia and activating peripheral blood circulation.",
-        "Oxygen Ion Purification: The on-board ionizer actively cleanses the air, breaking down sweat odors and particulate matter so you breathe clean, oxygen-rich air for the full duration of your session."
-      ]
+      heading: "Ceramic + Carbon Infrared Warmth",
+      description: "Ceramic heaters give focused radiant warmth while carbon panels spread gentle infrared warmth across the cabin, so you sweat at a comfortable air temperature.",
+      points: ["Ceramic heaters for focused warmth.", "Carbon panels for even, all-round warmth.", "Oxygen ionizer for fresher cabin air."],
     },
     features: [
-      {
-        title: "American Full Spectrum Heating",
-        description: "Advanced multi-band infrared emitters targeting near, mid, and far infrared depths for comprehensive whole-body therapy.",
-        iconName: "Flame"
-      },
-      {
-        title: "Hemlock or Red Cedar",
-        description: "Available in responsibly chosen Hemlock or aromatic, rot-resistant Western Red Cedar with precision tongue-and-groove joinery.",
-        iconName: "Trees"
-      },
-      {
-        title: "8 mm Tempered Glass Front",
-        description: "Full-height architectural safety glass provides a bright, open aesthetic while keeping heat securely locked inside the cabin.",
-        iconName: "ShieldCheck"
-      },
-      {
-        title: "Heated Tourmaline Stone Floor",
-        description: "Floor-mounted carbon panels warm embedded tourmaline stones to gently heat the feet and generate therapeutic negative ions.",
-        iconName: "Sparkles"
-      },
-      {
-        title: "Oxygen Ionizer Air Purifier",
-        description: "Continuously filters and ionizes internal air, preventing stale humidity and keeping breathing effortless during intense sweating.",
-        iconName: "Zap"
-      },
-      {
-        title: "Full Multimedia Sound System",
-        description: "Twin high-fidelity ceiling speakers with Bluetooth, USB port, MP3 playback, and FM radio for listening to music or guided meditations.",
-        iconName: "Speaker"
-      },
-      {
-        title: "LED Chromotherapy Starlight System",
-        description: "7-color ceiling starlight matrix allows you to select customized color frequencies to stimulate relaxation, focus, or calm.",
-        iconName: "Sun"
-      },
-      {
-        title: "Digital LED Control Console",
-        description: "Intuitive digital keypad inside the cabin allows precise adjustment of target temperature, countdown timer, and lighting.",
-        iconName: "Sliders"
-      }
+      { title: "Ceramic + Carbon Heaters", description: "Two heater types in one cabin.", iconName: "Flame" },
+      { title: "Red Cedar Cabin", description: "Red cedar as shown; Canadian hemlock available.", iconName: "Trees" },
+      { title: "8 mm Tempered Glass", description: "A clear 8 mm tempered glass front.", iconName: "ShieldCheck" },
+      { title: "Bluetooth Audio", description: "USB, MP3, FM radio and Bluetooth.", iconName: "Speaker" },
+      { title: "Oxygen Ionizer", description: "Keeps the cabin air feeling fresh.", iconName: "Zap" },
     ],
     benefits: [
-      {
-        title: "Deep Detoxification & Weight Support",
-        description: "Heavy, profuse perspiration assists your body in expelling environmental toxins, heavy metal residues, and metabolic waste while burning 300–500 calories.",
-        metric: "300–500 kcal / session"
-      },
-      {
-        title: "Radiant, Youthful Skin",
-        description: "Increased capillary blood flow brings fresh nutrients and oxygen to the skin's surface, improving elasticity, tone, and overall texture.",
-        metric: "Promotes Collagen"
-      },
-      {
-        title: "Supports Cardiovascular Health",
-        description: "Thermal vasodilation lowers vascular resistance, elevates stroke volume, and gives your heart a gentle, non-strenuous workout.",
-        metric: "Lower Vascular Resistance"
-      },
-      {
-        title: "Eases Joint Pain & Stiffness",
-        description: "Penetrating infrared heat soothes arthritic aches, relaxes stiff spinal joints, and accelerates post-exercise muscular repair.",
-        metric: "Relieves Joint Discomfort"
-      },
-      {
-        title: "Promotes Systemic Circulation",
-        description: "Improves arterial and venous blood flow throughout the limbs, relieving heavy, tired legs and cold extremities.",
-        metric: "Improves Arterial Flow"
-      },
-      {
-        title: "Synergizes with Exercise & Therapies",
-        description: "Acts as a powerful primer before stretching or massage, and serves as an ideal thermal phase for hot-cold contrast plunge therapies.",
-        metric: "Contrast Ready"
-      },
-      {
-        title: "Stimulates Immune Defenses",
-        description: "Elevating your core body temperature creates an artificial fever response that stimulates white blood cell activity and natural immune resistance.",
-        metric: "Activates Immune Cells"
-      },
-      {
-        title: "Reduces Appearance of Cellulite",
-        description: "Deep subcutaneous heating and improved lymphatic microcirculation help smooth trapped fluid pockets and skin irregularities.",
-        metric: "Smooths Dermal Tissue"
-      }
+      { title: "Room for Two", description: "Share a session with a partner or client.", metric: "2 Persons" },
+      { title: "Two Kinds of Warmth", description: "Focused ceramic heat plus even carbon-panel warmth.", metric: "Hybrid" },
     ],
     specGroups: [
       {
-        category: "Dimensions & Capacity",
+        category: "Cabin",
         items: [
-          { label: "Capacity", value: "2 Persons (Full-width ergonomic contoured bench)" },
-          { label: "Exterior Dimensions", value: "120 cm (L) × 105 cm (W) × 190 cm (H) / 47.2″ × 41.3″ × 74.8″" },
-          { label: "Interior Clearance", value: "112 cm (L) × 97 cm (W) × 178 cm (H)" },
-          { label: "Gross Weight (G.W)", value: "130 kg (Crated) / Net Weight: ~115 kg" },
-          { label: "Glass Specifications", value: "8 mm Heavy Tempered Safety Glass" },
-          { label: "Timber Options", value: "Hemlock (Standard) / Western Red Cedar (Optional Upgrade)" }
-        ]
+          { label: "Capacity", value: "2 persons" },
+          { label: "Dimensions (L × W × H)", value: "120 × 105 × 190 cm" },
+          { label: "Gross Weight", value: "150 kg" },
+          { label: "Wood", value: "Red cedar (Canadian hemlock optional)" },
+          { label: "Glass", value: "8 mm tempered glass" },
+        ],
       },
       {
-        category: "Electrical & Heating System",
+        category: "Heating & Power",
         items: [
-          { label: "Catalog Model", value: "MS-021HC (American Full Spectrum Heater Far Infrared Sauna Room)" },
-          { label: "Power Consumption", value: "1750 Watts" },
-          { label: "Electrical Requirement", value: "220–240 V AC / 50–60 Hz (~7.6 Amps)" },
-          { label: "Plug Compatibility", value: "Standard 3-pin earthed 10A / 16A domestic plug" },
-          { label: "Heating Architecture", value: "American Full Spectrum Infrared Heaters + Low-EMF Carbon Panels" },
-          { label: "Optional Heaters", value: "Carbon panel, ceramic heater, or magnesium oxide iron heater configurations" },
-          { label: "Floor Integration", value: "Heated carbon floor with embedded natural tourmaline stones" },
-          { label: "Operating Temperature", value: "20°C to 65°C (68°F to 149°F)" },
-          { label: "Warm-Up Time", value: "15 to 20 minutes to reach 50°C" },
-          { label: "EMF Exposure", value: "Independently verified < 2.0 mG at seated body distance" }
-        ]
+          { label: "Heaters", value: "Ceramic heaters and carbon panels" },
+          { label: "Optional Heaters", value: "Full spectrum or magnesium-oxide heaters" },
+          { label: "Power", value: "1750 W" },
+        ],
       },
       {
-        category: "Controls, Lighting & Multimedia",
+        category: "Controls & Comfort",
         items: [
-          { label: "Control Interface", value: "Digital LED touch console with timer, temp presets, and light toggles" },
-          { label: "Air Purification", value: "Built-in negative ion oxygen generator" },
-          { label: "Lighting System", value: "7-color LED starlight ceiling array + warm interior reading lamp" },
-          { label: "Audio Entertainment", value: "Stereo ceiling speakers with Bluetooth, USB, MP3, and FM radio" }
-        ]
+          { label: "Control", value: "Digital control (LED screen control optional)" },
+          { label: "Audio", value: "USB, MP3, FM radio, Bluetooth" },
+          { label: "Lighting", value: "Reading lamp" },
+          { label: "Air", value: "Oxygen ionizer" },
+          { label: "Options", value: "Tourmaline stones" },
+        ],
       },
-      {
-        category: "Safety & Commercial Standards",
-        items: [
-          { label: "Assembly Architecture", value: "Modular tongue-and-groove panels with quick-snap locking buckles" },
-        ]
-      }
     ],
-    whatsIncluded: [
-      "Prefabricated modular wall, floor, and ceiling timber panels in Hemlock or Red Cedar",
-      "Full-height 8 mm tempered glass front door with safety magnetic latch and wooden grab handle",
-      "Pre-installed American full-spectrum infrared and carbon heater panels with insulated wiring",
-      "Tourmaline-embedded heated floor assembly",
-      "Digital interior LED control console with temperature sensor",
-      "Negative ion oxygen generator unit",
-      "7-color LED starlight chromotherapy ceiling system",
-      "Stereo ceiling speakers with integrated Bluetooth / USB / FM multimedia receiver",
-      "Warm soft-white reading lamp",
-      "Complete installation hardware pack, power cord, and illustrated user manual"
-    ],
+    whatsIncluded: ["Halo Hybrid 2 infrared sauna cabin", "Control panel", "User manual", "Assembly and testing by our team"],
     protocol: {
-      recommendedDuration: "30 to 45 minutes",
-      frequency: "3 to 5 sessions per week",
+      recommendedDuration: "15 to 30 minutes, or as advised",
+      frequency: "As advised by your wellness professional",
       preparation: [
-        "Hydrate with 500 ml of water mixed with mineral electrolytes 30 minutes before entering.",
-        "Power on the cabin 15 minutes before use, setting the thermostat to 50°C.",
-        "Place towels across the bench and floor to absorb sweat and protect the wood surfaces.",
-        "Wear lightweight cotton clothing or swimwear to maximize direct infrared exposure."
+        "Preheat the cabin and drink water before your session.",
+        "Shower, dry off and place a towel on the bench.",
       ],
       protocolSteps: [
-        {
-          step: "Phase 1: Pre-Heat & Acclimatization (Minutes 0–10)",
-          instruction: "Enter the cabin at 45°C–50°C. Sit back against the infrared panels with your feet resting on the tourmaline floor tiles. Relax and let your muscles warm."
-        },
-        {
-          step: "Phase 2: Full Sweat Activation (Minutes 10–35)",
-          instruction: "As the cabin reaches 55°C–60°C, your body begins a heavy, cleansing sweat. Deepen your breathing. The oxygen ionizer keeps the cabin air fresh and breathable."
-        },
-        {
-          step: "Phase 3: Cool-Down & Rehydration (Minutes 35–45)",
-          instruction: "Step out into a cool room, wrap yourself in a cotton robe, and let your body cool down naturally for 10 minutes before taking a warm or lukewarm shower."
-        }
+        { step: "Settle", instruction: "Sit back and let the infrared warmth build gradually." },
+        { step: "Adjust", instruction: "Set the temperature and timer to a level that feels comfortable." },
+        { step: "Cool down", instruction: "Step out slowly, rest, rehydrate and shower." },
       ],
       contraindications: [
-        "Severe uncontrolled hypertension or unstable cardiac conditions.",
-        "Pregnancy (always obtain medical clearance from your healthcare professional).",
-        "Acute fever or active infectious disease.",
-        "Alcohol consumption prior to or during the session.",
-        "Severe chronic kidney disease without specialist approval."
-      ]
+        "Infrared saunas are not suitable for everyone. Consult a medical professional first if you are pregnant, have a heart or blood-pressure condition, or take medication that affects heat tolerance, and avoid alcohol before use.",
+      ],
     },
     suitableEnvironments: [
-      {
-        type: "Luxury Private Residences",
-        description: "Perfect size for master bathrooms, home fitness suites, and dedicated recovery rooms for couples or solo users wanting extra space."
-      },
-      {
-        type: "Commercial Spas & Wellness Retreats",
-        description: "Premium turnkey cabin for day spas and hotel suites offering private guest recovery sessions."
-      },
-      {
-        type: "Sports Performance & Athletic Clubs",
-        description: "Dual-occupancy capacity enables rapid post-training recovery turnover for athletes."
-      },
-      {
-        type: "Longevity & Contrast Therapy Centers",
-        description: "Serves as the primary heat modality paired with a cold plunge tub for daily hot-cold therapy."
-      }
+      { type: "Private Residences", description: "A sauna for two in a spare room or home gym." },
+      { type: "Spas & Wellness Studios", description: "A warm red cedar cabin for couples or guests." },
+      { type: "Hotels & Serviced Apartments", description: "An in-suite wellness amenity." },
     ],
     faqs: [
-      {
-        question: "Can two adults sit comfortably in the Halo 2?",
-        answer: "Yes. With a width of 120 cm (nearly 4 feet) and depth of 105 cm, the full-width contoured bench provides plenty of shoulder and leg room for two adults to sit side by side comfortably."
-      },
-      {
-        question: "Does the 1750 W power consumption require special electrical work?",
-        answer: "No. At 1750 Watts on 220V–240V power, the Halo 2 draws under 8 Amps. It plugs directly into a standard 10A or 16A domestic earthed socket, so no expensive electrical rewiring or sub-panel upgrades are needed."
-      },
-      {
-        question: "What is the difference between Hemlock and Western Red Cedar?",
-        answer: "Hemlock is a durable, straight-grained, hypoallergenic timber with a light blonde color and virtually no natural aroma or resin. Western Red Cedar is richer in color, naturally aromatic, and possesses natural oils that make it exceptionally resistant to moisture and mold. Both perform beautifully in dry infrared saunas."
-      },
-      {
-        question: "How does the full-spectrum heating differ from regular far-infrared saunas?",
-        answer: "Standard far-infrared saunas only emit long-wave energy. The Halo 2 American full-spectrum system delivers near-infrared for skin collagen support, mid-infrared for joint and muscle relief, and far-infrared for deep core heating and heavy detoxification."
-      },
-      {
-        question: "How do the tourmaline stones on the floor benefit me?",
-        answer: "Tourmaline stones naturally generate negative ions and emit gentle radiant heat when warmed by the underlying carbon panels. Having them underfoot warms your feet directly, relaxes plantar tendons, and improves circulation from the ground up."
-      },
-      {
-        question: "How do I sanitize the cabin between different guests in a commercial setting?",
-        answer: "Always instruct guests to sit on towels. Between sessions, wipe the bench, door handle, and glass with an alcohol-free, non-toxic botanical sanitizer spray, and leave the door open for 5 to 10 minutes to allow the oxygen ionizer to refresh the air."
-      },
-      {
-        question: "Can I listen to my phone's music through the speakers?",
-        answer: "Yes. The built-in audio system features Bluetooth connectivity, allowing you to pair any smartphone or tablet in seconds to stream music, podcasts, or guided meditations through the dual ceiling speakers."
-      }
-    ],
-    relatedProductIds: ["infrared-sauna-single-full-spectrum-mstar", "infrared-sauna-group-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber"]
-  },
-
-  "infrared-sauna-double-combination-mstar": {
-    id: "infrared-sauna-double-combination-mstar",
-    subtitle: "Two-Person Red Cedar Ceramic & Carbon Hybrid Infrared Sauna",
-    tagline: "Dual-technology 120 × 105 cm sauna combining fast-acting ceramic tube heaters with wide-surface carbon panels in premium Western red cedar.",
-    overview: [
-      "The Halo Hybrid 2 combines two complementary infrared heating technologies inside a handcrafted red cedar cabin. While standard saunas rely entirely on either carbon panels or ceramic rods, the Hybrid 2 combines high-intensity ceramic emitters behind your back for focused, direct warmth with broad-spectrum carbon wall panels that envelop the entire cabin in consistent, gentle far-infrared heat.",
-      "Built from genuine kiln-dried Western Red Cedar (with Hemlock available on request), this model stands out with its rich reddish-brown wood grain, natural aromatic cedar scent, and inherent resistance to fungal moisture and warping. At 120 cm wide, 105 cm deep, and 190 cm high with a gross weight of 150 kg, it offers a solid, substantial feel with an 8 mm tempered glass door and side viewing glass.",
-      "The ceramic heaters heat up quickly, producing an intense, deeply penetrating radiant warmth that targets tight back and shoulder muscles within minutes of stepping in. Meanwhile, the surrounding carbon panel heaters ensure that the ambient temperature remains completely balanced without cold spots, drawing a total of 1750 Watts on standard 220V–240V power.",
-      "The cabin includes floor-mounted tourmaline stones for foot reflexology and negative ion emission, an oxygen ionizer for continuous fresh air, a digital LED control interface, reading lamp, and a complete multimedia sound system with Bluetooth, USB, MP3, and FM radio."
-    ],
-    mechanismOfAction: {
-      heading: "Dual-Emitter Infrared Convergence & High-Emissivity Heat",
-      description: "By pairing ceramic tube emitters with carbon fiber panels, the Hybrid 2 delivers both high-intensity concentrated radiant heat and expansive ambient far-infrared coverage.",
-      points: [
-        "Ceramic Focused Penetration: Ceramic tube heaters generate high-density infrared waves focused directly on the spinal column and lumbar region, helping loosen deep muscular knots.",
-        "Carbon Panoramic Coverage: Wide-surface carbon panels line the side and front walls, emitting uniform long-wave far-infrared (8 to 12 microns) that envelops the occupants from all angles.",
-        "Accelerated Thermal Elevation: The rapid heat-up time of ceramic emitters brings the cabin to sweating temperature faster, reducing pre-heat wait times.",
-        "Tourmaline Mineral Synergy: Floor tourmaline stones warm up from underneath to stimulate plantar reflexology zones and release soothing negative ions into the air.",
-        "Air Refresh via Ionization: The built-in oxygen ionizer neutralizes suspended particles and keeps the cedar-scented air crisp and comfortable throughout intense sessions."
-      ]
-    },
-    features: [
-      {
-        title: "Dual Ceramic & Carbon Heating",
-        description: "Combines high-penetration ceramic tubes behind the back with wide-area carbon wall panels for balanced, deep-tissue therapy.",
-        iconName: "Flame"
-      },
-      {
-        title: "Premium Western Red Cedar",
-        description: "Handcrafted from durable Western Red Cedar, known for its rich aroma, antimicrobial resistance, and longevity.",
-        iconName: "Trees"
-      },
-      {
-        title: "8 mm Tempered Architectural Glass",
-        description: "Heavy tempered safety glass door with clean magnetic closure provides thermal insulation and a modern aesthetic.",
-        iconName: "ShieldCheck"
-      },
-      {
-        title: "Tourmaline Stone Floor Integration",
-        description: "Embedded natural tourmaline stones warm the soles of your feet directly while continuously emitting beneficial negative ions.",
-        iconName: "Sparkles"
-      },
-      {
-        title: "Active Oxygen Ionizer",
-        description: "Cleanses and refreshes the internal cabin air, eliminating stale odors and keeping your breathing smooth and comfortable.",
-        iconName: "Zap"
-      },
-      {
-        title: "Integrated Multimedia Audio",
-        description: "Dual stereo ceiling speakers with Bluetooth, USB, MP3, and FM radio for listening to relaxing playlists or podcasts.",
-        iconName: "Speaker"
-      },
-      {
-        title: "Digital LED Control Interface",
-        description: "Simple, user-friendly interior digital console for setting target temperatures, countdown timers, and lighting modes.",
-        iconName: "Sliders"
-      },
-      {
-        title: "Interior Reading Lamp & Ambient Light",
-        description: "Warm, glare-free overhead reading light allows you to read comfortably while enjoying your infrared session.",
-        iconName: "Sun"
-      }
-    ],
-    benefits: [
-      {
-        title: "Detoxifies Body & Supports Weight Loss",
-        description: "Deep cellular sweating expels metabolic waste and environmental toxins while burning up to 400 calories in a single 35-minute session.",
-        metric: "Up to 400 kcal"
-      },
-      {
-        title: "Enhances Skin Radiance & Elasticity",
-        description: "Stimulates cutaneous microcirculation, unclogging pores and leaving your skin feeling noticeably smoother, softer, and refreshed.",
-        metric: "Improves Elasticity"
-      },
-      {
-        title: "Supports Heart Health & Circulation",
-        description: "Thermal vasodilation expands blood vessels, promoting healthy blood flow and supporting optimal cardiovascular response.",
-        metric: "Cardiovascular Support"
-      },
-      {
-        title: "Relieves Joint Pain & Chronic Stiffness",
-        description: "Direct radiant ceramic heat penetrates deep into spinal joints, lumbar muscles, and hip tendons, easing chronic tightness.",
-        metric: "Targeted Spinal Relief"
-      },
-      {
-        title: "Combats Daily Stress & Fatigue",
-        description: "Soothes an overactive central nervous system, helping you transition out of fight-or-flight into restorative parasympathetic rest.",
-        metric: "Stress Reduction"
-      },
-      {
-        title: "Synergizes with Workout Recovery",
-        description: "Accelerates muscle tissue recovery and flushes lactic acid following strenuous strength training, running, or athletic sports.",
-        metric: "Post-Workout Flush"
-      },
-      {
-        title: "Wakes Up & Strengthens Immune Defenses",
-        description: "Mild whole-body hyperthermia mimics the body's natural defense against pathogens, stimulating white blood cell production.",
-        metric: "Immune Defense"
-      }
-    ],
-    specGroups: [
-      {
-        category: "Dimensions & Capacity",
-        items: [
-          { label: "Capacity", value: "2 Persons" },
-          { label: "Exterior Dimensions", value: "120 cm (L) × 105 cm (W) × 190 cm (H) / 47.2″ × 41.3″ × 74.8″" },
-          { label: "Interior Clearance", value: "112 cm (L) × 97 cm (W) × 178 cm (H)" },
-          { label: "Gross Weight (G.W)", value: "150 kg (Crated) / Net Weight: ~132 kg" },
-          { label: "Glass Specifications", value: "8 mm Heavy Tempered Safety Glass" },
-          { label: "Wood Construction", value: "Premium Western Red Cedar (Hemlock optional)" }
-        ]
-      },
-      {
-        category: "Electrical & Heating System",
-        items: [
-          { label: "Catalog Model", value: "MS-021L (Red Cedar Sauna Room Ceramic with Carbon Panel Heaters)" },
-          { label: "Power Consumption", value: "1750 Watts" },
-          { label: "Voltage Requirement", value: "220–240 V AC / 50–60 Hz (~7.6 Amps)" },
-          { label: "Plug Compatibility", value: "Standard 3-pin earthed 10A / 16A plug" },
-          { label: "Heating Architecture", value: "Hybrid Ceramic Tube Heaters + Far Infrared Carbon Fiber Panels" },
-          { label: "Optional Heaters", value: "Full spectrum or magnesium oxide iron heater configurations" },
-          { label: "Floor Heating", value: "Heated carbon floor with embedded natural tourmaline stones" },
-          { label: "Operating Temperature", value: "20°C to 65°C (68°F to 149°F)" },
-          { label: "Warm-Up Time", value: "12 to 18 minutes to reach 50°C" },
-          { label: "EMF Rating", value: "Low EMF (< 2.0 mG at seated position)" }
-        ]
-      },
-      {
-        category: "Controls, Lighting & Multimedia",
-        items: [
-          { label: "Control Console", value: "Digital LED screen control panel" },
-          { label: "Air Purification", value: "Negative ion oxygen generator unit" },
-          { label: "Lighting", value: "Interior reading lamp + optional starlight chromotherapy" },
-          { label: "Sound System", value: "Twin high-fidelity ceiling speakers with Bluetooth, USB, MP3, and FM radio" }
-        ]
-      },
-      {
-        category: "Assembly",
-        items: [
-          { label: "Assembly Architecture", value: "Precision pre-fabricated tongue-and-groove modular buckle system" },
-        ]
-      }
-    ],
-    whatsIncluded: [
-      "Modular Western Red Cedar floor, wall, and ceiling panels with pre-installed heaters",
-      "8 mm tempered architectural glass door with magnetic latch and solid wood handle",
-      "Ceramic rod heating elements with protective wooden backrest guards",
-      "Wide-angle carbon wall heating panels with quick-connect electrical harnesses",
-      "Tourmaline stone embedded heated floor section",
-      "Digital LED touch control panel",
-      "Negative ion oxygen ionizer unit",
-      "Twin stereo ceiling speakers with Bluetooth/USB/MP3/FM module",
-      "Warm interior reading lamp",
-      "Complete assembly hardware, heavy-duty power lead, and user guide"
-    ],
-    protocol: {
-      recommendedDuration: "25 to 40 minutes",
-      frequency: "3 to 5 times per week",
-      preparation: [
-        "Drink 500 ml of water with electrolytes 20–30 minutes prior to your session.",
-        "Set the digital controller to 48°C–52°C and allow 15 minutes for pre-heating.",
-        "Shower lightly with warm water and dry off completely.",
-        "Lay clean cotton towels over the bench and under your feet to catch sweat."
-      ],
-      protocolSteps: [
-        {
-          step: "Step 1: Initial Warm-Up (Minutes 0–10)",
-          instruction: "Sit with your back aligned with the ceramic heaters. The direct infrared energy will immediately begin warming your spinal muscles and loosening stiffness."
-        },
-        {
-          step: "Step 2: Core Sweating (Minutes 10–30)",
-          instruction: "As the carbon panels bring the entire cabin into equilibrium, full-body perspiration sets in. Breathe slowly and enjoy the natural red cedar aroma."
-        },
-        {
-          step: "Step 3: Cool Down & Hydrate (Minutes 30–40)",
-          instruction: "Step out into room temperature. Wrap in a cotton towel, rest for 10 minutes, drink 500 ml of electrolyte water, and take a lukewarm shower."
-        }
-      ],
-      contraindications: [
-        "Severe or uncontrolled cardiovascular disease.",
-        "Pregnancy (consult with your physician prior to heat therapy).",
-        "Active fever, flu, or inflammatory flare-ups.",
-        "Recent alcohol consumption or use of heavy tranquilizers."
-      ]
-    },
-    suitableEnvironments: [
-      {
-        type: "Private Master Suites & Home Spas",
-        description: "Aromatic red cedar and hybrid heating make this a standout centerpiece for home wellness spaces."
-      },
-      {
-        type: "Chiropractic & Physical Therapy Clinics",
-        description: "Deep ceramic radiant heat is ideal for pre-adjustment spinal muscle relaxation."
-      },
-      {
-        type: "Fitness Centers & Sports Gyms",
-        description: "Dual-occupancy setup provides fast post-workout muscular recovery and lactic acid flush."
-      },
-      {
-        type: "Day Spas & Boutique Hotels",
-        description: "High-aesthetic, low-maintenance cabin for private guest wellness packages."
-      }
-    ],
-    faqs: [
-      {
-        question: "Why combine ceramic and carbon heaters in one sauna?",
-        answer: "Ceramic heaters provide intense, concentrated radiant heat that quickly warms your back and spinal joints. Carbon panels provide gentle, wide-surface far-infrared heat that warms the ambient space evenly. Combining both gives you the fast relief of ceramic with the smooth, comfortable surround-warmth of carbon."
-      },
-      {
-        question: "Why choose Western Red Cedar over Hemlock?",
-        answer: "Western Red Cedar is naturally rich in essential cedar oils that give off a soothing, authentic sauna scent while acting as a natural repellent against bacteria, moisture, and mildew. It also has a distinctive, warm reddish-brown timber tone."
-      },
-      {
-        question: "Does this unit plug into a normal wall socket?",
-        answer: "Yes. The Halo Hybrid 2 uses 1750 Watts, drawing roughly 7.6 Amps at 230V. It runs safely on a standard 10A or 16A domestic plug without any special electrical wiring or dedicated sub-panels."
-      },
-      {
-        question: "How does the oxygen ionizer keep the air fresh?",
-        answer: "In an enclosed wooden sauna, heavy sweating can make the air feel humid over time. The built-in oxygen ionizer releases negative ions that bind to odor particles and dust, keeping the air light, clean, and easy to inhale throughout your session."
-      },
-      {
-        question: "Can I install this sauna on carpet or hardwood floors?",
-        answer: "Yes. The sauna has a self-contained, insulated timber floor base. It can sit safely on hardwood, tile, concrete, laminate, or low-pile commercial carpet without damaging the underlying surface."
-      },
-      {
-        question: "How do I care for the red cedar wood?",
-        answer: "Always place a cotton towel on the bench to prevent perspiration from absorbing directly into the wood. After your session, leave the glass door slightly ajar for 15 minutes to let air circulate. Clean occasionally with a damp cloth and mild organic soap."
-      }
+      { question: "What is a hybrid infrared sauna?", answer: "One that uses two heater types. The Halo Hybrid 2 combines ceramic heaters for focused warmth with carbon panels for even warmth across the cabin." },
+      { question: "How big is the Halo Hybrid 2?", answer: "120 × 105 cm and 190 cm tall, with room for two people." },
+      { question: "Is it available in hemlock?", answer: "Yes. It is shown in red cedar, and Canadian hemlock is available as an option." },
+      { question: "How much power does it use?", answer: "It is rated at 1750 W. GreenPulse Wellness confirms the power point with you before delivery." },
     ],
     relatedProductIds: [
-      "infrared-sauna-double-full-spectrum-mstar",
-      "infrared-sauna-group-full-spectrum-mstar",
-      "cold-plunge-single-round-yg",
-      "pulsewave-pro-8-air-compression-recovery-system-8-chamber",
+      "halo-2-infrared-sauna-2-person-full-spectrum",
+      "halo-3-infrared-sauna-3-person-full-spectrum",
+      "arctic-ring-round-cold-plunge",
+      "pulsewave-max-8-chamber-air-compression-recovery-system",
     ]
   },
 
-  "infrared-sauna-group-full-spectrum-mstar": {
-    id: "infrared-sauna-group-full-spectrum-mstar",
-    subtitle: "Three-Person Luxury Full Spectrum Quartz Combine Sauna",
-    tagline: "Spacious 150 × 120 cm three-person wellness cabin combining far-infrared carbon panels with full-spectrum quartz heating, starlight chromotherapy, and oxygen ionization.",
+  "halo-3-infrared-sauna-3-person-full-spectrum": {
+    id: "halo-3-infrared-sauna-3-person-full-spectrum",
+    // Rewritten from the MSTAR catalogue p.9 (MS-031PB, carbon panel + full spectrum quartz), Nov 2026. Earlier
+    // unsourced figures, the tourmaline floor (not in the catalogue) and health claims were removed.
+    subtitle: "Three-Person Carbon Panel & Full-Spectrum Quartz Sauna",
+    tagline: "A 150 × 120 cm hemlock cabin for three, combining carbon panels with full-spectrum quartz heaters.",
     overview: [
-      "The Halo 3 is our premier three-person luxury infrared sauna, built for commercial recovery centers, luxury villas, boutique fitness clubs, and families. With generous dimensions of 150 cm wide, 120 cm deep, and 190 cm high, it provides ample room for three adults to sit comfortably or for two adults to stretch out with legs extended on the extra-wide bench.",
-      "Engineered with a powerful 2100 W hybrid heating array, the Halo 3 combines broad-surface far infrared carbon panels with high-output full-spectrum quartz heaters. The quartz tubes deliver immediate, penetrating near-, mid-, and far-infrared radiation that warms deep muscle tissue rapidly, while the carbon wall panels keep the ambient temperature steady and balanced without harsh hot spots.",
-      "Available in premium Hemlock or Western Red Cedar, the cabin features a wide 8 mm tempered glass front that fills the interior with natural light and creates an open, welcoming environment. The floor integrates low-EMF carbon heating panels overlaid with natural tourmaline stones that warm the feet and release negative ions into the air.",
-      "The cabin comes fully equipped with a high-end digital control console, ceiling starlight chromotherapy system, dedicated interior reading lamp, fresh-air oxygen ionizer, and a high-fidelity multimedia sound system supporting Bluetooth, USB, MP3, and FM radio—all operating efficiently from a single 220V–240V power connection."
+      "The Halo 3 is a three-person infrared sauna that combines far-infrared carbon panels with full-spectrum quartz heaters. It measures 150 × 120 cm and stands 190 cm tall, with room for three adults on the bench.",
+      "The cabin is Canadian hemlock (red cedar optional) with an 8 mm tempered glass front. Inside are a digital control, double speakers with USB, MP3, FM radio and Bluetooth, an oxygen ionizer and a reading lamp. It draws 2100 W.",
+      "Starlight and a chromotherapy lamp are available as options.",
     ],
     mechanismOfAction: {
-      heading: "Quartz Combine Photobiomodulation & Core Thermal Acceleration",
-      description: "The synergy of full-spectrum quartz tubes and large-format carbon panels produces a multi-wavelength infrared environment that addresses both deep skeletal-muscular tissues and superficial dermal layers.",
-      points: [
-        "Full-Spectrum Quartz Radiation: High-output quartz tubes emit near-, mid-, and far-infrared wavelengths simultaneously, penetrating up to 5 cm beneath the skin to warm dense joint and muscle tissue.",
-        "Panoramic Carbon Far-Infrared: Wide-area carbon panels across the walls and bench deliver continuous 7–14 micron far-infrared waves for uniform core body temperature elevation.",
-        "Enhanced Cardiovascular Output: Systemic core hyperthermia promotes peripheral vasodilation, increasing stroke volume and blood flow comparable to moderate cardiovascular exercise.",
-        "Tourmaline Plantar Heating: Heated natural tourmaline stones in the floor stimulate reflexology points under the feet, encouraging lower-limb venous return and whole-body relaxation.",
-        "Negative Ion Air Regeneration: The on-board oxygen ionizer actively cleanses interior air of airborne particles and humidity, ensuring clean, fresh respiration during high-heat sessions."
-      ]
+      heading: "Carbon + Full-Spectrum Quartz Warmth",
+      description: "Carbon panels spread gentle far-infrared warmth around the cabin while full-spectrum quartz heaters add stronger, focused warmth, so a group can sweat at a comfortable air temperature.",
+      points: ["Far-infrared carbon panels.", "Full-spectrum quartz heaters.", "Oxygen ionizer for fresher cabin air."],
     },
     features: [
-      {
-        title: "Quartz Combine Hybrid Heating",
-        description: "Combines high-intensity full-spectrum quartz emitters with large-format carbon panels for rapid warm-up and even 360-degree heat.",
-        iconName: "Flame"
-      },
-      {
-        title: "Spacious 3-Person Bench",
-        description: "150 cm wide interior comfortably seats three adults side-by-side or allows two occupants to stretch out comfortably.",
-        iconName: "Users"
-      },
-      {
-        title: "8 mm Tempered Architectural Glass",
-        description: "Full-height safety glass door and side panels provide maximum light, insulation, and acoustic tranquility.",
-        iconName: "ShieldCheck"
-      },
-      {
-        title: "Ceiling Starlight Chromotherapy",
-        description: "High-density LED starlight system allows you to select from 7 colors to enhance mental clarity, stress relief, or physical relaxation.",
-        iconName: "Sun"
-      },
-      {
-        title: "Tourmaline Stone Floor Heating",
-        description: "Floor-mounted carbon panels warm natural tourmaline stones to stimulate the soles of the feet and emit negative ions.",
-        iconName: "Sparkles"
-      },
-      {
-        title: "Oxygen Ionizer Air System",
-        description: "Continuously purifies and ionizes the cabin air, keeping breathing effortless even during intense 40-minute sweat sessions.",
-        iconName: "Zap"
-      },
-      {
-        title: "High-Fidelity Bluetooth Stereo",
-        description: "Twin ceiling-mounted speakers connect seamlessly via Bluetooth, USB, MP3, and FM radio for immersive audio.",
-        iconName: "Speaker"
-      },
-      {
-        title: "Hemlock or Red Cedar",
-        description: "Precision-crafted from natural Hemlock or aromatic Western Red Cedar with tongue-and-groove joinery.",
-        iconName: "Trees"
-      }
+      { title: "Carbon + Quartz Heaters", description: "Carbon panels plus full-spectrum quartz heaters.", iconName: "Flame" },
+      { title: "Room for Three", description: "A 150 × 120 cm cabin.", iconName: "Users" },
+      { title: "8 mm Tempered Glass", description: "A clear 8 mm tempered glass front.", iconName: "ShieldCheck" },
+      { title: "Double Speakers", description: "USB, MP3, FM radio and Bluetooth.", iconName: "Speaker" },
+      { title: "Oxygen Ionizer", description: "Keeps the cabin air feeling fresh.", iconName: "Zap" },
     ],
     benefits: [
-      {
-        title: "Maximum Full-Body Detoxification",
-        description: "Intensive, deep-tissue sweating mobilizes stored environmental pollutants, heavy metal traces, and cellular metabolic waste.",
-        metric: "Deep Sweat Cleansing"
-      },
-      {
-        title: "Accelerated Calorie Expenditure",
-        description: "Core hyperthermia prompts your body to burn significant metabolic energy, expending 400 to 600 calories per 40-minute session.",
-        metric: "400–600 kcal / session"
-      },
-      {
-        title: "Restores Youthful, Glowing Skin",
-        description: "Increased dermal microcirculation flushes skin pores, improves collagen synthesis, and enhances skin elasticity and natural radiance.",
-        metric: "Promotes Collagen"
-      },
-      {
-        title: "Cardiovascular & Blood Pressure Support",
-        description: "Broad vasodilation lowers peripheral resistance, assisting in lowering blood pressure and improving overall cardiac efficiency.",
-        metric: "Lowers Vascular Resistance"
-      },
-      {
-        title: "Relieves Joint Stiffness & Muscle Pain",
-        description: "Penetrating radiant heat eases chronic back aches, hip tension, and arthritic joint stiffness, speeding post-workout recovery.",
-        metric: "Deep Muscle Relaxation"
-      },
-      {
-        title: "Reduces Built-Up Stress & Promotes Sleep",
-        description: "Calms the nervous system and triggers parasympathetic activation, helping you fall asleep faster and achieve deeper sleep stages.",
-        metric: "Parasympathetic Activation"
-      },
-      {
-        title: "Strengthens Immune System Defenses",
-        description: "Elevates internal temperature to create an artificial fever response, stimulating white blood cell production and natural defenses.",
-        metric: "Immune System Stimulation"
-      },
-      {
-        title: "Targets & Smooths Cellulite Tissue",
-        description: "Deep subcutaneous heating and enhanced lymphatic drainage help break down trapped fluid pockets and smooth uneven skin texture.",
-        metric: "Smooths Dermal Texture"
-      }
+      { title: "Share a Session", description: "Room for three adults.", metric: "3 Persons" },
+      { title: "Two Kinds of Warmth", description: "Even carbon warmth plus full-spectrum quartz.", metric: "Combined" },
     ],
     specGroups: [
       {
-        category: "Dimensions & Capacity",
+        category: "Cabin",
         items: [
-          { label: "Capacity", value: "3 Persons (Extra-wide contoured bench)" },
-          { label: "Exterior Dimensions", value: "150 cm (L) × 120 cm (W) × 190 cm (H) / 59.1″ × 47.2″ × 74.8″" },
-          { label: "Interior Clearance", value: "142 cm (L) × 112 cm (W) × 178 cm (H)" },
-          { label: "Gross Weight (G.W)", value: "153 kg (Crated) / Net Weight: ~135 kg" },
-          { label: "Glass Specifications", value: "8 mm Heavy Tempered Safety Glass" },
-          { label: "Timber Construction", value: "Hemlock (Standard) / Western Red Cedar (Optional Upgrade)" }
-        ]
+          { label: "Capacity", value: "3 persons" },
+          { label: "Dimensions (L × W × H)", value: "150 × 120 × 190 cm" },
+          { label: "Gross Weight", value: "153 kg" },
+          { label: "Wood", value: "Canadian hemlock (red cedar optional)" },
+          { label: "Glass", value: "8 mm tempered glass" },
+        ],
       },
       {
-        category: "Electrical & Heating System",
+        category: "Heating & Power",
         items: [
-          { label: "Catalog Model", value: "MS-031PB / MS-061PB (Luxury Far Infrared Quartz Combine Sauna)" },
-          { label: "Power Consumption", value: "2100 Watts" },
-          { label: "Operating Voltage", value: "220–240 V AC / 50–60 Hz (~9.1 Amps)" },
-          { label: "Plug Compatibility", value: "Standard 3-pin earthed 10A / 16A plug (Runs on single 16A circuit)" },
-          { label: "Heating Architecture", value: "Full-Spectrum Quartz Combine Heaters + Far Infrared Carbon Fiber Panels" },
-          { label: "Floor Integration", value: "Heated carbon floor with embedded natural tourmaline stones" },
-          { label: "Operating Temperature", value: "20°C to 65°C (68°F to 149°F)" },
-          { label: "Warm-Up Time", value: "15 to 20 minutes to reach 50°C" },
-          { label: "EMF Exposure", value: "Shielded ultra-low EMF (< 2.0 mG at seated position)" }
-        ]
+          { label: "Heaters", value: "Infrared carbon panels and full-spectrum quartz heaters" },
+          { label: "Power", value: "2100 W" },
+        ],
       },
       {
-        category: "Controls, Lighting & Multimedia",
+        category: "Controls & Comfort",
         items: [
-          { label: "Control Interface", value: "Digital interior control console with timer and temperature presets" },
-          { label: "Air Purification", value: "Built-in negative ion oxygen generator" },
-          { label: "Chromotherapy", value: "7-color LED starlight ceiling system" },
-          { label: "Reading Lamp", value: "Dedicated warm interior reading light" },
-          { label: "Audio Entertainment", value: "Twin high-fidelity ceiling speakers with Bluetooth, USB, MP3, and FM radio" }
-        ]
+          { label: "Control", value: "Digital control" },
+          { label: "Audio", value: "Double speakers; USB, MP3, FM radio, Bluetooth" },
+          { label: "Lighting", value: "Reading lamp (starlight and chromotherapy lamp optional)" },
+          { label: "Air", value: "Oxygen ionizer" },
+        ],
       },
-      {
-        category: "Commercial & Manufacturing Standards",
-        items: [
-          { label: "Assembly Architecture", value: "Modular prefabricated tongue-and-groove panel system with buckle latches" },
-        ]
-      }
     ],
-    whatsIncluded: [
-      "Modular Hemlock or Western Red Cedar prefabricated panels with pre-mounted heaters",
-      "8 mm heavy tempered glass front door and side glass panels with magnetic sealing",
-      "Full-spectrum quartz combine heater assemblies with protective wooden slat covers",
-      "Far-infrared carbon fiber wall heating panels with quick-connect wiring",
-      "Heated floor section embedded with natural tourmaline mineral stones",
-      "Interior digital control console with digital temperature and timer display",
-      "Negative ion oxygen generator unit",
-      "7-color ceiling starlight chromotherapy lighting package",
-      "Dual high-fidelity ceiling speakers with integrated Bluetooth/USB/MP3/FM module",
-      "Dedicated interior reading lamp",
-      "Complete installation hardware pack, heavy-duty power lead, and assembly guide"
-    ],
+    whatsIncluded: ["Halo 3 infrared sauna cabin", "Digital control panel", "User manual", "Assembly and testing by our team"],
     protocol: {
-      recommendedDuration: "30 to 45 minutes",
-      frequency: "3 to 5 sessions per week",
+      recommendedDuration: "15 to 30 minutes, or as advised",
+      frequency: "As advised by your wellness professional",
       preparation: [
-        "Hydrate thoroughly with 500–600 ml of water with mineral electrolytes 30 minutes before your session.",
-        "Power on the sauna 15–20 minutes in advance, setting the thermostat to 50°C–55°C.",
-        "Lay large cotton towels across the bench and floor to absorb sweat and protect the wood.",
-        "Wear lightweight swimwear or sit directly on a towel to expose skin to radiant infrared waves."
+        "Preheat the cabin and drink water before your session.",
+        "Shower, dry off and place a towel on the bench.",
       ],
       protocolSteps: [
-        {
-          step: "Phase 1: Entry & Warming (Minutes 0–10)",
-          instruction: "Enter the cabin at 48°C–50°C. Settle onto the spacious bench and rest your feet on the tourmaline floor stones. Allow the quartz heaters to begin warming your tissues."
-        },
-        {
-          step: "Phase 2: Deep Hyperthermia & Sweat (Minutes 10–35)",
-          instruction: "As the cabin reaches 55°C–62°C, deep sweating commences. Enjoy your chosen audio or starlight chromotherapy. The oxygen ionizer keeps the interior air fresh."
-        },
-        {
-          step: "Phase 3: Exit, Rest & Rehydration (Minutes 35–45)",
-          instruction: "Exit the cabin, wrap in a towel, and sit in a cool room for 10 minutes. Follow with a refreshing lukewarm shower and replenish with electrolyte water."
-        }
+        { step: "Settle", instruction: "Sit back and let the infrared warmth build gradually." },
+        { step: "Adjust", instruction: "Set the temperature and timer to a level that feels comfortable." },
+        { step: "Cool down", instruction: "Step out slowly, rest, rehydrate and shower." },
       ],
       contraindications: [
-        "Severe or decompensated cardiovascular disease.",
-        "Pregnancy (consult with your physician prior to heat exposure).",
-        "Active febrile infections or acute inflammatory conditions.",
-        "Alcohol consumption prior to or during use.",
-        "Open surgical wounds or skin burns."
-      ]
+        "Infrared saunas are not suitable for everyone. Consult a medical professional first if you are pregnant, have a heart or blood-pressure condition, or take medication that affects heat tolerance, and avoid alcohol before use.",
+      ],
     },
     suitableEnvironments: [
-      {
-        type: "Commercial Wellness & Recovery Centers",
-        description: "High-capacity 3-person cabin suitable for group or companion sessions, maximizing facility revenue."
-      },
-      {
-        type: "Athletic Training Facilities & Sports Teams",
-        description: "Ideal for group recovery routines following heavy training blocks and team workouts."
-      },
-      {
-        type: "Luxury Private Residences & Villas",
-        description: "Generous space allowing occupants to stretch out, lie down, or sauna together with family members."
-      },
-      {
-        type: "Boutique Day Spas & Wellness Resorts",
-        description: "Premium amenity for couples or small groups seeking a shared private thermal experience."
-      }
+      { type: "Gyms & Recovery Studios", description: "A shared heat cabin for members." },
+      { type: "Spas & Hotels", description: "A group sauna for guests." },
+      { type: "Family Homes & Villas", description: "Room for the whole household." },
     ],
     faqs: [
-      {
-        question: "Can three adults genuinely sit in the Halo 3 without feeling crowded?",
-        answer: "Yes. With a width of 150 cm (5 feet) and depth of 120 cm, the extra-wide bench provides ample shoulder, hip, and leg room for three adults to sit comfortably side by side."
-      },
-      {
-        question: "Can one or two people lie down inside the Halo 3?",
-        answer: "Yes. With a 150 cm bench width, a single user can comfortably lie down with knees slightly bent, or two users can recline with their legs extended along the bench."
-      },
-      {
-        question: "Does the 2100 W power consumption require three-phase electricity?",
-        answer: "No. At 2100 Watts on 220V–240V, the Halo 3 draws approximately 9.1 Amps. It operates safely on a standard single-phase 16A domestic circuit without needing three-phase commercial power."
-      },
-      {
-        question: "What is the quartz combine heating system?",
-        answer: "Quartz combine heating pairs high-intensity full-spectrum quartz tubes with wide-surface far-infrared carbon panels. The quartz tubes provide fast, deep-tissue radiant warmth, while the carbon panels envelop the entire cabin in consistent, gentle heat without hot or cold spots."
-      },
-      {
-        question: "What are the benefits of the 7-color ceiling starlight system?",
-        answer: "Chromotherapy uses visible color frequencies to influence mood and relaxation. Warm hues (red, orange, yellow) promote circulation and energy, while cool tones (blue, green, indigo) calm the nervous system and prepare your body for restful sleep."
-      },
-      {
-        question: "How does the oxygen ionizer function in a 3-person sauna?",
-        answer: "When multiple people share a sauna, humidity and carbon dioxide levels rise faster. The built-in oxygen ionizer actively purifies the cabin air and releases negative ions, keeping the atmosphere feeling light, clean, and refreshing throughout the session."
-      },
-      {
-        question: "How is the unit shipped and assembled?",
-        answer: "The sauna ships in heavy-duty reinforced crates. The modular walls, ceiling, floor, and glass door assemble using an intuitive buckle-lock mechanism. Two adults can assemble the complete cabin in roughly 60 to 90 minutes with basic tools."
-      }
+      { question: "How many people fit in the Halo 3?", answer: "Three adults. The cabin measures 150 × 120 cm and 190 cm tall." },
+      { question: "What heaters does the Halo 3 use?", answer: "Far-infrared carbon panels combined with full-spectrum quartz heaters." },
+      { question: "How much power does the Halo 3 use?", answer: "It is rated at 2100 W. GreenPulse Wellness confirms the power point with you before delivery." },
+      { question: "Is it available in red cedar?", answer: "Yes. It comes in Canadian hemlock, with red cedar as an option." },
     ],
-    relatedProductIds: ["infrared-sauna-double-full-spectrum-mstar", "infrared-sauna-single-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber"]
+    relatedProductIds: ["halo-2-infrared-sauna-2-person-full-spectrum", "halo-1-infrared-sauna-single-full-spectrum", "arctic-ring-round-cold-plunge", "arctic-cube-cryotherapy-chamber"]
   },
 
   "infrared-sauna-group-combination-mstar": {
@@ -1148,7 +461,6 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       {
         category: "Electrical & Heating System",
         items: [
-          { label: "Catalog Model", value: "MS-061PB (Luxury Far Infrared Carbon Panel and Quartz Combine Sauna)" },
           { label: "Power Consumption", value: "2100 Watts" },
           { label: "Operating Voltage", value: "220–240 V AC / 50–60 Hz (~9.1 Amps)" },
           { label: "Plug Requirement", value: "Standard single-phase 16A 3-pin earthed wall socket" },
@@ -1262,7 +574,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
         answer: "The pre-fabricated wall, floor, and roof panels connect via a built-in buckle latch system. Two adults can assemble the complete cabin in approximately 60 to 90 minutes using standard hand tools."
       }
     ],
-    relatedProductIds: ["infrared-sauna-group-full-spectrum-mstar", "infrared-sauna-double-full-spectrum-mstar", "cold-plunge-single-round-yg", "arctic-pod-mini-cryotherapy-chamber"]
+    relatedProductIds: ["halo-3-infrared-sauna-3-person-full-spectrum", "halo-2-infrared-sauna-2-person-full-spectrum", "arctic-ring-round-cold-plunge", "arctic-cube-cryotherapy-chamber"]
   },
 
 
@@ -1272,14 +584,14 @@ export const productDetails: Record<ProductId, ProductDetail> = {
 
 
 
-  "cold-plunge-single-round-yg": {
-    id: "cold-plunge-single-round-yg",
+  "arctic-ring-round-cold-plunge": {
+    id: "arctic-ring-round-cold-plunge",
     subtitle: "Round Single-Person Cold Plunge Ice Bath",
     tagline: "A compact round ice bath with a 304 stainless steel tub, built-in 0.8 HP chiller and circulation filtration, cooling to 3 °C for indoor or outdoor spaces.",
     overview: [
       "The Arctic Ring is a single-person round cold plunge designed for gyms, spas, recovery studios and homes that want a dedicated cold-immersion station without a large footprint. The exterior measures 90 cm across and 75 cm high, with an interior of 82 cm across and 59 cm deep.",
       "The tub is lined with 304 stainless steel, and a waterproofed fabric cover keeps the water clean between sessions. A built-in 0.8 HP water chiller can bring the water down to 3 °C (37.4 °F), and a circulation and filtration system keeps the water moving.",
-      "It is a plug-and-plunge unit suited to both indoor and outdoor installation. The exterior is finished with vertical panels and regulation barrel hoops, with premium cedar or hemlock options also offered.",
+      "It is a plug-and-plunge unit suited to both indoor and outdoor installation. The exterior is PS board, finished with vertical panels and a regulation barrel hoop.",
     ],
     mechanismOfAction: {
       heading: "Chilled, Filtered Water Immersion",
@@ -1297,7 +609,6 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       { title: "Circulation Filtration", description: "Water circulation and filtration system keeps the water moving.", iconName: "Sparkles" },
       { title: "Plug & Plunge", description: "Plug-and-use operation with no complicated installation.", iconName: "Zap" },
       { title: "Long-Lasting Tub", description: "304 stainless steel interior and regulation barrel hoops built for extended use.", iconName: "ShieldCheck" },
-      { title: "Premium Wood Options", description: "Fine cedar or hemlock options available for the exterior.", iconName: "Trees" },
     ],
     benefits: [
       { title: "Post-Training Recovery Routine", description: "A dedicated cold-immersion station that supports a recovery routine after exercise.", metric: "Cold Immersion" },
@@ -1308,7 +619,6 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       {
         category: "Primary Specifications",
         items: [
-          { label: "Model", value: "BST-1MDB (1 Person Ice Bath)" },
           { label: "Capacity", value: "1 person" },
           { label: "Water Chiller", value: "0.8 HP" },
           { label: "Lowest Water Temperature", value: "3 °C (37.4 °F)" },
@@ -1322,13 +632,13 @@ export const productDetails: Record<ProductId, ProductDetail> = {
           { label: "Exterior Dimensions", value: "90 × 75 cm (diameter × height)" },
           { label: "Interior Dimensions", value: "82 × 59 cm (diameter × depth)" },
           { label: "Interior Material", value: "304 stainless steel tub" },
-          { label: "Exterior Material", value: "PS board with regulation barrel hoop (premium cedar / hemlock options)" },
+          { label: "Exterior Material", value: "PS board with regulation barrel hoop" },
           { label: "Cover", value: "Waterproofed fabric cover" },
         ],
       },
     ],
     whatsIncluded: [
-      "BST-1MDB round ice bath tub with 304 stainless steel interior",
+      "Round ice bath tub with 304 stainless steel interior",
       "Built-in 0.8 HP water chiller",
       "Circulation filtration system",
       "Waterproofed fabric cover",
@@ -1359,7 +669,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       { question: "Can it be used outdoors?", answer: "Yes. The Arctic Ring is suitable for both indoor and outdoor installation." },
       { question: "How many people can use it at once?", answer: "It is a single-person ice bath." },
     ],
-    relatedProductIds: ["cold-plunge-tub-new-ice-bath", "arctic-oval-cold-plunge", "arctic-pod-mini-cryotherapy-chamber"],
+    relatedProductIds: ["cold-plunge-tub-new-ice-bath", "arctic-flex-foldable-cold-plunge", "arctic-cube-cryotherapy-chamber"],
   },
 
   "cold-plunge-tub-new-ice-bath": {
@@ -1448,17 +758,17 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       { question: "What is the tub made of?", answer: "A one-piece, CNC-machined composite shell made from acrylic, fibre and resin." },
       { question: "How is the water kept clean?", answer: "A two-stage filtration system with an integrated top filter housing makes replacement quick and easy." },
     ],
-    relatedProductIds: ["cold-plunge-single-round-yg", "arctic-oval-cold-plunge", "arctic-pod-mini-cryotherapy-chamber"],
+    relatedProductIds: ["arctic-ring-round-cold-plunge", "arctic-flex-foldable-cold-plunge", "arctic-cube-cryotherapy-chamber"],
   },
 
-  "cryo-mini-cryome": {
-    id: "cryo-mini-cryome",
+  "arctic-zero-mini-cryotherapy-chamber": {
+    id: "arctic-zero-mini-cryotherapy-chamber",
     subtitle: "Compact Automated Cryosauna",
     tagline: "A fully automated cryosauna that needs no assembly, with a 7\" touch screen, a 1 m² footprint and an operating range of −110 to −180 °C.",
     overview: [
       "The Arctic Zero is a compact cryosauna built for centres that want to offer cryotherapy in a small space. It has a footprint of about 1 square metre, with overall dimensions of roughly 176 cm high, 112 cm long and 95 cm wide, and it does not require assembly.",
       "Operation is fully automated to help prevent human error, controlled from a 7\" touch screen with intuitive operation. An electric elevator adjusts the customer's position in the cabin, and the unit connects over Wi-Fi or LAN for remote maintenance and software updates.",
-      "The Mini runs at −110 to −180 °C with a pre-cooling time of up to 5 minutes, and is. Liquid nitrogen can be supplied from a pressurised tank or a non-pressurised Dewar.",
+      "The Arctic Zero runs at −110 to −180 °C with a pre-cooling time of up to 5 minutes. Liquid nitrogen can be supplied from a pressurised tank or a non-pressurised Dewar.",
     ],
     mechanismOfAction: {
       heading: "Automated Liquid-Nitrogen Cold Exposure",
@@ -1556,7 +866,7 @@ export const productDetails: Record<ProductId, ProductDetail> = {
       { question: "What does it run on?", answer: "It needs a 1.5 kW power supply and liquid nitrogen, from a pressurised tank or a non-pressurised Dewar." },
       { question: "Is training provided?", answer: "Yes. Onsite operator training and a free online training course are available." },
     ],
-    relatedProductIds: ["cold-plunge-tub-new-ice-bath", "cold-plunge-single-round-yg", "cold-plunge-foldable-aircore"],
+    relatedProductIds: ["cold-plunge-tub-new-ice-bath", "arctic-ring-round-cold-plunge", "cold-plunge-foldable-aircore"],
   },
 };
 

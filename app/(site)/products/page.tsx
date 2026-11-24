@@ -47,20 +47,20 @@ const catalogJsonLd = {
       {
         "@type": "ListItem",
         position: 3,
-        name: "Hyperbaric Oxygen Chambers (HBOT)",
-        url: `${SITE_URL}/products#air`,
-      },
-      {
-        "@type": "ListItem",
-        position: 4,
         name: "Photobiomodulation (PBM) Red Light",
         url: `${SITE_URL}/products#light`,
       },
       {
         "@type": "ListItem",
-        position: 5,
+        position: 4,
         name: "Compression Therapy & Robotic Massage",
         url: `${SITE_URL}/products#relax`,
+      },
+      {
+        "@type": "ListItem",
+        position: 5,
+        name: "Hyperbaric Oxygen Chambers (HBOT)",
+        url: `${SITE_URL}/products#air`,
       },
     ],
   },

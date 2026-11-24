@@ -66,7 +66,7 @@ export const aboutData = {
       "We work directly with owners, architects and operators to plan the whole space around the business. Unlike a supplier who ships a machine and leaves, we stay with you through installation, training and opening.",
     quote: {
       text: "Our vision is to make recovery and wellness part of everyday life in India, in every gym, clinic, hotel, home and care setting.",
-      author: "GreenPulse Wellness",
+      author: "Arsheen Bukhari, Founder",
     },
     highlights: [
       {
@@ -81,6 +81,35 @@ export const aboutData = {
         title: "Honest Claims",
         desc: "We say what a product is and what it does, and stop there.",
       },
+    ],
+  },
+
+  founder: {
+    eyebrow: "A Note From Our Founder",
+    headline: "I Walk the Building Before I Fall in Love With the Drawing.",
+    name: "Arsheen Bukhari",
+    role: "Founder & CEO, GreenPulse Wellness",
+    initials: "AB",
+    /** Founder portrait; null shows the monogram placeholder. */
+    photo: "/media/about/arsheen-bukhari-portrait.jpg" as string | null,
+    paragraphs: [
+      "For over a decade and half, I have worked across architecture, interior design, entrepreneurship and business operations in India, the UAE and the United States. My journey has taken me from designing luxury residences and hospitality spaces to building businesses and leading large design and delivery teams.",
+      "One lesson has stayed with me throughout: a good idea only becomes valuable when it works in the real world.",
+      "That belief is at the heart of GreenPulse Wellness.",
+      "Advanced recovery technology is often sold as individual equipment. But a sauna, cold plunge or hyperbaric chamber is more than a product. These change how our clients feel, behave and recover. It requires the right space, infrastructure, planning, installation and ongoing support.",
+      "I founded GreenPulse to bring these elements together, connecting global wellness innovation with practical solutions for gyms, clinics, hotels and individuals.",
+      "My vision is simple: make advanced wellness, recovery and longevity technologies more accessible, thoughtfully integrated and easier to adopt.",
+      "Because better wellness experiences begin with better planning.",
+    ],
+    /** Paragraphs (counted from 0) shown in brighter text: the lesson and the vision. */
+    highlightedParagraphs: [1, 5],
+    /** Optional pull quote shown under the note; null hides it. */
+    quote: null as string | null,
+    credentials: [
+      { value: "15+", label: "Years in architecture & interior design" },
+      { value: "3", label: "Countries: India, UAE & the US" },
+      { value: "900+", label: "Premium homes designed" },
+      { value: "2", label: "Businesses built" },
     ],
   },
 
@@ -175,7 +204,7 @@ export const aboutData = {
       description:
         "Comfortable seating, gentle warmth and leg compression for shared lounges and care settings, with simple controls and layouts that keep movement easy.",
       image: "/Target client/audience-seniorliving.jpg",
-      modalities: ["Serene Lounge Chairs", "PulseWave Compression", "Ember & Aurora Warming Wraps", "Frostfire Cold & Heat Pads"],
+      modalities: ["Serene Lounge Chairs", "PulseWave Compression", "Aurora Light Therapy Wraps", "Frostfire Cold & Heat Pads"],
       typicalFootprint: "200 – 600 sq.ft shared lounge",
       outcomes: ["Accessible layouts", "Simple single-touch controls", "Comfort-first finishes"],
     },

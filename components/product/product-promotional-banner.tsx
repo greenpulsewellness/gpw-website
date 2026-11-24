@@ -32,14 +32,14 @@ const DEFAULT_SLIDES: BannerSlide[] = [
     alt: "Frostfire Pad Cold, Heat & Red Light Therapy Pad - Relieve, Recover, Rejuvenate",
     title: "Frostfire Pad Cold, Heat & Red Light Therapy Pad",
     subtitle: "3 Therapies, 4 Temperature Levels, Portable semiconductor recovery",
-    href: "/products/cold-therapy-unit-806pro",
+    href: "/products/frostfire-pad-cold-heat-therapy-pad",
   },
   {
     id: "luma-cocoon-pro",
     src: "/banners/luma-cocoon-pro-banner.webp",
     alt: "Luma Cocoon Pro Full Body LED Light Therapy Bed with PEMF",
     title: "Luma Cocoon Pro Full Body LED Light Therapy Bed with PEMF",
-    href: "/products/led-therapy-full-body-clam-2-m6l",
+    href: "/products/luma-cocoon-pro-full-body-led-light-therapy-bed",
   },
   {
     id: "oxa-cube-duo",

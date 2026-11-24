@@ -116,11 +116,11 @@ export const lumaDetails: Record<string, ProductDetail> = {
     build: [
       ["Control", "3 acrylic control buttons (no independent wavelength control)"], ["Cooling", "Yes; no tablet or Bluetooth"],
       ["Dimensions", "1850 × 860 × 860 mm"], ["Weight", "38 kg"], ["Colours", "White, Black"],           ],
-    included: ["Luma Stand (M1 Plus)", "Power cable"],
+    included: ["Luma Stand", "Power cable"],
     faqs: [
-      { question: "Can I control wavelengths separately?", answer: "No. The M1 Plus runs its wavelengths together. For independent control, see the Luma Stand Pro." },
+      { question: "Can I control wavelengths separately?", answer: "No. The Luma Stand runs its wavelengths together. For independent control, see the Luma Stand Pro." },
     ],
-    related: ["led-therapy-full-stand-2", "led-therapy-full-body-clam-1-m6", "led-therapy-full-body-clam-2-m6l"],
+    related: ["led-therapy-full-stand-2", "luma-cocoon-full-body-led-light-therapy-bed", "luma-cocoon-pro-full-body-led-light-therapy-bed"],
   }),
 
   "led-therapy-full-stand-2": fullBody({
@@ -151,15 +151,15 @@ export const lumaDetails: Record<string, ProductDetail> = {
     build: [
       ["Control", "Independent wavelength control; 6+1 presets; 1–10,000 Hz; duty 1–100%"], ["Cooling", "Yes; no tablet or Bluetooth"],
       ["Dimensions", "1845 × 880 × 1045 mm"], ["Weight", "75 kg"], ["Colours", "White, Black"],           ],
-    included: ["Luma Stand Pro (M2 Plus)", "Power cable"],
+    included: ["Luma Stand Pro", "Power cable"],
     faqs: [
       { question: "What is different from the Luma Stand?", answer: "The Stand Pro adds the 810 nm band, independent wavelength control and preset programmes with adjustable pulse and duty cycle." },
     ],
-    related: ["led-therapy-full-body-clam-1-m6", "led-therapy-full-body-clam-2-m6l", "luma-go-1500-portable-red-light-stand"],
+    related: ["luma-cocoon-full-body-led-light-therapy-bed", "luma-cocoon-pro-full-body-led-light-therapy-bed", "luma-go-1500-portable-red-light-stand"],
   }),
 
-  "led-therapy-full-body-clam-1-m6": fullBody({
-    id: "led-therapy-full-body-clam-1-m6",
+  "luma-cocoon-full-body-led-light-therapy-bed": fullBody({
+    id: "luma-cocoon-full-body-led-light-therapy-bed",
     name: "Luma Cocoon",
     model: "M4N Plus",
     subtitle: "Full-Body Clamshell LED Light Therapy Bed",
@@ -186,16 +186,16 @@ export const lumaDetails: Record<string, ProductDetail> = {
     build: [
       ["Control", "Control tablet; independent wavelength control; 6+1 presets; 1–10,000 Hz; duty 1–100%"], ["Audio & Cooling", "Bluetooth music; cooling"],
       ["Dimensions", "1940 × 860 × 820 mm"], ["Weight", "140 kg (max user 150 kg)"], ["Colours", "White, Black, Pink, Red"],           ],
-    included: ["Luma Cocoon (M4N Plus) clamshell bed", "Control tablet", "Bluetooth music system", "Power cable"],
+    included: ["Luma Cocoon clamshell bed", "Control tablet", "Bluetooth music system", "Power cable"],
     faqs: [
       { question: "What power does it need?", answer: "110 V or 220 V with a 20 A dedicated breaker." },
       { question: "Can the logo be customised?", answer: "Yes, custom logos take about 7 days." },
     ],
-    related: ["led-therapy-full-body-clam-2-m6l", "led-therapy-full-stand-2", "red-light-blanket-rl302"],
+    related: ["luma-cocoon-pro-full-body-led-light-therapy-bed", "led-therapy-full-stand-2", "aurora-wrap-red-light-therapy-blanket"],
   }),
 
-  "led-therapy-full-body-clam-2-m6l": fullBody({
-    id: "led-therapy-full-body-clam-2-m6l",
+  "luma-cocoon-pro-full-body-led-light-therapy-bed": fullBody({
+    id: "luma-cocoon-pro-full-body-led-light-therapy-bed",
     name: "Luma Cocoon Pro",
     model: "M6N Plus",
     subtitle: "Full-Body LED Light Therapy Bed with PEMF",
@@ -222,12 +222,12 @@ export const lumaDetails: Record<string, ProductDetail> = {
     build: [
       ["Control", "Control tablet; independent wavelength control; 6+1 presets; 1–10,000 Hz; duty 1–100%"], ["Audio & Cooling", "Bluetooth music; cooling"],
       ["Dimensions", "2275 × 1235 × 1125 mm"], ["Weight", "380 kg (max user 350 kg)"], ["Colours", "White, Black"],           ],
-    included: ["Luma Cocoon Pro (M6N Plus) bed", "Control tablet", "Bluetooth music system", "Power cable"],
+    included: ["Luma Cocoon Pro bed", "Control tablet", "Bluetooth music system", "Power cable"],
     faqs: [
       { question: "What power does it need?", answer: "220 V or 380 V with a 40 A dedicated breaker." },
       { question: "What is different from the Luma Cocoon?", answer: "The Cocoon Pro adds PEMF and more than double the LEDs and power (41,600 LEDs at 6,500 W)." },
     ],
-    related: ["led-therapy-full-body-clam-1-m6", "led-therapy-full-stand-2", "hbot-single-cube-chamber"],
+    related: ["luma-cocoon-full-body-led-light-therapy-bed", "led-therapy-full-stand-2", "hbot-single-cube-chamber"],
   }),
 
   "led-therapy-full-body-stand-chamber": fullBody({
@@ -258,11 +258,11 @@ export const lumaDetails: Record<string, ProductDetail> = {
     build: [
       ["Control", "Control tablet; independent wavelength control; 6+1 presets; 1–10,000 Hz; duty 1–100%"], ["Audio & Cooling", "Bluetooth music; cooling"],
       ["Dimensions (vertical)", "1400 × 1350 × 2330 mm"], ["Weight", "300 kg"], ["Colours", "White, Black"],           ],
-    included: ["Luma Dome (M11) chamber", "Control tablet", "Bluetooth music system", "Power cable"],
+    included: ["Luma Dome chamber", "Control tablet", "Bluetooth music system", "Power cable"],
     faqs: [
       { question: "What power does it need?", answer: "220 V or 380 V with a 60 A dedicated breaker." },
     ],
-    related: ["led-therapy-full-body-clam-2-m6l", "led-therapy-full-body-clam-1-m6", "led-therapy-full-stand-2"],
+    related: ["luma-cocoon-pro-full-body-led-light-therapy-bed", "luma-cocoon-full-body-led-light-therapy-bed", "led-therapy-full-stand-2"],
   }),
 
   /* ---------------- Luma Go portable stands ---------------- */
@@ -274,7 +274,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
     leds: "100",
     power: "~100 W",
     dims: "220 × 260 × 60 mm",
-    related: ["luma-go-1000-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "led-mask-gy-009"],
+    related: ["luma-go-1000-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "luma-mask-duo-led-face-neck-mask"],
   }),
   "luma-go-1000-portable-red-light-stand": goStand({
     id: "luma-go-1000-portable-red-light-stand",
@@ -283,7 +283,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
     leds: "200",
     power: "~200 W",
     dims: "220 × 480 × 60 mm",
-    related: ["luma-go-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "red-light-blanket-rl302"],
+    related: ["luma-go-portable-red-light-stand", "luma-go-1500-portable-red-light-stand", "aurora-wrap-red-light-therapy-blanket"],
   }),
   "luma-go-1500-portable-red-light-stand": goStand({
     id: "luma-go-1500-portable-red-light-stand",
@@ -338,7 +338,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
         ],
       },
     ],
-    whatsIncluded: ["Luma Tower (GY-T320) with base and wheels", "Power cable", "Controller"],
+    whatsIncluded: ["Luma Tower with base and wheels", "Power cable", "Controller"],
     protocol: panelProtocol("1 to 60 minutes (adjustable)"),
     suitableEnvironments: SPACES,
     faqs: [
@@ -447,8 +447,8 @@ export const lumaDetails: Record<string, ProductDetail> = {
 
   /* ---------------- Luma Beam (laser) ---------------- */
 
-  "led-handheld-gy-eust01": {
-    id: "led-handheld-gy-eust01",
+  "luma-beam-quad-handheld-therapy-device": {
+    id: "luma-beam-quad-handheld-therapy-device",
     subtitle: "Handheld 4-in-1 Laser, TENS & Ultrasound Device",
     tagline: "A rechargeable handheld that combines TENS, a 650 nm red laser, an 808 nm infrared laser and 1 MHz ultrasound.",
     overview: [
@@ -506,11 +506,11 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What does 4-in-1 mean?", answer: "TENS, a 650 nm red laser, an 808 nm infrared laser and 1 MHz ultrasound in one handheld." },
       { question: "Is it rechargeable?", answer: "Yes, it has a built-in 1,850 mAh battery." },
     ],
-    relatedProductIds: ["led-handheld-gy-hl-001", "led-cap-gy-hgci", "luma-go-portable-red-light-stand"],
+    relatedProductIds: ["luma-beam-wand-handheld-laser", "luma-beam-crown-laser-therapy-cap", "luma-go-portable-red-light-stand"],
   },
 
-  "led-handheld-gy-hl-001": {
-    id: "led-handheld-gy-hl-001",
+  "luma-beam-wand-handheld-laser": {
+    id: "luma-beam-wand-handheld-laser",
     subtitle: "Handheld Red & Infrared Laser Wand",
     tagline: "A handheld wand with 9 red 650 nm and 4 infrared 808 nm laser diodes, continuous and pulsed modes.",
     overview: [
@@ -566,11 +566,11 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What wavelengths does it use?", answer: "650 nm red and 808 nm infrared laser diodes." },
       { question: "Does it pulse?", answer: "Yes, it offers continuous-wave and pulsed modes." },
     ],
-    relatedProductIds: ["led-handheld-gy-eust01", "led-cap-gy-hgci", "luma-go-portable-red-light-stand"],
+    relatedProductIds: ["luma-beam-quad-handheld-therapy-device", "luma-beam-crown-laser-therapy-cap", "luma-go-portable-red-light-stand"],
   },
 
-  "led-cap-gy-hgci": {
-    id: "led-cap-gy-hgci",
+  "luma-beam-crown-laser-therapy-cap": {
+    id: "luma-beam-crown-laser-therapy-cap",
     subtitle: "Wearable Red Laser Cap",
     tagline: "A wearable cap with 200 laser diodes at 650 nm, designed for hands-free scalp sessions.",
     overview: [
@@ -627,61 +627,80 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "Does it use LEDs or lasers?", answer: "Laser diodes: 200 diodes at 650 nm." },
       { question: "Can it run on a power bank?", answer: "Yes." },
     ],
-    relatedProductIds: ["led-handheld-gy-hl-001", "led-handheld-gy-eust01", "led-mask-gy-009"],
+    relatedProductIds: ["luma-beam-wand-handheld-laser", "luma-beam-quad-handheld-therapy-device", "luma-mask-duo-led-face-neck-mask"],
   },
 
   /* ---------------- Masks ---------------- */
 
-  "led-mask-gy-009": {
-    id: "led-mask-gy-009",
-    subtitle: "7-Colour LED Face & Neck Mask",
-    tagline: "A flexible silicone face mask with a matching neck piece: 105 + 114 LEDs in seven light modes.",
+  "luma-mask-duo-led-face-neck-mask": {
+    id: "luma-mask-duo-led-face-neck-mask",
+    subtitle: "3D LED Face & Neck Mask Set, Rechargeable",
+    tagline: "A sculpted 3D face mask and matching neck panel with 540 LEDs, four wavelengths and a cordless controller.",
     overview: [
-      "The Luma Mask Duo is a flexible face mask with a dedicated matching neck piece, with 105 LEDs on the face and 114 on the neck (219 in total).",
-      "It is made from wipe-clean soft silica gel, offers seven light-colour modes, and works with mobile power banks for cordless use.",
+      "The Luma Mask Duo is a two-piece LED light therapy set: a sculpted 3D face mask with an open eye window, and a slim matching neck panel. Together they carry 540 LEDs, 328 on the face and 212 on the neck.",
+      "The LEDs use four wavelengths: green 525 nm, yellow 590 nm, red 660 nm and near-infrared 850 nm. The controller offers four modes (Calm, Brighten, Rejuvenate and Tighten) and a 5, 10 or 15 minute timer.",
+      "A 2000 mAh rechargeable battery in the hand controller makes the set cordless, so it can be worn hands-free with the adjustable head strap. It recharges in about 3.5 hours.",
+      "The mask and neck panel weigh about 290 g each, with a copper matte finish. It suits all skin types and works well as a home skin-care routine or a salon add-on.",
     ],
     mechanismOfAction: {
-      heading: "Seven-Colour LED Mask",
-      description: "A soft silicone mask and neck piece put LEDs close to the skin, with seven colour modes selected from the controller.",
+      heading: "Four Wavelengths, Face and Neck",
+      description: "The mask and neck panel hold the LEDs close to the skin, and the controller selects one of four light modes and a session time.",
       points: [
-        "105 LEDs on the face mask and 114 on the neck piece.",
-        "Seven colour modes.",
-        "Wipe-clean soft silica gel.",
-        "Compatible with power banks.",
+        "328 LEDs on the face mask and 212 on the neck panel (540 in total).",
+        "Green 525 nm, yellow 590 nm, red 660 nm and near-infrared 850 nm.",
+        "Four modes: Calm, Brighten, Rejuvenate and Tighten.",
+        "5, 10 or 15 minute timer.",
       ],
     },
     features: [
-      { title: "Face + Neck", description: "Matching neck piece extends coverage.", iconName: "Layers" },
-      { title: "7 Colour Modes", description: "Select the colour for each session.", iconName: "Sun" },
-      { title: "Soft Silicone", description: "Wipe-clean soft silica gel.", iconName: "Sparkles" },
-      { title: "Cordless Use", description: "Works with mobile power banks.", iconName: "BatteryCharging" },
+      { title: "Face + Neck Set", description: "A 3D face mask and a matching neck panel.", iconName: "Layers" },
+      { title: "4 Wavelengths", description: "Green, yellow, red and near-infrared light.", iconName: "Sun" },
+      { title: "540 LEDs", description: "328 on the face and 212 on the neck.", iconName: "Sparkles" },
+      { title: "Rechargeable & Cordless", description: "2000 mAh battery, about 3.5 hours to charge.", iconName: "BatteryCharging" },
+      { title: "Simple Controller", description: "Four modes and a 5, 10 or 15 minute timer.", iconName: "Sliders" },
+      { title: "Open Eye Window", description: "Adjustable strap for a hands-free fit.", iconName: "Eye" },
     ],
     benefits: [
-      { title: "219 LEDs", description: "Full face and neck coverage.", metric: "219 LEDs" },
-      { title: "Flexible Fit", description: "Soft material follows the face.", metric: "Silicone" },
+      { title: "Full Coverage", description: "Face and neck in one session.", metric: "540 LEDs" },
+      { title: "Four Light Modes", description: "Choose the mode for each session.", metric: "4 Modes" },
+      { title: "Cordless", description: "Rechargeable, wear it anywhere.", metric: "2000 mAh" },
     ],
     specGroups: [
       {
-        category: "Specifications",
+        category: "Light",
         items: [
-          { label: "LED Count", value: "105 (face) + 114 (neck) = 219" },
-          { label: "Spectrum", value: "7 colour modes" },
-          { label: "Material", value: "Wipe-clean soft silica gel" },
-          { label: "Power", value: "Compatible with mobile power banks" },
+          { label: "LED Count", value: "328 (face) + 212 (neck) = 540" },
+          { label: "Wavelengths", value: "525 nm green, 590 nm yellow, 660 nm red, 850 nm near-infrared" },
+          { label: "Modes", value: "Calm, Brighten, Rejuvenate, Tighten" },
+          { label: "Timer", value: "5 / 10 / 15 minutes" },
+        ],
+      },
+      {
+        category: "Build & Power",
+        items: [
+          { label: "Mask Size", value: "235 × 300 mm" },
+          { label: "Neck Panel Size", value: "530 × 110 mm" },
+          { label: "Weight", value: "Mask about 290 g, neck panel about 290 g, controller 90 g" },
+          { label: "Battery", value: "2000 mAh, 3.7 V rechargeable" },
+          { label: "Charging", value: "5 V, 1 A input; about 3.5 hours" },
+          { label: "Operating Temperature", value: "0 to 40 °C" },
+          { label: "Finish", value: "Copper matte" },
+          { label: "Skin Type", value: "All skin types" },
         ],
       },
     ],
-    whatsIncluded: ["Luma Mask Duo face mask", "Neck piece", "Controller and cable"],
-    protocol: panelProtocol("As advised in the user guide"),
+    whatsIncluded: ["Face mask", "Neck panel", "Hand controller", "Charging cable", "User manual"],
+    protocol: panelProtocol("5, 10 or 15 minutes, as advised in the user guide"),
     suitableEnvironments: [
-      { type: "Spas & Beauty Clinics", description: "A treatment add-on for skin-care services." },
-      { type: "Private Residences", description: "A personal skin-care routine device." },
+      { type: "Spas & Beauty Clinics", description: "A face-and-neck add-on for skin-care services." },
+      { type: "Private Residences", description: "A cordless, hands-free home skin-care routine." },
     ],
     faqs: [
-      { question: "Is a neck piece included?", answer: "Yes. The mask comes with a dedicated neck piece (114 LEDs)." },
-      { question: "Can it be used cordless?", answer: "Yes, with a mobile power bank." },
+      { question: "Is a neck piece included?", answer: "Yes. The set includes a matching neck panel with 212 LEDs, alongside the 328-LED face mask." },
+      { question: "Is it cordless?", answer: "Yes. The hand controller has a 2000 mAh rechargeable battery that takes about 3.5 hours to charge." },
+      { question: "Which light colours does it use?", answer: "Four wavelengths: green 525 nm, yellow 590 nm, red 660 nm and near-infrared 850 nm, selected through four modes on the controller." },
     ],
-    relatedProductIds: ["led-mask-gy-bmh", "led-mask-gy-106a", "led-cap-gy-hgci"],
+    relatedProductIds: ["luma-beam-crown-laser-therapy-cap", "luma-go-portable-red-light-stand", "aurora-wrap-red-light-therapy-blanket"],
   },
 
   "led-mask-gy-bmh": {
@@ -731,7 +750,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "How many modes?", answer: "Seven adjustable light modes." },
       { question: "How are the eyes protected?", answer: "An organic silicone ring surrounds the eye sockets for light protection and comfort." },
     ],
-    relatedProductIds: ["led-mask-gy-106a", "led-mask-gy-009", "led-cap-gy-hgci"],
+    relatedProductIds: ["led-mask-gy-106a", "luma-mask-duo-led-face-neck-mask", "luma-beam-crown-laser-therapy-cap"],
   },
 
   "led-mask-gy-106a": {
@@ -782,7 +801,7 @@ export const lumaDetails: Record<string, ProductDetail> = {
       { question: "What wavelengths does it offer?", answer: "390, 470, 490, 520, 590 and 630 nm, plus a white-light mode." },
       { question: "Is it rechargeable?", answer: "Yes, with an 800 mAh built-in battery and 5 V / 1 A input." },
     ],
-    relatedProductIds: ["led-mask-gy-bmh", "led-mask-gy-009", "led-cap-gy-hgci"],
+    relatedProductIds: ["led-mask-gy-bmh", "luma-mask-duo-led-face-neck-mask", "luma-beam-crown-laser-therapy-cap"],
   },
 };
 
@@ -820,7 +839,6 @@ function goStand(o: { id: string; size: string; model: string; leds: string; pow
       {
         category: "Specifications",
         items: [
-          { label: "Model", value: o.model },
           { label: "LED Count", value: `${o.leds} pcs` },
           { label: "Wavelengths", value: "660 nm (red) + 850 nm (near-infrared)" },
           { label: "Actual Power", value: o.power },

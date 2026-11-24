@@ -39,7 +39,7 @@ export const AGEING_POSTS: BlogInput[] = [
         content: [
           `Seated, low-effort equipment suits most communities:`,
           `• **Massage chairs:** a compact chair like the ${P("sereneComfort", "Serene Comfort")} (zero-gravity recline, voice control, eight programmes) or the quiet ${P("sereneLounge", "Serene Lounge")} offers relaxation without a therapist. Read our ${L("chair", "massage chair buying guide")} for the details.`,
-          `• **Gentle leg compression:** the ${P("pulsewaveEase", "PulseWave Ease")} is a compact, battery-powered leg massager. See ${L("bootsGuide", "the compression guide")} for who should check with a doctor first.`,
+          `• **Gentle leg compression:** the ${P("pulsewaveRecover", "PulseWave Recover")} has adjustable modes and pressure and a washable lining for shared use, and the wireless ${P("pulsewaveGo", "PulseWave Go")} has no hoses to trip over. See ${L("bootsGuide", "the compression guide")} for who should check with a doctor first.`,
           `• **Warm light:** a ${P("lumaSpot", "Luma Spot")} lamp or ${P("lumaPanel", "Luma Panel")} can add a soothing, low-effort light session. Our ${L("lightGuide", "red light guide")} explains the basics.`,
         ],
         callout: {
@@ -72,7 +72,7 @@ export const AGEING_POSTS: BlogInput[] = [
     ],
     relatedEquipment: [
       eq("sereneComfort", "Compact SL-curve massage chair with voice control and zero-gravity recline."),
-      eq("pulsewaveEase", "Compact, rechargeable leg massager for gentle use."),
+      eq("pulsewaveRecover", "Leg compression with adjustable settings and a washable lining for shared use."),
       eq("glideCore", "Ergonomic folding electric wheelchair with a 20 km range."),
     ],
   },

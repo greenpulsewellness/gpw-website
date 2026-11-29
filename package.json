@@ -12,9 +12,7 @@
     "typecheck": "tsc --noEmit",
     "optimize:images": "node scripts/optimize-public-images.mjs",
     "changelog:check": "tsx tools/changelog/check.ts",
-    "changelog:report": "tsx tools/changelog/report.ts",
-    "analytics": "tsx tools/analytics/report.ts",
-    "report": "tsx tools/analytics/monthly.ts"
+    "changelog:report": "tsx tools/changelog/report.ts"
   },
   "dependencies": {
     "@next/third-parties": "^16.4.6",

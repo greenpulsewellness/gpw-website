@@ -61,5 +61,5 @@ GPW_SENSITIVE_FILES/
 # Google service-account key for the analytics report script (never commit)
 .google-key.json
 
-# Generated monthly client reports (npm run report)
+# Generated reports (changelog presentations; older monthly reports)
 /reports/

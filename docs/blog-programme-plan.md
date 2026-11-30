@@ -46,10 +46,18 @@ Posts 6, 7 and 14 sit close to existing posts; each takes a narrower angle and l
 7. After insert, run the backup so the repo copy is current.
 
 ## Images
-Real-world style cover, 1600x900, built from the real product photos in `public/GreenPulse/` as reference: the
-product shown must match the real product. Replaces the vector illustrations for new posts. Images ship in the
-repo, so each batch's covers are deployed once before its posts go live. Tool: Gemini via `seo-image-gen` if set up,
-otherwise product photos composited onto realistic backdrops.
+Covers are finished images made by ChatGPT (owner's Go plan, driven through Chrome, no API cost), 3:2, cropped to 1600x900.
+- **Text covers (about a third of posts):** ChatGPT renders the headline in the image: bold condensed all-caps sans
+  (Anton or Bebas style), white, left-aligned, 2 stacked lines, 2-4 word hook, small spaced kicker "GREENPULSE / TOPIC",
+  no colour box, placed in a clear area away from faces. Exported and used as is. Spelling is checked on every one.
+- **Photo covers (the rest):** realistic candid scenes of the post's subject, not the product in an empty room.
+- **People:** faces allowed (fictional, Indian context, modest clothing, no swimwear). Medical and results posts use hands
+  or from behind only. No logos or brand marks anywhere.
+- **Products:** real product photo attached flat on white as reference; hero products are checked against the real photo;
+  background products are shown generic.
+- **Process:** generate, inspect (logos, hands, text spelling, product fidelity), contact sheet for the owner, then save
+  to `public/blog/<slug>.jpg`, deploy the batch before its posts go live.
+- `tools/blog-covers/` (Anton font, OFL) holds a code-based text overlay kept only as a fallback.
 
 ## Backup
 Vercel and git hold the code, not database rows, so database-only posts need their own copy.

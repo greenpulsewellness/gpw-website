@@ -8,8 +8,9 @@ export function getAllPosts(): BlogPost[] {
   return BLOG_POSTS;
 }
 
+/** The most recently published post (the blog index features whichever post is newest). */
 export function getFeaturedPost(): BlogPost {
-  return BLOG_POSTS.find((p) => p.featured) || BLOG_POSTS[0];
+  return BLOG_POSTS.reduce((latest, p) => ((p.publishedAtISO ?? "") > (latest.publishedAtISO ?? "") ? p : latest), BLOG_POSTS[0]);
 }
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

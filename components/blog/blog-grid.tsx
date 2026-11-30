@@ -44,8 +44,12 @@ export function BlogGrid({ posts, categories }: BlogGridProps) {
 
   // Featured post logic: show dedicated featured card if in "All" view with no active search/tag
   const isDefaultView = selectedCategory === "All" && !searchQuery && !selectedTag;
+  // The featured post is always the most recently published one, so it rotates as new posts go live.
   const featuredPost = useMemo(() => {
-    return posts.find((p) => p.featured) || posts[0];
+    return posts.reduce<(typeof posts)[number] | undefined>(
+      (latest, p) => (!latest || (p.publishedAtISO ?? "") > (latest.publishedAtISO ?? "") ? p : latest),
+      undefined,
+    );
   }, [posts]);
 
   // Grid posts: if default view, exclude the featured post from the grid

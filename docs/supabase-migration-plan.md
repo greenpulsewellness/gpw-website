@@ -143,7 +143,11 @@ Result: leads are stored even though content is still in Sanity.
   cutting over fixes that; until then, 61 product pages show the pre-2026-10-22 copy.
 - 4 products exist only in `data/` (the Cryo range and FrostFire wrap); the live site already merges them in.
 
-### Phase 2b: backups — not used
+### Phase 2b: backups — reinstated 2026-11-30 for the blog
+**Update 2026-11-30:** the blog programme writes database-only posts, so blog backups are back, scoped to the
+`content` schema Now a folder in this repo (`backups/blog/`, run by hand), no nightly job. See [blog-programme-plan.md](blog-programme-plan.md) and
+`tools/blog-backup/`. The text below is the earlier decision, kept for history.
+
 **Decided 2026-11-11: no backups.** A nightly export was planned (JSON to a private GitHub repo) but dropped to
 keep database egress down; its job file and the backup/restore scripts were removed (they are in git history,
 commit 983bc10, if ever needed).

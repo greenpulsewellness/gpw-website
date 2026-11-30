@@ -63,3 +63,6 @@ GPW_SENSITIVE_FILES/
 
 # Generated reports (changelog presentations; older monthly reports)
 /reports/
+
+# blog backups hold unpublished drafts; the gpw remote is public (see docs/blog-programme-plan.md)
+/backups/

@@ -9,6 +9,8 @@
     "import:content": "sanity exec scripts/import-content.ts --with-user-token",
     "sanity:webhook": "node scripts/create-revalidate-webhook.mjs",
     "seed:supabase": "tsx --env-file=.env.local scripts/seed-supabase.ts",
+    "backup:blog": "node --env-file=.env.local tools/blog-backup/backup-blog.mjs --out backups/blog",
+    "restore:blog": "node --env-file=.env.local tools/blog-backup/restore-blog.mjs backups/blog",
     "typecheck": "tsc --noEmit",
     "optimize:images": "node scripts/optimize-public-images.mjs",
     "changelog:check": "tsx tools/changelog/check.ts",

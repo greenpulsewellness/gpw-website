@@ -16,9 +16,61 @@ interface ArticleContentProps {
   pillarPost?: BlogPostSummary;
 }
 
+type Equipment = NonNullable<BlogPost["relatedEquipment"]>[number];
+
+/**
+ * Where each recommended product card goes: right after the first section that links to it. Products the text
+ * never links to are spread evenly through the article, never bunched at the end.
+ */
+function placeEquipment(sections: BlogPost["sections"], equipment: Equipment[]): Map<string, Equipment[]> {
+  const placed = new Map<string, Equipment[]>();
+  const add = (sectionId: string, eq: Equipment) => placed.set(sectionId, [...(placed.get(sectionId) ?? []), eq]);
+  const unmentioned: Equipment[] = [];
+  for (const eq of equipment) {
+    const host = sections.find((sec) => sec.content.some((para) => para.includes(`](${eq.link})`)));
+    if (host) add(host.id, eq);
+    else unmentioned.push(eq);
+  }
+  unmentioned.forEach((eq, i) => {
+    const idx = Math.min(sections.length - 1, Math.floor(((i + 1) * sections.length) / (unmentioned.length + 1)));
+    add(sections[Math.max(0, idx - 1)].id, eq);
+  });
+  return placed;
+}
+
+function EquipmentCard({ eq }: { eq: Equipment }) {
+  return (
+    <aside
+      aria-label={`Recommended product: ${eq.name}`}
+      className="rounded-2xl border border-pine/25 bg-oat/50 p-4 sm:p-5"
+    >
+      <span className="label-mono text-[10px] font-semibold tracking-wider text-pine">Recommended</span>
+      <div className="mt-3 flex flex-col items-center gap-5 sm:flex-row">
+        <Link
+          href={eq.link}
+          className="relative block size-24 shrink-0 overflow-hidden rounded-xl border border-wood/15 bg-canvas transition-colors hover:border-pine/40"
+        >
+          {eq.image && <Image src={eq.image} alt={eq.name} fill sizes="96px" className="object-contain p-2" />}
+        </Link>
+        <div className="flex-1 text-center sm:text-left">
+          <span className="label-mono block text-[10px] text-wood">{eq.category}</span>
+          <h4 className="mt-0.5 text-base font-bold text-pine transition-colors hover:text-neutral-600">
+            <Link href={eq.link}>{eq.name}</Link>
+          </h4>
+          <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-wood">{eq.description}</p>
+        </div>
+        <Button asChild variant="outline" size="sm" className="shrink-0 rounded-full">
+          <Link href={eq.link}>Explore Specs</Link>
+        </Button>
+      </div>
+    </aside>
+  );
+}
+
 export function ArticleContent({ post, relatedPosts, pillarPost }: ArticleContentProps) {
   const [scrollProgress, setScrollProgress] = useState(0);
   const focusEquipment = (post.relatedEquipment ?? []).filter((eq) => !isHiddenProductHref(eq.link));
+  const equipmentAfterSection = placeEquipment(post.sections, focusEquipment);
   const [activeSection, setActiveSection] = useState<string>(
     post.sections[0]?.id || ""
   );
@@ -283,7 +335,8 @@ export function ArticleContent({ post, relatedPosts, pillarPost }: ArticleConten
           {/* Right Column: Editorial Body with Rich Text */}
           <div className="lg:col-span-8 space-y-12">
             {post.sections.map((section) => (
-              <section key={section.id} id={section.id} className="scroll-mt-24 space-y-5">
+              <div key={section.id} className="space-y-12">
+              <section id={section.id} className="scroll-mt-24 space-y-5">
                 <h2 className="text-2xl font-bold tracking-tight text-pine sm:text-3xl">
                   {section.heading}
                 </h2>
@@ -334,6 +387,10 @@ export function ArticleContent({ post, relatedPosts, pillarPost }: ArticleConten
                   </div>
                 )}
               </section>
+              {(equipmentAfterSection.get(section.id) ?? []).map((eq) => (
+                <EquipmentCard key={eq.name} eq={eq} />
+              ))}
+              </div>
             ))}
 
             {/* ── FAQ ── */}
@@ -354,51 +411,6 @@ export function ArticleContent({ post, relatedPosts, pillarPost }: ArticleConten
                   ))}
                 </div>
               </section>
-            )}
-
-            {/* ── Equipment in Focus Highlight ── */}
-            {focusEquipment.length > 0 && (
-              <div className="my-12 rounded-[28px] border border-pine/30 bg-oat/50 p-6 sm:p-8">
-                <span className="label-mono text-[11px] font-semibold tracking-wider text-pine">
-                  Equipment In Focus
-                </span>
-                <div className="mt-5 space-y-6">
-                  {focusEquipment.map((eq) => (
-                    <div
-                      key={eq.name}
-                      className="flex flex-col sm:flex-row items-center gap-6 rounded-2xl bg-canvas p-5 border border-wood/20"
-                    >
-                      <Link href={eq.link} className="relative size-24 shrink-0 overflow-hidden rounded-xl bg-oat border border-wood/15 block hover:border-pine/40 transition-colors">
-                        {eq.image && (
-                          <Image
-                            src={eq.image}
-                            alt={eq.name}
-                            fill
-                            sizes="96px"
-                            className="object-contain p-2"
-                          />
-                        )}
-                      </Link>
-                      <div className="flex-1 text-center sm:text-left">
-                        <span className="label-mono text-[10px] text-wood block">
-                          {eq.category}
-                        </span>
-                        <h4 className="text-base font-bold text-pine mt-0.5 hover:text-neutral-600 transition-colors">
-                          <Link href={eq.link}>{eq.name}</Link>
-                        </h4>
-                        <p className="text-xs text-wood mt-1.5 leading-relaxed">
-                          {eq.description}
-                        </p>
-                      </div>
-                      <Button asChild variant="outline" size="sm" className="shrink-0 rounded-full">
-                        <Link href={eq.link}>
-                          Explore Specs
-                        </Link>
-                      </Button>
-                    </div>
-                  ))}
-                </div>
-              </div>
             )}
 
             {/* ── Tags List ── */}

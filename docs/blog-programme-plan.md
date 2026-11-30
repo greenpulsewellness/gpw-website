@@ -1,6 +1,6 @@
 # GreenPulse Blog Programme: plan
 
-Status (2026-11-30): backup tooling built; batch 1 not started.
+Status (2026-12-01): batch 1 written, covered and scheduled: 15 posts, one live per day at 05:35 IST from 1 to 15 Dec. All 30 older covers refreshed. Next: report 2 around 5 Jan 2027, then batch 2.
 
 ## Principles
 - **Every post lives in the database** (`content.blog_posts`), written as a draft with a future `published_at`, one per day.

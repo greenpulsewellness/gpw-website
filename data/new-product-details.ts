@@ -594,6 +594,7 @@ const NAME: Record<string, string> = {
   "halo-2a-infrared-sauna-2-person-full-spectrum": "Halo 2A",
   "halo-2b-infrared-sauna-2-person-black": "Halo 2B",
   "halo-4a-infrared-sauna-4-person-black": "Halo 4A",
+  "arctic-ring-1a-round-cold-plunge": "Arctic Ring 1A",
   "arctic-flex-foldable-cold-plunge": "Arctic Flex",
   "arctic-octa-cold-plunge": "Arctic Octa",
   "arctic-steel-stainless-steel-cold-plunge-tub": "Arctic Steel",
@@ -1399,6 +1400,82 @@ export const newProductDetails: Record<string, ProductDetail> = {
     ],
     keywords: ["stainless steel cold plunge", "all in one ice bath", "cold plunge with chiller and heater", "pool deck cold plunge", "gym cold plunge India", "Arctic Barrel Steel"],
     related: ["arctic-barrel-cold-plunge-drum", "arctic-steel-stainless-steel-cold-plunge-tub", "cold-plunge-tub-new-ice-bath"],
+  }),
+
+  /* ---------------------------------------------------------------- */
+  /* Arctic Ring 1A — SCIONTECH spec sheet, Nov 2026                   */
+  /* ---------------------------------------------------------------- */
+  "arctic-ring-1a-round-cold-plunge": detail({
+    id: "arctic-ring-1a-round-cold-plunge",
+    family: "plunge",
+    subtitle: "Round Single-Person Cold Plunge with Separate 1 HP Chiller",
+    tagline: "A round single-person plunge in wood-look or black, with a 1 HP chiller you control from a screen or your phone.",
+    overview: [
+      "The Arctic Ring 1A is a round, single-person cold plunge for homes, gyms, spas and recovery studios. The tub measures 86 cm across and 100 cm high on the outside, with an inner diameter of 80 cm and a depth of 95 cm, so you can settle in deep.",
+      "Cooling comes from a separate 1 HP chiller unit that sits beside the tub and connects with the 1.5 m hoses supplied. It brings the water down to 5 °C (41 °F), and takes about 3.5 hours to cool 200 litres from 20 °C to 5 °C in a 25 °C room. Set and watch the temperature on the chiller's screen, or from the Wi-Fi app.",
+      "Water passes through a one-stage filter (7 × 2.7 inch, 20 micron) driven by a 60 W pump, and the chiller runs at about 60 dB. It is suitable for indoor or outdoor use, and is shown in two finishes: wood-look panels with a steel rim, or all black.",
+    ],
+    heading: "Chilled, Filtered Water Immersion",
+    mechanism:
+      "The separate chiller cools the water and circulates it through the tub and its filter, holding the temperature you set between sessions.",
+    points: [
+      "1 HP chiller (3 kW cooling capacity) cools the water to 5 °C (41 °F).",
+      "Screen control, plus a Wi-Fi app, to set and monitor the temperature.",
+      "Filter and circulation pump keep the water moving and clean.",
+      "The chiller sits beside the tub, which keeps the tub itself simple and easy to clean.",
+    ],
+    features: [
+      { title: "1 HP Chiller", description: "A separate chiller unit with 3 kW of cooling capacity, down to 5 °C.", iconName: "Snowflake" },
+      { title: "Screen + Wi-Fi App Control", description: "Set the temperature on the chiller's screen or from your phone.", iconName: "Sliders" },
+      { title: "Filtered Circulation", description: "A 20 micron filter and 60 W pump; the filter is changed every 2 weeks.", iconName: "Sparkles" },
+      { title: "Wood-Look or Black", description: "Two finishes to match a home, spa or gym interior.", iconName: "Layers" },
+      { title: "Indoor or Outdoor", description: "Suitable for installing indoors or outdoors.", iconName: "Wind" },
+    ],
+    benefits: [
+      { title: "Deep Single Plunge", description: "A 95 cm inner depth lets one person immerse comfortably.", metric: "95 cm deep" },
+      { title: "Cools to 5 °C", description: "Holds the water at the temperature you set.", metric: "5 °C" },
+      { title: "Control From Your Phone", description: "Screen on the unit, plus a Wi-Fi app.", metric: "Wi-Fi App" },
+    ],
+    specGroups: [
+      {
+        category: "Chiller",
+        items: [
+          { label: "Horsepower", value: "1 HP" },
+          { label: "Cooling Capacity", value: "3 kW (1 HP)" },
+          { label: "Power", value: "1.19 kW" },
+          { label: "Lowest Water Temperature", value: "5 °C (41 °F)" },
+          { label: "Cooling Time", value: "About 3.5 hours (200 L, 20 °C to 5 °C, 25 °C room)" },
+          { label: "Water Pump", value: "60 W" },
+          { label: "Noise", value: "60 dB" },
+          { label: "Refrigerant", value: "R32" },
+          { label: "Control", value: "Screen, plus Wi-Fi app" },
+        ],
+      },
+      {
+        category: "Tub & Filtration",
+        items: [
+          { label: "Capacity", value: "1 person" },
+          { label: "External Size", value: "Ø 86 cm × 100 cm high" },
+          { label: "Internal Size", value: "Ø 80 cm × 95 cm deep" },
+          { label: "Filtration", value: "One-stage, 7 × 2.7 inch, 20 micron" },
+          { label: "Filter Replacement", value: "Every 2 weeks" },
+          { label: "Hoses", value: "1.5 m, included" },
+          { label: "Installation", value: "Indoor or outdoor" },
+          { label: "Storage", value: "Drain the unit if the temperature falls to 0 °C or below" },
+          { label: "Warranty", value: "1 year" },
+        ],
+      },
+    ],
+    included: ["Arctic Ring 1A round tub", "Separate 1 HP chiller unit", "Filter and circulation pump", "1.5 m hoses"],
+    faqs: [
+      { question: "How cold does the Arctic Ring 1A get?", answer: "The 1 HP chiller cools the water down to 5 °C (41 °F), and takes about 3.5 hours to bring 200 litres from 20 °C to 5 °C in a 25 °C room." },
+      { question: "How big is the Arctic Ring 1A?", answer: "The tub is 86 cm across and 100 cm high on the outside, and 80 cm across and 95 cm deep inside. The chiller is a separate unit that stands beside it." },
+      { question: "Can I control it from my phone?", answer: "Yes. The chiller has a screen on the unit and also works with a Wi-Fi app." },
+      { question: "Arctic Ring or Arctic Ring 1A: which should I choose?", answer: "Both are round single-person plunges. The Arctic Ring has the chiller built in and is 75 cm high; the Arctic Ring 1A is deeper at 95 cm inside, uses a separate 1 HP chiller with Wi-Fi app control, and comes in wood-look or black." },
+      PLUNGE_CARE_FAQS[0], PLUNGE_CARE_FAQS[2],
+    ],
+    keywords: ["round cold plunge", "single person ice bath", "cold plunge with chiller", "Wi-Fi cold plunge", "wooden ice bath", "home ice bath India", "Arctic Ring 1A"],
+    related: ["arctic-ring-round-cold-plunge", "arctic-barrel-cold-plunge-drum", "cold-plunge-tub-new-ice-bath"],
   }),
 
   /* ---------------------------------------------------------------- */

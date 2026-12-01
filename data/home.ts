@@ -717,6 +717,37 @@ export const products: Product[] = [
     ...productShots("arctic-ring-round-cold-plunge", "Arctic Ring Cold Plunge (Round, Single Person)", "arctic-ring"),
   },
   {
+    id: "arctic-ring-1a-round-cold-plunge",
+    name: "Arctic Ring 1A Cold Plunge (Round, Single Person)",
+    category: "Cold & Cryo Therapy",
+    modality: "cold",
+    subCategory: "Cryo & Ice Bath Systems",
+    brand: "ARCTIC",
+    url: "/products/arctic-ring-1a-round-cold-plunge",
+    description: "Round single-person cold plunge with a separate 1 HP chiller unit with screen and Wi-Fi app control, filtration and a 1.5 m hose set, cooling to 5 °C, in wood-look or black.",
+    tiers: ["Pro", "Signature"],
+    specs: ["Ø 86 × 100 cm", "1 HP Chiller", "Wi-Fi App"],
+    // Four supplier renders (Nov 2026): wood-look front and angle, black angle and front.
+    image: {
+      ...productImage("arctic-ring-1a-round-cold-plunge", "Arctic Ring 1A Cold Plunge (Round, Single Person)", "/GreenPulse/arctic-ring-1a/arctic-ring-1a-1-front.webp"),
+      alt: "Arctic Ring 1A round cold plunge with wood-look panels and a steel rim, front view with the separate chiller unit and its fan and display",
+    },
+    gallery: [
+      {
+        ...productImage("arctic-ring-1a-round-cold-plunge-g1", "Arctic Ring 1A Cold Plunge (Round, Single Person)", "/GreenPulse/arctic-ring-1a/arctic-ring-1a-2-side.webp"),
+        alt: "Arctic Ring 1A wood-look round cold plunge from the side, with the chiller unit and its vented panel and hose connector",
+      },
+      {
+        ...productImage("arctic-ring-1a-round-cold-plunge-g2", "Arctic Ring 1A Cold Plunge (Round, Single Person)", "/GreenPulse/arctic-ring-1a/arctic-ring-1a-3-black-side.webp"),
+        alt: "Arctic Ring 1A in black, side view of the round tub beside the chiller unit",
+      },
+      {
+        ...productImage("arctic-ring-1a-round-cold-plunge-g3", "Arctic Ring 1A Cold Plunge (Round, Single Person)", "/GreenPulse/arctic-ring-1a/arctic-ring-1a-4-black-front.webp"),
+        alt: "Arctic Ring 1A in black, front view showing the round tub and the chiller's fan and display",
+      },
+    ],
+  },
+  {
     id: "cold-plunge-tub-new-ice-bath",
     name: "Arctic Tub Cold Plunge Ice Bath Tub",
     category: "Cold & Cryo Therapy",
